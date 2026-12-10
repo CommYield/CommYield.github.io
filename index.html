@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+<!-- New home page, built Dec 10 2026 by Claude (Opus 5.5) from the live site files (Documents/CommYield-Assets/CommYield Corporate/Website/index.html, Nov 18), following "Website layout and which free door leads - Fable report - Dec 10". FOR G'S REVIEW. Not uploaded. Day 1 leads; the 7-Day Money System is what the page sells. Uses the site's own styles.css; page-only styles are in the style block below, so no other page changes. -->
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CommYield | Find your money. Fund what matters.</title>
-<meta name="description" content="The 7-Day Money System: a simple 7-day start to a budget you can keep. A portion of every purchase funds philanthropy, and the community votes on where support goes.">
+<meta name="description" content="The 7-Day Money System: seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free. A portion of everything we earn is set aside to support others.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://commyield.com/">
 <meta name="theme-color" content="#06110D">
@@ -12,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://commyield.com/">
 <meta property="og:title" content="CommYield | Find your money. Fund what matters.">
-<meta property="og:description" content="The 7-Day Money System: a simple 7-day start to a budget you can keep. A portion of every purchase funds philanthropy, and the community votes on where support goes.">
+<meta property="og:description" content="Seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free.">
 <meta property="og:site_name" content="CommYield">
 <meta property="og:image" content="https://commyield.com/social-card-v2.png">
 <meta property="og:image:width" content="1200">
@@ -22,46 +23,195 @@
 <meta name="twitter:site" content="@commyield">
 <meta name="twitter:image" content="https://commyield.com/social-card-v2.png">
 <meta name="twitter:title" content="CommYield | Find your money. Fund what matters.">
-<meta name="twitter:description" content="The 7-Day Money System: a simple 7-day start to a budget you can keep. A portion of every purchase funds philanthropy, and the community votes on where support goes.">
+<meta name="twitter:description" content="Seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"CommYield","url":"https://commyield.com","sameAs":["https://ca.pinterest.com/commyield/","https://commyield.etsy.com","https://tiktok.com/@commyield","https://instagram.com/commyield","https://youtube.com/@commyield","https://www.facebook.com/profile.php?id=61595355338816","https://patreon.com/commyield","https://x.com/commyield"],"description":"Printables, planners, puzzle packs, and e-books. A portion of every purchase funds philanthropy.","slogan":"Fund What Matters Together"}
+{"@context":"https://schema.org","@type":"Organization","name":"CommYield","url":"https://commyield.com","sameAs":["https://ca.pinterest.com/commyield/","https://commyield.etsy.com","https://tiktok.com/@commyield","https://instagram.com/commyield","https://youtube.com/@commyield","https://www.facebook.com/profile.php?id=61595355338816","https://patreon.com/commyield","https://x.com/commyield"],"description":"Printables, planners, puzzle packs, and e-books. A portion of everything we earn is set aside to support others.","slogan":"Fund What Matters Together"}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CYG6SSP0XV"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYG6SSP0XV');</script>
 <link rel="stylesheet" href="styles.css">
+<style>
+/* home page only (Dec 10 rebuild) */
+.btn-o2{border:1.5px solid var(--ink);color:var(--ink);background:transparent}
+.btn-o2:hover{background:rgba(0,0,0,.04)}
+/* pain band */
+.pain{background:#fff}
+.pain .hd{max-width:760px}
+.pain .hd p{font-size:20px;color:#374151;margin-top:18px}
+.pain3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.pain3 div{border-top:3px solid var(--acc);padding-top:20px}
+.pain3 b{font-family:"CY Display";font-size:26px;line-height:1.1;display:block}
+.pain3 span{display:block;margin-top:10px;font-size:17px;color:var(--muted)}
+/* seven days */
+.days-sec{background:var(--cream)}
+.days-sec .dsub{font-size:20px;color:#374151;margin-top:16px;max-width:680px}
+.days{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:44px}
+.days li{background:#fff;border-radius:18px;padding:20px 18px 22px;border:1px solid #e9e3d8;position:relative}
+.days li i{font-style:normal;font-size:12px;letter-spacing:.22em;font-weight:700;color:var(--accd);text-transform:uppercase;display:block;margin-bottom:10px}
+.days li b{font-family:"CY Display";font-size:20px;line-height:1.12;display:block}
+.days li span{display:block;margin-top:8px;font-size:15px;color:var(--muted);line-height:1.45}
+.days li.on{background:radial-gradient(300px 220px at 30% 0%,var(--bg2),var(--bg));border-color:transparent;color:var(--cream)}
+.days li.on i{color:var(--acc)}
+.days li.on span{color:var(--soft)}
+.days li.on .free{display:inline-block;margin-top:14px;background:var(--acc);color:var(--accink);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:30px}
+.days-cta{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.days-cta .note{font-size:15px;color:var(--muted);max-width:520px}
+/* Day 1 band with the form */
+.d1band .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.d1band h2 em{font-style:normal;color:var(--acc)}
+.d1band .lead{font-size:20px;color:var(--soft);margin:20px 0 0;max-width:560px}
+.d1card{background:var(--cream);color:var(--ink);border-radius:24px;padding:28px;margin-top:32px;max-width:560px}
+.d1card .tag{font-size:12px;letter-spacing:.24em;font-weight:700;color:var(--accd);text-transform:uppercase;margin-bottom:14px}
+.d1form{display:flex;gap:10px;flex-wrap:wrap}
+.d1form input{flex:1 1 220px;padding:16px 24px;border-radius:50px;border:1.5px solid #cfc9bf;background:#fff;font:inherit;font-size:17px;color:var(--ink)}
+.d1form input:focus{outline:2px solid var(--bg2);outline-offset:2px}
+.d1form button{flex:1 1 100%}
+.d1card .consent{font-size:14px;color:var(--muted);margin-top:14px;line-height:1.45}
+.d1card .comm{font-size:14px;color:var(--ink);margin-top:8px;line-height:1.45;font-weight:700}
+.d1card .err{font-size:14px;color:#9b2c2c;margin-top:10px;min-height:0}
+.d1ok{display:none}
+.d1ok h3{font-size:26px;margin-bottom:10px}
+.d1ok p{font-size:15px;color:#374151;margin-top:8px;line-height:1.5}
+.d1cover{max-width:420px;margin:0 auto;transform:rotate(2deg)}
+.d1cover img{width:100%;height:auto;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+/* what is inside */
+.inside2 .wrap{display:flex;gap:70px;align-items:center}
+.inside2 img{width:360px;height:auto;flex:none;border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.22)}
+.inside2 ul{list-style:none;margin:24px 0 0;font-size:19px;color:#374151}
+.inside2 li{padding:12px 0 12px 34px;border-bottom:1px solid #ece6db;position:relative}
+.inside2 li:before{content:"";position:absolute;left:4px;top:21px;width:12px;height:12px;border-radius:50%;background:var(--accd)}
+.inside2 .price{margin-top:26px}
+.inside2 .ctas{margin-top:18px}
+.inside2 .fine2{font-size:15px;color:var(--muted);margin-top:16px}
+/* three products */
+.cards3{grid-template-columns:repeat(3,1fr)}
+.card .im img[src*="free-page"]{object-fit:contain;background:#0D372B;padding:18px}
+@media(max-width:980px){
+ .pain3{grid-template-columns:1fr}
+ .days{grid-template-columns:1fr 1fr}
+ .d1band .wrap{grid-template-columns:1fr;gap:40px}
+ .d1card{max-width:100%}
+ .d1cover{max-width:340px}
+ .inside2 .wrap{flex-direction:column;align-items:flex-start;gap:40px}
+ .inside2 img{width:100%;max-width:420px}
+ .cards3{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+ .days{grid-template-columns:1fr}
+ .cards3{grid-template-columns:1fr}
+ .days-cta .btn{width:100%}
+}
+</style>
 </head>
 <body><header class="top"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var u=document.getElementById('nav');u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">Menu</button>
-<ul id="nav"><li><a href="/">Home</a></li><li><a href="/free-planner">Free Planner</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/mission.html">Our Mission</a></li><li><a href="/wishlist.html">Wish List</a></li><li><a class="pill" href="/free-planner" data-evt="nav_free_planner">Free planner</a></li></ul></div></header>
+<ul id="nav"><li><a href="/">Home</a></li><li><a href="#system" data-evt="nav_system">7-Day System</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/mission.html">Our Mission</a></li><li><a href="/wishlist.html">Wish List</a></li><li><a class="pill" href="/free-day-1" data-evt="nav_day1">Start Day 1 free</a></li></ul></div></header>
 
 <section class="hero"><div class="wrap"><div><div class="eyebrow">The 7-Day Money System</div><h1>Find your <em>money.</em></h1>
-<p class="sub">A simple 7-day start to a budget you can keep. A challenge, a planner and an audit sheet in one download.</p>
-<div class="ctas"><a class="btn btn-p" href="https://www.etsy.com/listing/4619774206/budget-planner-toolkit-printable-pdf" target="_blank" rel="noopener" data-evt="hero_kit_etsy">Get the 7-Day Money System</a><a class="btn btn-s" href="/free-planner" data-evt="hero_free_planner">Try the free planner</a></div></div>
+<p class="sub">Seven short days, about 20 minutes each, to find the money quietly leaving your accounts and keep it. Day 1 is free.</p>
+<div class="ctas"><a class="btn btn-p" href="/free-day-1" data-evt="hero_day1">Start Day 1 free</a><a class="btn btn-s" href="https://www.etsy.com/listing/4619774206?utm_source=commyield.com&amp;utm_medium=site&amp;utm_campaign=home&amp;utm_content=hero" target="_blank" rel="noopener" data-evt="hero_kit_etsy">See the full 7-Day System</a></div></div>
 <div class="fan"><img class="a" src="img/hero-p1.jpg" alt="Budget planner monthly page"><img class="b" src="img/hero-p2.jpg" alt="Budget planner weekly page"><img class="c" src="img/hero-cover.jpg" alt="CommYield Budget Planner cover"></div></div></section>
-<section class="sec" style="background:var(--cream)"><div class="wrap"><div class="steps">
-<div><i>01</i><b>Find your money</b><span>A 7-day challenge to spot what you forgot about.</span></div>
-<div><i>02</i><b>Build your budget</b><span>One planner, one simple rule on every page.</span></div>
-<div><i>03</i><b>Track your progress</b><span>Weekly and monthly pages that keep you honest.</span></div>
-<div><i>04</i><b>Fund what matters</b><span>A portion of the profits funds CommYield Philanthropy.</span></div></div></div></section>
-<section class="sec free" style="background:#fff"><div class="wrap"><img src="img/free-page.jpg" alt="Free budget planner page" loading="lazy"><div><div class="eyebrow">Free</div><h2>Start with the free planner.</h2><p>Money In, Money Out, What's Left. Weekly and monthly sheets to print as often as you need.</p><a class="btn btn-p" href="/free-planner" data-evt="free_section_cta">Get the free planner</a></div></div></section>
-<section class="sec"><div class="wrap"><div class="head"><div><div class="eyebrow">More from CommYield</div><h2>Planners and more.</h2></div><a class="more" href="/shop.html">See all products &rarr;</a></div>
-<div class="cards">
-<div class="card"><div class="im"><img src="img/digital.jpg" alt="Digital Budget Planner" loading="lazy"></div><div class="bd"><div class="pill2">Digital &middot; $4.99</div><b>Digital Budget Planner</b><span class="d">Tap-to-jump pages for GoodNotes and your computer.</span><div class="lk"><a href="https://www.etsy.com/listing/4619779035/digital-budget-planner-pdf-goodnotes" target="_blank" rel="noopener" data-evt="digital_etsy">View on Etsy</a></div></div></div>
-<div class="card"><div class="im"><img src="img/printable.jpg" alt="Printable Budget Planner" loading="lazy"></div><div class="bd"><div class="pill2">Printable &middot; $13.99</div><b>Printable Budget Planner</b><span class="d">Undated, 12 months. Print single or double sided.</span><div class="lk"><a href="https://www.etsy.com/listing/4619062347/budget-planner-printable-pdf-undated-12" target="_blank" rel="noopener" data-evt="printable_etsy">View on Etsy</a></div></div></div>
-<div class="card"><div class="im"><img src="img/p01.jpg" alt="Christmas Planner &amp;amp; Organizer" loading="lazy"></div><div class="bd"><div class="pill2">Paperback</div><b>Christmas Planner &amp; Organizer</b><span class="d">Plan gifts, meals and the budget in one place.</span><div class="lk"><a href="https://www.amazon.ca/Christmas-Planner-Organizer-Checklists-Stress-Free/dp/B0HP7LKHF4" target="_blank" rel="noopener" data-evt="xmas_amazon">View on Amazon</a></div></div></div>
-<div class="card"><div class="im ph">The CommYield<br>Etsy store</div><div class="bd"><div class="pill2">More from CommYield</div><b>More from CommYield</b><span class="d">Gift tags, puzzles, activity bundles and more, all in the Etsy store.</span><div class="lk"><a href="https://www.amazon.com/author/commyield" target="_blank" rel="noopener" data-evt="author_amazon">Books on Amazon</a><a href="https://commyield.etsy.com" target="_blank" rel="noopener" data-evt="store_etsy">Etsy store</a></div></div></div>
-</div></div></section>
-<section class="sec dark mis"><div class="wrap"><div class="eyebrow">Our mission</div><h2>A community that <em>earns, gives and votes</em> together.</h2>
-<p class="lead">A portion of the profits funds CommYield Philanthropy. Members vote on where the support goes.</p>
-<div class="three"><div><i>Earn</i><span>Useful products that help people with their money.</span></div><div><i>Give</i><span>A portion of the profits funds CommYield Philanthropy.</span></div><div><i>Vote</i><span>One member, one vote on where the support goes.</span></div></div>
-<a class="btn btn-s" href="/mission.html" data-evt="mission_cta">Read our mission</a></div></section>
-<section class="sec join" id="join"><div class="wrap"><div class="eyebrow">Join</div><h2>Join the community.</h2><p class="s" style="">Free to join. Follow the journey, hear about new products and have your say as the community grows.</p>
-<form class="jf" onsubmit="handleJoinSubmit(event)"><input type="text" id="join-name" name="name" placeholder="Your name" required autocomplete="name" aria-label="Your name"><input type="email" id="join-email" name="email" placeholder="Your email" required autocomplete="email" aria-label="Your email"><button class="btn btn-p" type="submit" id="join-btn">Join CommYield</button></form>
-<p class="fine" id="join-status" role="status" aria-live="polite"></p><p class="fine">Free. No credit card required. You will be asked to confirm your email.</p></div></section>
 
-<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of the profits funds CommYield Philanthropy.</div>
-<div class="links"><a href="/">Home</a><a href="/free-planner">Free Planner</a><a href="/shop.html">Shop</a><a href="/mission.html">Our Mission</a><a href="/wishlist.html">Wish List</a></div></div>
+<section class="sec pain"><div class="wrap"><div class="hd"><div class="eyebrow">Where it goes</div><h2>Money rarely leaves all at once.</h2>
+<p>It slips out in amounts too small to notice, on dates nobody remembers.</p></div>
+<div class="pain3">
+<div><b>The charge you forgot</b><span>A plan you stopped using still renews, every month, on a card you no longer check.</span></div>
+<div><b>The bill that rose at renewal</b><span>Phone, internet and insurance creep up a little each year, and the new price becomes normal.</span></div>
+<div><b>The fee nobody questioned</b><span>Bank and card fees slide past on the statement because they have always been there.</span></div>
+</div></div></section>
+
+<section class="sec days-sec" id="system"><div class="wrap"><div class="eyebrow">The 7-Day Money System</div><h2>One place a day. Seven days.</h2>
+<p class="dsub">Each day takes about 20 minutes and ends with one action, so what you find turns into money you keep.</p>
+<ol class="days">
+<li class="on"><i>Day 1</i><b>Subscriptions</b><span>Find the charges you forgot and cancel one.</span><em class="free">Free</em></li>
+<li><i>Day 2</i><b>Fees and interest</b><span>The bank and card charges nobody questions.</span></li>
+<li><i>Day 3</i><b>Phone, internet, insurance</b><span>The bills that crept up at renewal.</span></li>
+<li><i>Day 4</i><b>Food and delivery</b><span>Where the grocery and takeout money really goes.</span></li>
+<li><i>Day 5</i><b>Small leaks</b><span>The small buys and impulse spends that add up.</span></li>
+<li><i>Day 6</i><b>Money you are owed</b><span>Refunds, credits and claims left unclaimed.</span></li>
+<li><i>Day 7</i><b>Lock it in</b><span>Add up what you found and make it stay saved.</span></li>
+</ol>
+<div class="days-cta"><a class="btn btn-p" href="/free-day-1" data-evt="system_day1">Start Day 1 free</a><a class="btn btn-o2" href="https://www.etsy.com/listing/4619774206?utm_source=commyield.com&amp;utm_medium=site&amp;utm_campaign=home&amp;utm_content=system" target="_blank" rel="noopener" data-evt="system_kit_etsy">See the full 7-Day System</a></div>
+</div></section>
+
+<section class="sec dark d1band" id="day1"><div class="wrap"><div>
+<div class="eyebrow">Start free</div>
+<h2>Start with Day 1, <em>free.</em></h2>
+<p class="lead">One timer, one action, one cancelled charge. A step-by-step guide to the first day, sent to your email.</p>
+<div class="d1card" id="get-it">
+<div id="d1-ask">
+<div class="tag">Get Day 1 free</div>
+<form class="d1form" id="d1-form" novalidate><input type="email" id="d1-email" name="email" placeholder="Your email" required autocomplete="email" aria-label="Your email"><button class="btn btn-p" type="submit" id="d1-btn">Send me Day 1 free</button></form>
+<p class="err" id="d1-err" role="status" aria-live="polite"></p>
+<p class="consent">You'll get Day 1 by email today, then three short emails this week. Unsubscribe any time. Educational only, not financial advice.</p>
+<p class="comm">Signing up also makes you part of the CommYield community, where members vote on where support goes.</p>
+</div>
+<div class="d1ok" id="d1-ok" role="status" aria-live="polite">
+<h3>Check your email!</h3>
+<p>Thanks for requesting Day 1. Please confirm your email, and we will send your guide right away.</p>
+<p>We are on a free plan, so we cannot change the wording on the next two screens. Here is what happens:</p>
+<p>1) Open the email titled Confirm your email address, and click Confirm your email, even though it mentions a newsletter.</p>
+<p>2) You will see Thank you! You've signed up for the newsletter! That is confirmation only, not the guide yet.</p>
+<p>3) Then your guide arrives, in an email titled Your Day 1 guide, and the charge you forgot about. Click Download Day 1. If it is not in your inbox in a few minutes, check Spam and Promotions.</p>
+</div>
+</div></div>
+<div class="d1cover"><img src="img/day1-guide-cover.jpg" alt="Cover page of the free Day 1 guide" width="935" height="1210" loading="lazy"></div>
+</div></section>
+
+<section class="sec inside2" style="background:#fff"><div class="wrap"><img src="img/kit.jpg" alt="The 7-Day Money System kit" width="900" height="900" loading="lazy"><div>
+<div class="eyebrow">What is inside</div><h2>Everything for all seven days.</h2>
+<ul>
+<li>A walkthrough for each day</li>
+<li>A worksheet for each day</li>
+<li>Word-for-word scripts for the calls that save the most</li>
+<li>A full-year budget planner, so the savings have somewhere to go</li>
+</ul>
+<!-- Later: this band holds real results from the Day 1 test group. No results are shown until real ones exist. -->
+<div class="price">$49.99 &middot; instant download</div>
+<div class="ctas"><a class="btn btn-p" href="https://www.etsy.com/listing/4619774206?utm_source=commyield.com&amp;utm_medium=site&amp;utm_campaign=home&amp;utm_content=inside" target="_blank" rel="noopener" data-evt="inside_kit_etsy">Get the 7-Day Money System</a></div>
+<p class="fine2">A challenge, not a promise: what you find depends on your own bills and what you act on.</p>
+</div></div></section>
+
+<section class="sec dark mis"><div class="wrap"><div class="eyebrow">Our mission</div><h2>A community that <em>earns, gives and votes</em> together.</h2>
+<p class="lead">A portion of everything we earn is set aside to support others. Members vote on where the support goes.</p>
+<div class="three"><div><i>Earn</i><span>Useful products that help people with their money.</span></div><div><i>Give</i><span>A portion of everything we earn is set aside to support others.</span></div><div><i>Vote</i><span>One member, one vote on where the support goes.</span></div></div>
+<a class="btn btn-s" href="/mission.html" data-evt="mission_cta">Read our mission</a></div></section>
+
+<section class="sec"><div class="wrap"><div class="head"><div><div class="eyebrow">More from CommYield</div><h2>Planners and more.</h2></div><a class="more" href="/shop.html">See all products &rarr;</a></div>
+<div class="cards cards3">
+<div class="card"><div class="im"><img src="img/free-page.jpg" alt="Free budget planner page" loading="lazy"></div><div class="bd"><div class="pill2">Free</div><b>Free Budget Planner</b><span class="d">Money In, Money Out, What's Left. Weekly and monthly sheets to print as often as you need.</span><div class="lk"><a href="/free-planner" data-evt="card_free_planner">Get the free planner</a></div></div></div>
+<div class="card"><div class="im"><img src="img/printable.jpg" alt="Printable Budget Planner" loading="lazy"></div><div class="bd"><div class="pill2">Printable &middot; $13.99</div><b>Printable Budget Planner</b><span class="d">Undated, 12 months. Print single or double sided.</span><div class="lk"><a href="https://www.etsy.com/listing/4619062347?utm_source=commyield.com&amp;utm_medium=site&amp;utm_campaign=home&amp;utm_content=card-printable" target="_blank" rel="noopener" data-evt="printable_etsy">View on Etsy</a></div></div></div>
+<div class="card"><div class="im"><img src="img/p01.jpg" alt="Christmas Planner &amp; Organizer" loading="lazy"></div><div class="bd"><div class="pill2">Paperback</div><b>Christmas Planner &amp; Organizer</b><span class="d">Plan gifts, meals and the budget in one place.</span><div class="lk"><a href="https://www.amazon.com/dp/B0HP7LKHF4" target="_blank" rel="noopener" data-evt="xmas_amazon">View on Amazon</a></div></div></div>
+</div></div></section>
+
+<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of everything we earn is set aside to support others.</div>
+<div class="links"><a href="/">Home</a><a href="#system">7-Day System</a><a href="/free-day-1">Day 1 free</a><a href="/free-planner">Free Planner</a><a href="/shop.html">Shop</a><a href="/mission.html">Our Mission</a><a href="/wishlist.html">Wish List</a></div></div>
 <div class="row" style="margin-top:26px"><div class="soc"><a href="https://ca.pinterest.com/commyield/" target="_blank" rel="noopener">Pinterest</a><a href="https://commyield.etsy.com" target="_blank" rel="noopener">Etsy</a><a href="https://tiktok.com/@commyield" target="_blank" rel="noopener">TikTok</a><a href="https://instagram.com/commyield" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@commyield" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/profile.php?id=61595355338816" target="_blank" rel="noopener">Facebook</a><a href="https://patreon.com/commyield" target="_blank" rel="noopener">Patreon</a><a href="https://x.com/commyield" target="_blank" rel="noopener">X</a></div></div>
-<div class="legal"><div>CommYield is not a registered charity. Contributions are not tax-deductible.</div><div>&copy; 2026 CommYield</div></div></div></footer>
+<div class="legal"><div>CommYield is not a registered charity. Contributions are not tax-deductible. Educational only, not financial advice.</div><div>&copy; 2026 CommYield</div></div></div></footer>
 <script src="app.js"></script>
+<script>
+// Day 1 form on the home page: same MailerLite form as commyield.com/free-day-1 ("Start Day 1 free", 206256774600197589), same JSONP method as the site's join form in app.js.
+(function(){
+  var f=document.getElementById('d1-form'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=document.getElementById('d1-email').value.trim(), btn=document.getElementById('d1-btn'), err=document.getElementById('d1-err');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){err.textContent='Please enter a valid email address.';return;}
+    err.textContent='';btn.textContent='Sending...';btn.disabled=true;
+    var done=false,timer=null;
+    function ok(){ if(done)return; done=true; clearTimeout(timer);
+      document.getElementById('d1-ask').style.display='none'; document.getElementById('d1-ok').style.display='block';
+      try{gtag('event','generate_lead',{method:'day1_form_home',page:location.pathname});}catch(x){} }
+    function fail(){ if(done)return;
+      if(navigator.onLine===false){done=true;clearTimeout(timer);btn.textContent='Send me Day 1 free';btn.disabled=false;err.textContent='Something went wrong. Please try again in a moment.';return;}
+      ok(); }
+    var cb='ml_d1_'+Date.now();
+    window[cb]=function(){ok();var s=document.getElementById('ml-d1-script');if(s)s.remove();};
+    var p=new URLSearchParams({'fields[email]':em,'ml-submit':'1','anticsrf':'true','callback':cb});
+    var s=document.createElement('script'); s.id='ml-d1-script';
+    s.src='https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/subscribe?'+p.toString();
+    s.onerror=fail; timer=setTimeout(fail,8000); document.body.appendChild(s);
+  });
+})();
+</script>
 </body></html>
