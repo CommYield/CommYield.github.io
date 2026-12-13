@@ -1030,7 +1030,7 @@
     new MutationObserver(function () {
       if (getComputedStyle(ok).display !== 'none') {
         if (line) line.style.display = 'none'; if (nx) nx.style.display = 'none';
-        if (!sent) { sent = true; try { gtag('event', 'generate_lead', { method: 'free_planner_form', page: location.pathname }); } catch (e) {} }
+        if (!sent) { sent = true; try { gtag('event', 'generate_lead', { method: 'free_planner_form', page: location.pathname }); gtag('event', 'sign_up_planner', { form_location: 'planner_page', page: location.pathname }); } catch (e) {} }
       }
     }).observe(ok, { attributes: true, attributeFilter: ['style'] });
   })();

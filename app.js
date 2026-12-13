@@ -35,3 +35,10 @@ document.addEventListener('click',function(ev){
   if(!a)return;
   try{gtag('event','cta_click',{cta:a.getAttribute('data-evt'),link_url:a.href});}catch(x){}
 });
+// Etsy click tracking (sign-up tracking build, Dec 11): any link to etsy.com, on every page that loads this file.
+// Etsy does not pass tags back, so this is the only way GA4 sees the hand-off. Beacon transport so the event survives the new tab opening.
+document.addEventListener('click',function(ev){
+  var a=ev.target.closest&&ev.target.closest('a[href*="etsy.com"]');
+  if(!a)return;
+  try{gtag('event','click_etsy',{link_url:a.href,link_text:(a.textContent||'').trim().slice(0,60),placement:a.getAttribute('data-evt')||'',page_path:location.pathname,transport_type:'beacon'});}catch(x){}
+});
