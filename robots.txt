@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://commyield.com/sitemap.xml
