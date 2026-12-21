@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Day 1 door page (funnel 2). Rebuilt Dec 10 2026 by Claude (Opus 5.5) on the live site files and look, following "Website layout and which free door leads - Fable report - Dec 10": landing-page header (logo + Home only), seven-day strip under the form, same button repeated at the bottom, one giving line. Form: "Start the Day 1 Money Find" (206256774600197589), embed 49754974, reCAPTCHA off on the form. FOR G'S REVIEW, not uploaded. -->
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8">
@@ -120,6 +119,12 @@
 .d1-panel .fcard{margin-top:-70px;position:relative;max-width:none;box-shadow:0 30px 60px rgba(0,0,0,.35)}
 @media(max-width:980px){.fp-hero{padding:104px 0 60px}.fp-hero .wrap{grid-template-columns:1fr;gap:30px}.fp-hero h1{max-width:none}.d1-panel{max-width:560px}}
 @media(max-width:560px){.fp-hero{padding:96px 0 50px}.fp-hero h1{font-size:36px}.d1-ticks{display:none}.d1-peek{height:120px;margin:0 14px}.d1-panel .fcard{margin-top:-50px;padding:22px 20px 18px}.d1-ticks{font-size:16px}}
+/* Dec 21 top A: "How many subscriptions did you guess?" Rules apply to the top section only. */
+.fp-hero .sub.sol{margin-top:10px;font-weight:700;color:var(--cream)}
+.fp-hero .fcard #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent{display:none !important}
+.fp-hero .d1-src{margin-top:12px;font-size:12px;line-height:1.4;color:var(--soft);opacity:.85}
+@media(max-width:980px){.fp-hero .d1-peek{display:none}.fp-hero .d1-panel .fcard{margin-top:0}}
+@media(max-width:560px){.fp-hero{padding:80px 0 40px}.fp-hero .wrap{gap:14px}.fp-hero .eyebrow{margin-bottom:8px;font-size:11.5px;letter-spacing:.14em}.fp-hero h1{font-size:31px;line-height:1.1;margin:0}.fp-hero .sub{margin-top:10px;font-size:16.5px;line-height:1.42}.fp-hero .sub.sol{margin-top:8px}.fp-hero .d1-panel .fcard{margin-top:0;padding:16px}.fp-hero .fcard #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0 !important}.fp-hero .fcard .consent{font-size:12.5px;margin-top:10px}}
 </style>
 </head>
 <body>
@@ -127,19 +132,14 @@
 <a class="homelink" href="/" data-evt="day1_home_link">Home</a></div></header>
 
 <section class="hero fp-hero"><div class="wrap"><div>
-<div class="eyebrow">Free: the Day 1 Money Find, from the 7-Day Money System</div>
-<h1>Find the subscriptions you <em>forgot</em> you're paying for.</h1>
-<p class="sub">A free, step-by-step guide to Day 1: one timer, one action, one cancelled charge.</p>
-<ul class="d1-ticks">
-<li>One task: cancel or downgrade one subscription</li>
-<li>About 20 minutes, with a step-by-step guide</li>
-<li>Free, sent to your email. Unsubscribe any time</li>
-</ul>
+<div class="eyebrow">Free 20-minute subscription check</div>
+<h1>How many subscriptions did you <em>guess</em>?</h1>
+<p class="sub">In one survey, people guessed they spent $86 a month. Listed out, it was $219.</p>
+<p class="sub sol">Put yours on one page and see the real number.</p>
 </div>
 <div class="d1-panel">
 <div class="d1-peek"><img src="img/day1-guide-top.jpg" alt="First page of the free Day 1 guide, The Subscription Hunt" width="935" height="705"></div>
 <div class="fcard" id="get-it">
-<div class="tag">Get the Day 1 Money Find</div>
 <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1793197");</style>
     <style type="text/css">
     /* LOADER */
@@ -974,7 +974,7 @@
 
               <div class="ml-form-embedSubmit">
                 
-                  <button type="submit" class="primary">Send me the Day 1 Money Find</button>
+                  <button type="submit" class="primary">Send me the free check</button>
                 
                 <button disabled="disabled" style="display: none;" type="button" class="loading">
                   <div class="ml-form-embedSubmitLoad"></div>
@@ -1022,9 +1022,9 @@
             fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
         </script>
 
-<p class="consent" id="consent-line">Next: we'll email you a button. Tap it and the Day 1 Money Find opens right away, then three short emails this week. Unsubscribe any time. Educational only, not financial advice.</p>
-<p class="nextstep" id="next-line">After you ask for Day 1, follow the instructions on the next screen.</p>
+<p class="consent" id="consent-line">No app. No bank login. Confirm the email we send and the guide opens, then three short emails this week. Unsubscribe any time.</p>
 </div>
+<p class="d1-src">C+R Research, 1,000 US consumers, 2022. Educational only, not financial advice.</p>
 </div>
 
 </div></section>
@@ -1073,9 +1073,9 @@
 <p class="note">A challenge, not a promise: what you find depends on your own bills and what you act on.</p></div>
 <img src="img/kit.jpg" alt="The 7-Day Money System kit" width="900" height="900" loading="lazy"></div></section>
 
-<p class="mission">CommYield is a startup mission brand. A portion of everything we earn is set aside to support others. Educational only, not financial advice.</p>
+<p class="mission">CommYield is a startup mission brand. A portion of proceeds is set aside to support others. Educational only, not financial advice.</p>
 
-<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of everything we earn is set aside to support others.</div>
+<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of proceeds is set aside to support others.</div>
 <div class="links"><a href="/">Home</a><a href="/free-planner">Free Planner</a><a href="/shop.html">Shop</a><a href="/mission.html">Our Mission</a><a href="/wishlist.html">Wish List</a></div></div>
 <div class="row" style="margin-top:26px"><div class="soc"><a href="https://ca.pinterest.com/commyield/" target="_blank" rel="noopener">Pinterest</a><a href="https://commyield.etsy.com" target="_blank" rel="noopener">Etsy</a><a href="https://tiktok.com/@commyield" target="_blank" rel="noopener">TikTok</a><a href="https://instagram.com/commyield" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@commyield" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/profile.php?id=61595355338816" target="_blank" rel="noopener">Facebook</a><a href="https://patreon.com/commyield" target="_blank" rel="noopener">Patreon</a><a href="https://x.com/commyield" target="_blank" rel="noopener">X</a></div></div>
 <div class="legal"><div>CommYield is not a registered charity. Contributions are not tax-deductible.</div><div><a href="/privacy.html" style="color:inherit">Privacy</a> &middot; <a href="/terms.html" style="color:inherit">Terms</a> &middot; &copy; 2026 CommYield</div></div></div></footer>
