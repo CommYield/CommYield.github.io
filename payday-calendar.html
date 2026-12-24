@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 Biweekly Pay Calendar: Three-Paycheck Months | CommYield</title>
+<meta name="description" content="Paid every two weeks? Pick your payday and see all of your 2027 pay dates, with the months that bring three paychecks marked. Free, with a one-page printable.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://commyield.com/payday-calendar">
+<meta name="theme-color" content="#06110D">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://commyield.com/payday-calendar">
+<meta property="og:title" content="2027 Biweekly Pay Calendar: Find Your Three-Paycheck Months">
+<meta property="og:description" content="Pick your payday. See every pay date in 2027. Free, no email needed.">
+<meta property="og:site_name" content="CommYield">
+<meta property="og:image" content="https://commyield.com/social-card-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CommYield tree logo. Fund What Matters Together. Join the community at commyield.com">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CYG6SSP0XV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYG6SSP0XV');</script>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* 2027 payday calendar. Built Dec 22 2026 on the live styles.css. Fonts: the small files made for the January door, full files as fallback. */
+@font-face{font-family:"CY Display";src:url(fonts/InterDisplay-Bold-latin.woff) format("woff"),url(fonts/InterDisplay-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Regular-latin.woff) format("woff"),url(fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Bold-latin.woff) format("woff"),url(fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+#side #get-it .ml-form-embedContainer,#side #get-it .ml-form-embedWrapper,#side #get-it .ml-form-align-center{display:block !important;width:100% !important;max-width:none !important;background:transparent !important;border:0 !important}
+#side #get-it .ml-form-embedBody,#side #get-it .ml-form-successBody{padding:0 !important}
+#side #get-it .ml-form-embedBody .ml-form-embedContent{display:none !important}
+#side #get-it .ml-form-embedBody .ml-form-formContent{margin:0 0 10px !important}
+#side #get-it .ml-form-fieldRow input{display:block;box-sizing:border-box !important;width:100% !important;height:auto !important;font-family:"CY",sans-serif !important;font-size:17px !important;line-height:1.35 !important;color:var(--ink) !important;background:#fff !important;border:1.5px solid #a9a397 !important;border-radius:50px !important;padding:14px 22px !important}
+#side #get-it .ml-form-fieldRow input::placeholder{color:var(--muted) !important}
+#side #get-it .ml-form-fieldRow input:focus{outline:2px solid var(--bg2) !important;outline-offset:2px}
+#side #get-it .ml-form-embedSubmit{float:none !important;margin:0 !important;width:100% !important}
+#side #get-it .ml-form-embedSubmit button{width:100% !important;box-sizing:border-box !important;font-family:"CY",sans-serif !important;font-size:18px !important;font-weight:700 !important;line-height:1.3 !important;color:var(--accink) !important;background-color:var(--acc) !important;border:0 !important;border-radius:50px !important;padding:16px !important;cursor:pointer}
+#side #get-it .ml-form-embedSubmit button:hover{background-color:#f7c9c6 !important}
+#side #get-it .ml-form-embedSubmit button:focus-visible{outline:2px solid var(--bg2) !important;outline-offset:2px}
+#side #get-it .ml-form-successContent{margin:0 !important;text-align:left !important}
+#side #get-it .ml-form-successContent h4{font-family:"CY Display","CY",sans-serif !important;font-size:26px !important;font-weight:700 !important;line-height:1.15 !important;color:var(--ink) !important;margin:0 0 10px !important}
+#side #get-it .ml-form-successContent p{font-family:"CY",sans-serif !important;font-size:16px !important;line-height:1.5 !important;color:var(--ink) !important;margin:0 0 8px !important}
+.pc{padding:118px 0 46px}
+.pc .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px}
+.pc .eyebrow{letter-spacing:.2em;margin-bottom:14px}
+.pc h1{font-size:clamp(38px,4.2vw,58px);line-height:1.05}
+.pc .sub{margin-top:16px;font-size:19px}
+.pick{background:var(--cream);color:var(--ink);border-radius:24px;padding:24px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.pick fieldset{border:0;margin:0 0 16px}
+.pick legend{font-weight:700;font-size:16px;margin-bottom:9px}
+.pick .row{display:flex;gap:8px;flex-wrap:wrap}
+.pick label{position:relative;flex:1 1 auto}
+.pick input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.pick label span{display:block;text-align:center;padding:12px 8px;border:1.5px solid #a9a397;border-radius:40px;background:#fff;font-size:16px;line-height:1.2}
+.pick input:checked+span{background:var(--bg2);border-color:var(--bg2);color:#fff;font-weight:700}
+.pick input:focus-visible+span{outline:3px solid var(--accd);outline-offset:2px}
+.ans{border-top:1px solid #ddd5c8;padding-top:16px}
+.ans .big{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.ans p{margin-top:6px;font-size:16px;color:#374151}
+.ans .dl a{font-weight:700;color:var(--bg2)}
+.low>div{max-width:860px}
+.tb small{white-space:nowrap}
+.body.sec{padding:46px 0 60px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:44px;align-items:start}
+.year{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.mo{background:#fff;border:1.5px solid #e3ddd2;border-radius:16px;padding:14px 12px 12px}
+.mo h3{font-size:18px;display:flex;justify-content:space-between;align-items:center;gap:6px;margin:0 4px 8px;min-height:24px}
+.mo .tag{display:none;font:700 12px/1 "CY",sans-serif;letter-spacing:0;background:var(--acc);color:var(--accink);border-radius:20px;padding:6px 9px;white-space:nowrap}
+.mo.x3{border-color:var(--accd);box-shadow:0 0 0 1.5px var(--accd)}.mo.x3 .tag{display:block}
+.mo table{width:100%;border-collapse:collapse;table-layout:fixed}
+.mo th{font-size:12px;color:var(--muted);font-weight:400;padding:2px 0}.mo abbr{text-decoration:none}
+.mo td{text-align:center;font-size:14.5px;height:30px;padding:0;color:#374151}
+.mo td.we{color:#6b7280}.mo td.ho{text-decoration:underline dotted;text-underline-offset:4px}
+.mo td.pay{font-weight:700;color:#fff;background:radial-gradient(circle,var(--bg2) 14px,transparent 14.6px)}
+.mo.x3 td.pay{background:radial-gradient(circle,var(--accd) 14px,transparent 14.6px)}
+.key{font-size:14.5px;color:var(--muted);margin:14px 2px 0}
+#side{position:sticky;top:20px;display:grid;gap:18px}
+.box{background:#fff;border:1px solid #e3ddd2;border-radius:20px;padding:22px}
+.box h2,.fcard h2{font-size:24px;line-height:1.12}
+.box p,.fcard p{font-size:16px;color:#374151;margin:8px 0 14px}
+.box .btn{display:block}
+.btn-g{background:var(--bg2);color:#fff}.btn-g:hover{background:#0f4a38}
+.fcard{background:#fff;border:1px solid #e3ddd2;color:var(--ink);border-radius:20px;padding:22px}
+.fcard .consent{font-size:13.5px;line-height:1.45;color:var(--muted);margin:12px 0 0}
+.tb{margin-top:44px}.tb h2,.qa h2{font-size:clamp(26px,3vw,36px)}
+.tb table{width:100%;border-collapse:collapse;margin-top:18px;background:#fff;border-radius:16px;overflow:hidden}
+.tb th,.tb td{text-align:left;padding:13px 14px;border-bottom:1px solid #ece6db;font-size:16px;vertical-align:top}
+.tb td b{display:block}.tb small{color:var(--muted);font-size:13.5px}
+.qa{margin-top:44px}.qa h3{font-size:20px;margin:22px 0 6px}.qa p{font-size:17px;color:#374151;max-width:720px}
+.quiet{border-top:1px solid #e3ddd2;padding:26px 0 36px;font-size:14px;color:var(--muted)}.quiet p+p{margin-top:8px}.quiet a,.consent a{color:inherit;text-decoration:underline}
+@media(max-width:980px){.pc{padding:96px 0 40px}.pc .wrap,.two{grid-template-columns:minmax(0,1fr);gap:28px}#side{position:static;grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.top .wrap{height:58px}.top .logo{font-size:20px}.top .logo img{width:32px;height:32px}.wrap{padding:0 18px}.pc{padding:66px 0 28px}.pc .wrap{gap:18px}.pc .eyebrow{font-size:11.5px;letter-spacing:.13em;margin-bottom:8px}.pc h1{font-size:30px}.pc .sub{margin-top:10px;font-size:16px;line-height:1.4}.pick{padding:16px;border-radius:20px}.pick .row{gap:6px}.pick label span{padding:12px 4px;font-size:15px}.pick .d label{flex:1 1 0}.pick fieldset{margin-bottom:12px}.ans .big{font-size:25px}.body.sec{padding:26px 0 44px}.year{grid-template-columns:minmax(0,1fr);gap:14px}.mo td{height:38px;font-size:16px}.mo td.pay,.mo.x3 td.pay{background-size:100% 100%}.tb th,.tb td{padding:11px 9px;font-size:15px}}
+</style>
+</head>
+<body>
+<header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
+<main>
+<section class="hero pc"><div class="wrap">
+<div>
+<div class="eyebrow">Free 2027 biweekly pay calendar</div>
+<h1>Two months in 2027 bring a <em>third</em> paycheck. Which ones are yours?</h1>
+<p class="sub">Rent comes twelve times a year. Paid every two weeks, you get about twenty-six checks. Pick your payday and see where they all fall.</p>
+</div>
+<form class="pick" id="pick" onsubmit="return false">
+<fieldset><legend>What day are you paid?</legend><div class="row d"><label><input type="radio" name="d" value="0" aria-label="Monday"><span>Mon</span></label><label><input type="radio" name="d" value="1" aria-label="Tuesday"><span>Tue</span></label><label><input type="radio" name="d" value="2" aria-label="Wednesday"><span>Wed</span></label><label><input type="radio" name="d" value="3" aria-label="Thursday"><span>Thu</span></label><label><input type="radio" name="d" value="4" checked aria-label="Friday"><span>Fri</span></label></div></fieldset>
+<fieldset><legend>Your first payday in January 2027</legend><div class="row"><label><input type="radio" name="s" value="0" checked><span id="s0">Jan 8</span></label><label><input type="radio" name="s" value="1"><span id="s1">Jan 1 or 15</span></label></div></fieldset>
+<div class="ans" aria-live="polite"><div class="big" id="big">April and October</div><p id="line">Three paychecks in each. 26 paydays in 2027.</p><p class="dl"><a href="2027-biweekly-payday-calendar.pdf" download data-evt="payday_calendar_pdf_top">Get the one-page printable</a></p></div>
+</form>
+</div></section>
+<section class="body sec"><div class="wrap two">
+<div>
+<div class="year" id="year"><div class="mo" data-m="1"><h3>January<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wB"><td></td><td></td><td></td><td></td><td></td><td data-d="2027-01-01" class="ho" title="New Year's Day, banks closed">1</td><td data-d="2027-01-02" class="we">2</td></tr><tr class="wA"><td data-d="2027-01-03" class="we">3</td><td data-d="2027-01-04">4</td><td data-d="2027-01-05">5</td><td data-d="2027-01-06">6</td><td data-d="2027-01-07">7</td><td data-d="2027-01-08" class="pay">8</td><td data-d="2027-01-09" class="we">9</td></tr><tr class="wB"><td data-d="2027-01-10" class="we">10</td><td data-d="2027-01-11">11</td><td data-d="2027-01-12">12</td><td data-d="2027-01-13">13</td><td data-d="2027-01-14">14</td><td data-d="2027-01-15">15</td><td data-d="2027-01-16" class="we">16</td></tr><tr class="wA"><td data-d="2027-01-17" class="we">17</td><td data-d="2027-01-18" class="ho" title="Martin Luther King Jr. Day, banks closed">18</td><td data-d="2027-01-19">19</td><td data-d="2027-01-20">20</td><td data-d="2027-01-21">21</td><td data-d="2027-01-22" class="pay">22</td><td data-d="2027-01-23" class="we">23</td></tr><tr class="wB"><td data-d="2027-01-24" class="we">24</td><td data-d="2027-01-25">25</td><td data-d="2027-01-26">26</td><td data-d="2027-01-27">27</td><td data-d="2027-01-28">28</td><td data-d="2027-01-29">29</td><td data-d="2027-01-30" class="we">30</td></tr><tr class="wA"><td data-d="2027-01-31" class="we">31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="2"><h3>February<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td data-d="2027-02-01">1</td><td data-d="2027-02-02">2</td><td data-d="2027-02-03">3</td><td data-d="2027-02-04">4</td><td data-d="2027-02-05" class="pay">5</td><td data-d="2027-02-06" class="we">6</td></tr><tr class="wB"><td data-d="2027-02-07" class="we">7</td><td data-d="2027-02-08">8</td><td data-d="2027-02-09">9</td><td data-d="2027-02-10">10</td><td data-d="2027-02-11">11</td><td data-d="2027-02-12">12</td><td data-d="2027-02-13" class="we">13</td></tr><tr class="wA"><td data-d="2027-02-14" class="we">14</td><td data-d="2027-02-15" class="ho" title="Presidents Day, banks closed">15</td><td data-d="2027-02-16">16</td><td data-d="2027-02-17">17</td><td data-d="2027-02-18">18</td><td data-d="2027-02-19" class="pay">19</td><td data-d="2027-02-20" class="we">20</td></tr><tr class="wB"><td data-d="2027-02-21" class="we">21</td><td data-d="2027-02-22">22</td><td data-d="2027-02-23">23</td><td data-d="2027-02-24">24</td><td data-d="2027-02-25">25</td><td data-d="2027-02-26">26</td><td data-d="2027-02-27" class="we">27</td></tr><tr class="wA"><td data-d="2027-02-28" class="we">28</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="3"><h3>March<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td data-d="2027-03-01">1</td><td data-d="2027-03-02">2</td><td data-d="2027-03-03">3</td><td data-d="2027-03-04">4</td><td data-d="2027-03-05" class="pay">5</td><td data-d="2027-03-06" class="we">6</td></tr><tr class="wB"><td data-d="2027-03-07" class="we">7</td><td data-d="2027-03-08">8</td><td data-d="2027-03-09">9</td><td data-d="2027-03-10">10</td><td data-d="2027-03-11">11</td><td data-d="2027-03-12">12</td><td data-d="2027-03-13" class="we">13</td></tr><tr class="wA"><td data-d="2027-03-14" class="we">14</td><td data-d="2027-03-15">15</td><td data-d="2027-03-16">16</td><td data-d="2027-03-17">17</td><td data-d="2027-03-18">18</td><td data-d="2027-03-19" class="pay">19</td><td data-d="2027-03-20" class="we">20</td></tr><tr class="wB"><td data-d="2027-03-21" class="we">21</td><td data-d="2027-03-22">22</td><td data-d="2027-03-23">23</td><td data-d="2027-03-24">24</td><td data-d="2027-03-25">25</td><td data-d="2027-03-26">26</td><td data-d="2027-03-27" class="we">27</td></tr><tr class="wA"><td data-d="2027-03-28" class="we">28</td><td data-d="2027-03-29">29</td><td data-d="2027-03-30">30</td><td data-d="2027-03-31">31</td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo x3" data-m="4"><h3>April<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td></td><td></td><td></td><td data-d="2027-04-01">1</td><td data-d="2027-04-02" class="pay">2</td><td data-d="2027-04-03" class="we">3</td></tr><tr class="wB"><td data-d="2027-04-04" class="we">4</td><td data-d="2027-04-05">5</td><td data-d="2027-04-06">6</td><td data-d="2027-04-07">7</td><td data-d="2027-04-08">8</td><td data-d="2027-04-09">9</td><td data-d="2027-04-10" class="we">10</td></tr><tr class="wA"><td data-d="2027-04-11" class="we">11</td><td data-d="2027-04-12">12</td><td data-d="2027-04-13">13</td><td data-d="2027-04-14">14</td><td data-d="2027-04-15">15</td><td data-d="2027-04-16" class="pay">16</td><td data-d="2027-04-17" class="we">17</td></tr><tr class="wB"><td data-d="2027-04-18" class="we">18</td><td data-d="2027-04-19">19</td><td data-d="2027-04-20">20</td><td data-d="2027-04-21">21</td><td data-d="2027-04-22">22</td><td data-d="2027-04-23">23</td><td data-d="2027-04-24" class="we">24</td></tr><tr class="wA"><td data-d="2027-04-25" class="we">25</td><td data-d="2027-04-26">26</td><td data-d="2027-04-27">27</td><td data-d="2027-04-28">28</td><td data-d="2027-04-29">29</td><td data-d="2027-04-30" class="pay">30</td><td></td></tr></tbody></table></div><div class="mo" data-m="5"><h3>May<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td></td><td></td><td></td><td></td><td></td><td data-d="2027-05-01" class="we">1</td></tr><tr class="wB"><td data-d="2027-05-02" class="we">2</td><td data-d="2027-05-03">3</td><td data-d="2027-05-04">4</td><td data-d="2027-05-05">5</td><td data-d="2027-05-06">6</td><td data-d="2027-05-07">7</td><td data-d="2027-05-08" class="we">8</td></tr><tr class="wA"><td data-d="2027-05-09" class="we">9</td><td data-d="2027-05-10">10</td><td data-d="2027-05-11">11</td><td data-d="2027-05-12">12</td><td data-d="2027-05-13">13</td><td data-d="2027-05-14" class="pay">14</td><td data-d="2027-05-15" class="we">15</td></tr><tr class="wB"><td data-d="2027-05-16" class="we">16</td><td data-d="2027-05-17">17</td><td data-d="2027-05-18">18</td><td data-d="2027-05-19">19</td><td data-d="2027-05-20">20</td><td data-d="2027-05-21">21</td><td data-d="2027-05-22" class="we">22</td></tr><tr class="wA"><td data-d="2027-05-23" class="we">23</td><td data-d="2027-05-24">24</td><td data-d="2027-05-25">25</td><td data-d="2027-05-26">26</td><td data-d="2027-05-27">27</td><td data-d="2027-05-28" class="pay">28</td><td data-d="2027-05-29" class="we">29</td></tr><tr class="wB"><td data-d="2027-05-30" class="we">30</td><td data-d="2027-05-31" class="ho" title="Memorial Day, banks closed">31</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="6"><h3>June<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wB"><td></td><td></td><td data-d="2027-06-01">1</td><td data-d="2027-06-02">2</td><td data-d="2027-06-03">3</td><td data-d="2027-06-04">4</td><td data-d="2027-06-05" class="we">5</td></tr><tr class="wA"><td data-d="2027-06-06" class="we">6</td><td data-d="2027-06-07">7</td><td data-d="2027-06-08">8</td><td data-d="2027-06-09">9</td><td data-d="2027-06-10">10</td><td data-d="2027-06-11" class="pay">11</td><td data-d="2027-06-12" class="we">12</td></tr><tr class="wB"><td data-d="2027-06-13" class="we">13</td><td data-d="2027-06-14">14</td><td data-d="2027-06-15">15</td><td data-d="2027-06-16">16</td><td data-d="2027-06-17">17</td><td data-d="2027-06-18">18</td><td data-d="2027-06-19" class="we">19</td></tr><tr class="wA"><td data-d="2027-06-20" class="we">20</td><td data-d="2027-06-21">21</td><td data-d="2027-06-22">22</td><td data-d="2027-06-23">23</td><td data-d="2027-06-24">24</td><td data-d="2027-06-25" class="pay">25</td><td data-d="2027-06-26" class="we">26</td></tr><tr class="wB"><td data-d="2027-06-27" class="we">27</td><td data-d="2027-06-28">28</td><td data-d="2027-06-29">29</td><td data-d="2027-06-30">30</td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="7"><h3>July<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wB"><td></td><td></td><td></td><td></td><td data-d="2027-07-01">1</td><td data-d="2027-07-02">2</td><td data-d="2027-07-03" class="we">3</td></tr><tr class="wA"><td data-d="2027-07-04" class="we">4</td><td data-d="2027-07-05" class="ho" title="Independence Day, observed, banks closed">5</td><td data-d="2027-07-06">6</td><td data-d="2027-07-07">7</td><td data-d="2027-07-08">8</td><td data-d="2027-07-09" class="pay">9</td><td data-d="2027-07-10" class="we">10</td></tr><tr class="wB"><td data-d="2027-07-11" class="we">11</td><td data-d="2027-07-12">12</td><td data-d="2027-07-13">13</td><td data-d="2027-07-14">14</td><td data-d="2027-07-15">15</td><td data-d="2027-07-16">16</td><td data-d="2027-07-17" class="we">17</td></tr><tr class="wA"><td data-d="2027-07-18" class="we">18</td><td data-d="2027-07-19">19</td><td data-d="2027-07-20">20</td><td data-d="2027-07-21">21</td><td data-d="2027-07-22">22</td><td data-d="2027-07-23" class="pay">23</td><td data-d="2027-07-24" class="we">24</td></tr><tr class="wB"><td data-d="2027-07-25" class="we">25</td><td data-d="2027-07-26">26</td><td data-d="2027-07-27">27</td><td data-d="2027-07-28">28</td><td data-d="2027-07-29">29</td><td data-d="2027-07-30">30</td><td data-d="2027-07-31" class="we">31</td></tr></tbody></table></div><div class="mo" data-m="8"><h3>August<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td data-d="2027-08-01" class="we">1</td><td data-d="2027-08-02">2</td><td data-d="2027-08-03">3</td><td data-d="2027-08-04">4</td><td data-d="2027-08-05">5</td><td data-d="2027-08-06" class="pay">6</td><td data-d="2027-08-07" class="we">7</td></tr><tr class="wB"><td data-d="2027-08-08" class="we">8</td><td data-d="2027-08-09">9</td><td data-d="2027-08-10">10</td><td data-d="2027-08-11">11</td><td data-d="2027-08-12">12</td><td data-d="2027-08-13">13</td><td data-d="2027-08-14" class="we">14</td></tr><tr class="wA"><td data-d="2027-08-15" class="we">15</td><td data-d="2027-08-16">16</td><td data-d="2027-08-17">17</td><td data-d="2027-08-18">18</td><td data-d="2027-08-19">19</td><td data-d="2027-08-20" class="pay">20</td><td data-d="2027-08-21" class="we">21</td></tr><tr class="wB"><td data-d="2027-08-22" class="we">22</td><td data-d="2027-08-23">23</td><td data-d="2027-08-24">24</td><td data-d="2027-08-25">25</td><td data-d="2027-08-26">26</td><td data-d="2027-08-27">27</td><td data-d="2027-08-28" class="we">28</td></tr><tr class="wA"><td data-d="2027-08-29" class="we">29</td><td data-d="2027-08-30">30</td><td data-d="2027-08-31">31</td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="9"><h3>September<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td></td><td></td><td data-d="2027-09-01">1</td><td data-d="2027-09-02">2</td><td data-d="2027-09-03" class="pay">3</td><td data-d="2027-09-04" class="we">4</td></tr><tr class="wB"><td data-d="2027-09-05" class="we">5</td><td data-d="2027-09-06" class="ho" title="Labor Day, banks closed">6</td><td data-d="2027-09-07">7</td><td data-d="2027-09-08">8</td><td data-d="2027-09-09">9</td><td data-d="2027-09-10">10</td><td data-d="2027-09-11" class="we">11</td></tr><tr class="wA"><td data-d="2027-09-12" class="we">12</td><td data-d="2027-09-13">13</td><td data-d="2027-09-14">14</td><td data-d="2027-09-15">15</td><td data-d="2027-09-16">16</td><td data-d="2027-09-17" class="pay">17</td><td data-d="2027-09-18" class="we">18</td></tr><tr class="wB"><td data-d="2027-09-19" class="we">19</td><td data-d="2027-09-20">20</td><td data-d="2027-09-21">21</td><td data-d="2027-09-22">22</td><td data-d="2027-09-23">23</td><td data-d="2027-09-24">24</td><td data-d="2027-09-25" class="we">25</td></tr><tr class="wA"><td data-d="2027-09-26" class="we">26</td><td data-d="2027-09-27">27</td><td data-d="2027-09-28">28</td><td data-d="2027-09-29">29</td><td data-d="2027-09-30">30</td><td></td><td></td></tr></tbody></table></div><div class="mo x3" data-m="10"><h3>October<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wA"><td></td><td></td><td></td><td></td><td></td><td data-d="2027-10-01" class="pay">1</td><td data-d="2027-10-02" class="we">2</td></tr><tr class="wB"><td data-d="2027-10-03" class="we">3</td><td data-d="2027-10-04">4</td><td data-d="2027-10-05">5</td><td data-d="2027-10-06">6</td><td data-d="2027-10-07">7</td><td data-d="2027-10-08">8</td><td data-d="2027-10-09" class="we">9</td></tr><tr class="wA"><td data-d="2027-10-10" class="we">10</td><td data-d="2027-10-11" class="ho" title="Columbus Day, banks closed">11</td><td data-d="2027-10-12">12</td><td data-d="2027-10-13">13</td><td data-d="2027-10-14">14</td><td data-d="2027-10-15" class="pay">15</td><td data-d="2027-10-16" class="we">16</td></tr><tr class="wB"><td data-d="2027-10-17" class="we">17</td><td data-d="2027-10-18">18</td><td data-d="2027-10-19">19</td><td data-d="2027-10-20">20</td><td data-d="2027-10-21">21</td><td data-d="2027-10-22">22</td><td data-d="2027-10-23" class="we">23</td></tr><tr class="wA"><td data-d="2027-10-24" class="we">24</td><td data-d="2027-10-25">25</td><td data-d="2027-10-26">26</td><td data-d="2027-10-27">27</td><td data-d="2027-10-28">28</td><td data-d="2027-10-29" class="pay">29</td><td data-d="2027-10-30" class="we">30</td></tr><tr class="wB"><td data-d="2027-10-31" class="we">31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="11"><h3>November<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wB"><td></td><td data-d="2027-11-01">1</td><td data-d="2027-11-02">2</td><td data-d="2027-11-03">3</td><td data-d="2027-11-04">4</td><td data-d="2027-11-05">5</td><td data-d="2027-11-06" class="we">6</td></tr><tr class="wA"><td data-d="2027-11-07" class="we">7</td><td data-d="2027-11-08">8</td><td data-d="2027-11-09">9</td><td data-d="2027-11-10">10</td><td data-d="2027-11-11" class="ho" title="Veterans Day, banks closed">11</td><td data-d="2027-11-12" class="pay">12</td><td data-d="2027-11-13" class="we">13</td></tr><tr class="wB"><td data-d="2027-11-14" class="we">14</td><td data-d="2027-11-15">15</td><td data-d="2027-11-16">16</td><td data-d="2027-11-17">17</td><td data-d="2027-11-18">18</td><td data-d="2027-11-19">19</td><td data-d="2027-11-20" class="we">20</td></tr><tr class="wA"><td data-d="2027-11-21" class="we">21</td><td data-d="2027-11-22">22</td><td data-d="2027-11-23">23</td><td data-d="2027-11-24">24</td><td data-d="2027-11-25" class="ho" title="Thanksgiving Day, banks closed">25</td><td data-d="2027-11-26" class="pay">26</td><td data-d="2027-11-27" class="we">27</td></tr><tr class="wB"><td data-d="2027-11-28" class="we">28</td><td data-d="2027-11-29">29</td><td data-d="2027-11-30">30</td><td></td><td></td><td></td><td></td></tr></tbody></table></div><div class="mo" data-m="12"><h3>December<span class="tag">3 paydays</span></h3><table><thead><tr><th scope="col"><abbr title="Sunday">S</abbr></th><th scope="col"><abbr title="Monday">M</abbr></th><th scope="col"><abbr title="Tuesday">T</abbr></th><th scope="col"><abbr title="Wednesday">W</abbr></th><th scope="col"><abbr title="Thursday">T</abbr></th><th scope="col"><abbr title="Friday">F</abbr></th><th scope="col"><abbr title="Saturday">S</abbr></th></tr></thead><tbody><tr class="wB"><td></td><td></td><td></td><td data-d="2027-12-01">1</td><td data-d="2027-12-02">2</td><td data-d="2027-12-03">3</td><td data-d="2027-12-04" class="we">4</td></tr><tr class="wA"><td data-d="2027-12-05" class="we">5</td><td data-d="2027-12-06">6</td><td data-d="2027-12-07">7</td><td data-d="2027-12-08">8</td><td data-d="2027-12-09">9</td><td data-d="2027-12-10" class="pay">10</td><td data-d="2027-12-11" class="we">11</td></tr><tr class="wB"><td data-d="2027-12-12" class="we">12</td><td data-d="2027-12-13">13</td><td data-d="2027-12-14">14</td><td data-d="2027-12-15">15</td><td data-d="2027-12-16">16</td><td data-d="2027-12-17">17</td><td data-d="2027-12-18" class="we">18</td></tr><tr class="wA"><td data-d="2027-12-19" class="we">19</td><td data-d="2027-12-20">20</td><td data-d="2027-12-21">21</td><td data-d="2027-12-22">22</td><td data-d="2027-12-23">23</td><td data-d="2027-12-24" class="pay">24</td><td data-d="2027-12-25" class="we">25</td></tr><tr class="wB"><td data-d="2027-12-26" class="we">26</td><td data-d="2027-12-27">27</td><td data-d="2027-12-28">28</td><td data-d="2027-12-29">29</td><td data-d="2027-12-30">30</td><td data-d="2027-12-31">31</td><td></td></tr></tbody></table></div></div>
+<p class="key">Filled circles are your paydays. Outlined months have three. Dotted dates are US bank holidays.</p>
+</div>
+<aside id="side">
+<div class="box"><h2>Put it on the fridge</h2><p>The whole year on one page, for any payday. No email needed.</p><a class="btn btn-g" href="2027-biweekly-payday-calendar.pdf" download data-evt="payday_calendar_pdf">Download the printable (PDF)</a></div>
+<!-- ============ SPREADSHEET LINE. HIDDEN. Show only after G has listed the spreadsheet: remove "hidden" and replace SPREADSHEET-LINK.
+     If the six-paycheck file is the one listed, change "for the whole year" to "for your next six paychecks". ============ -->
+<div class="box" id="sheet-line" hidden><h2>Now add the bills</h2><p>The Paycheck Budget Spreadsheet puts each bill on the payday that has to cover it, for the whole year. $9.99.</p><a class="btn btn-o" href="SPREADSHEET-LINK" data-evt="payday_calendar_to_sheet">See the spreadsheet</a></div>
+<div class="fcard" id="get-it"><h2>Which charges are waiting for that payday?</h2><p>The Day 1 Money Find is a free 20-minute check for subscriptions you forgot. We send it by email.</p>
+
+<style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1793197");</style>
+    <style type="text/css">
+    /* LOADER */
+    .ml-form-embedSubmitLoad {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+    }
+    .g-recaptcha {
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    transform-origin: 0 0;
+    -webkit-transform-origin: 0 0;
+    height: ;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+    .ml-form-embedSubmitLoad:after {
+      content: " ";
+      display: block;
+      width: 11px;
+      height: 11px;
+      margin: 1px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    border-color: #ffffff #ffffff #ffffff transparent;
+    animation: ml-form-embedSubmitLoad 1.2s linear infinite;
+    }
+    @keyframes ml-form-embedSubmitLoad {
+      0% {
+      transform: rotate(0deg);
+      }
+      100% {
+      transform: rotate(360deg);
+      }
+    }
+      #mlb2-49754974.ml-form-embedContainer {
+        box-sizing: border-box;
+        display: table;
+        margin: 0 auto;
+        position: static;
+        width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer h4,
+      #mlb2-49754974.ml-form-embedContainer p,
+      #mlb2-49754974.ml-form-embedContainer span,
+      #mlb2-49754974.ml-form-embedContainer button {
+        text-transform: none !important;
+        letter-spacing: normal !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper {
+        background-color: #f6f6f6;
+        border-width: 0px;
+        border-color: transparent;
+        border-radius: 4px;
+        border-style: solid;
+        box-sizing: border-box;
+        display: inline-block !important;
+        margin: 0;
+        padding: 0;
+        position: relative;
+              }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedPopup,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedDefault { width: 400px; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedForm { max-width: 400px; width: 100%; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-left { text-align: left; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-center { text-align: center; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-default { display: table-cell !important; vertical-align: middle !important; text-align: center !important; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-right { text-align: right; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedHeader img {
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        height: auto;
+        margin: 0 auto !important;
+        max-width: 100%;
+        width: undefinedpx;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
+        padding: 20px 20px 0 20px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody.ml-form-embedBodyHorizontal {
+        padding-bottom: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent {
+        text-align: left;
+        margin: 0 0 20px 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 30px;
+        font-weight: 400;
+        margin: 0 0 10px 0;
+        text-align: left;
+        word-break: break-word;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        margin: 0 0 10px 0;
+        text-align: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ul,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ul,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol {
+        list-style-type: lower-alpha;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol ol {
+        list-style-type: lower-roman;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p a,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group {
+        text-align: left!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group label {
+        margin-bottom: 5px;
+        color: #333333;
+        font-size: 14px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-weight: bold; font-style: normal; text-decoration: none;;
+        display: inline-block;
+        line-height: 20px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p:last-child,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p:last-child {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form {
+        margin: 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        margin: 0 0 20px 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        float: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm {
+        margin: 0;
+        padding: 0 0 20px 0;
+        width: 100%;
+        height: auto;
+        float: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow {
+        margin: 0 0 10px 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-formfieldHorizintal {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-webkit-input-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-webkit-input-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-moz-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-moz-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-ms-input-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-ms-input-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-moz-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-moz-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow textarea, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow textarea {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          border-color: #cccccc!important;
+          background-color: #ffffff!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input.custom-control-input[type="checkbox"]{
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+        border-radius: 4px!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::before  {
+          border-color: #000000!important;
+          background-color: #000000!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::after {
+           top: 2px;
+           box-sizing: border-box;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+           top: 0px!important;
+           box-sizing: border-box!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+        top: 0px!important;
+           box-sizing: border-box!important;
+      }
+       #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after {
+            top: 0px!important;
+            box-sizing: border-box!important;
+            position: absolute;
+            left: -1.5rem;
+            display: block;
+            width: 1rem;
+            height: 1rem;
+            content: "";
+       }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before {
+        top: 0px!important;
+        box-sizing: border-box!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::after {
+          position: absolute;
+          top: 2px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-radio .custom-control-label::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-checkbox .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-control, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-control {
+        position: relative;
+        display: block;
+        min-height: 1.5rem;
+        padding-left: 1.5rem;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input {
+          position: absolute;
+          z-index: -1;
+          opacity: 0;
+          box-sizing: border-box;
+          padding: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label {
+          color: #000000;
+          font-size: 12px!important;
+          font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+          line-height: 22px;
+          margin-bottom: 0;
+          position: relative;
+          vertical-align: top;
+          font-style: normal;
+          font-weight: 700;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-select, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-select {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 28px 10px 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+        height: auto;
+        display: inline-block;
+        vertical-align: middle;
+        background: url('https://assets.mlcdn.com/ml/images/default/dropdown.svg') no-repeat right .75rem center/8px 10px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow {
+        height: auto;
+        width: 100%;
+        float: left;
+      }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 70%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal { width: 30%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal.labelsOn { padding-top: 25px;  }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields { box-sizing: border-box; float: left; padding-right: 10px;  }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input {
+        background-color: #ffffff;
+        color: #333333;
+        border-color: #cccccc;
+        border-radius: 4px;
+        border-style: solid;
+        border-width: 1px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px;
+        width: 100%;
+        box-sizing: border-box;
+        overflow-y: initial;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button {
+        background-color: #000000 !important;
+        border-color: #000000;
+        border-style: solid;
+        border-width: 1px;
+        border-radius: 4px;
+        box-shadow: none;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        font-weight: 700;
+        line-height: 20px;
+        margin: 0 !important;
+        padding: 10px !important;
+        width: 100%;
+        height: auto;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button:hover {
+        background-color: #333333 !important;
+        border-color: #333333 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type="checkbox"] {
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description {
+        color: #000000;
+        display: block;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        text-align: left;
+        margin-bottom: 0;
+        position: relative;
+        vertical-align: top;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label {
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        display: block;
+        min-height: 24px;
+        padding-left: 24px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p {
+        color: #000000 !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 12px !important;
+        font-weight: normal !important;
+        line-height: 18px !important;
+        padding: 0 !important;
+        margin: 0 5px 0 0 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p:last-child {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit {
+        margin: 0 0 20px 0;
+        float: left;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+        background-color: #000000 !important;
+        border: none !important;
+        border-radius: 4px !important;
+        box-shadow: none !important;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 21px !important;
+        height: auto;
+        padding: 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.loading {
+        display: none;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover {
+        background-color: #333333 !important;
+      }
+      .ml-subscribe-close {
+        width: 30px;
+        height: 30px;
+        background: url('https://assets.mlcdn.com/ml/images/default/modal_close.png') no-repeat;
+        background-size: 30px;
+        cursor: pointer;
+        margin-top: -10px;
+        margin-right: -10px;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .ml-error input, .ml-error textarea, .ml-error select {
+        border-color: red!important;
+      }
+      .ml-error .custom-checkbox-radio-list {
+        border: 1px solid red !important;
+        border-radius: 4px;
+        padding: 10px;
+      }
+      .ml-error .label-description,
+      .ml-error .label-description p,
+      .ml-error .label-description p a,
+      .ml-error label:first-child {
+        color: #ff0000 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p:first-letter {
+        color: #ff0000 !important;
+      }
+            @media only screen and (max-width: 400px){
+        .ml-form-embedWrapper.embedDefault, .ml-form-embedWrapper.embedPopup { width: 100%!important; }
+        .ml-form-formContent.horozintalForm { float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow { height: auto!important; width: 100%!important; float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div { padding-right: 0px!important; padding-bottom: 10px; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal.labelsOn { padding-top: 0px!important; }
+      }
+    </style>
+    <div id="mlb2-49754974" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49754974">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+            <div class="ml-form-embedContent" style=" ">
+                <h4>The Day 1 Money Find, free</h4>
+                <p>Find one forgotten subscription in 20 minutes</p>
+            </div>
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+                      <!-- textarea -->
+                      <!-- /textarea -->
+                      <!-- select -->
+                      <!-- /select -->
+                      <!-- checkboxes -->
+            <!-- /checkboxes -->
+                      <!-- radio -->
+                      <!-- /radio -->
+                      <!-- countries -->
+                      <!-- /countries -->
+                    </div>
+                  </div>
+              </div>
+              <!-- Privacy policy -->
+              <!-- /Privacy policy -->
+              <input type="hidden" name="ml-submit" value="1">
+              <div class="ml-form-embedSubmit">
+                  <button type="submit" class="primary">Send me the free check</button>
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+          <div class="ml-form-successBody row-success" style="display: none">
+            <div class="ml-form-successContent">
+                <h4>One more tap and it's yours.</h4>
+<p>Your Day 1 Money Find is not sent yet. We just emailed you a button.</p>
+<p>Open the email titled "Confirm your email address" from CommYield and tap "Confirm your email." It mentions a newsletter. That is just the wording on this screen, not a mistake.</p>
+<p>You will then see a screen that says "Thank you! You've signed up for the newsletter!" That is also just the wording. Tap the link on that screen (or come back here) and your Day 1 Money Find opens right away.</p>
+<p>Not there in a minute? Check Spam and Promotions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script>
+    function ml_webform_success_49754974() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-49754974 .row-success').show();
+      $('.ml-subscribe-form-49754974 .row-form').hide();
+    }
+      </script>
+      <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+        <script>
+            fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
+        </script>
+<p class="consent" id="consent-line">No app. No bank login. Confirm the email we send and the guide opens, then three short emails this week. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
+</aside>
+</div>
+<div class="wrap low">
+<div class="tb"><h2>Three-paycheck months in 2027</h2>
+<table><thead><tr><th scope="col">Paid on</th><th scope="col">Week A</th><th scope="col">Week B</th></tr></thead><tbody><tr><th scope="row">Monday</th><td><b>March and August</b><small>from Jan 4</small></td><td><b>May and November</b><small>from Jan 11</small></td></tr><tr><th scope="row">Tuesday</th><td><b>March and August</b><small>from Jan 5</small></td><td><b>June and November</b><small>from Jan 12</small></td></tr><tr><th scope="row">Wednesday</th><td><b>March and September</b><small>from Jan 6</small></td><td><b>June and December</b><small>from Jan 13</small></td></tr><tr><th scope="row">Thursday</th><td><b>April and September</b><small>from Jan 7</small></td><td><b>July and December</b><small>from Jan 14</small></td></tr><tr><th scope="row">Friday</th><td><b>April and October</b><small>from Jan 8</small></td><td><b>January, July and December</b><small>from Jan 1</small></td></tr></tbody></table>
+<p class="key">For pay every two weeks. The Friday January 1 payday falls on a bank holiday. If yours is paid on December 31, 2026, then January has two and the year has 26.</p></div>
+<div class="qa"><h2>Quick answers</h2>
+<h3>How many paychecks are there in 2027 if I am paid every two weeks?</h3><p>Twenty-six for almost everyone. Twenty-seven if you are paid on Fridays and one of them is January 1.</p>
+<h3>Why do some months have three?</h3><p>Most months are longer than four weeks. Your paydays drift earlier in each month until a third one fits at the end, and that happens twice in most years.</p>
+<h3>What if my payday is a bank holiday?</h3><p>Employers handle it differently. Ask payroll which day yours lands on, and mark that day instead.</p></div>
+</div></section>
+</main>
+<footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>
+<script src="app.js"></script>
+<script>
+(function(){
+  var M=["January","February","March","April","May","June","July","August","September","October","November","December"],S=["Jan"],DAY=864e5,f=document.getElementById('pick'),used=false;
+  function val(n){return +f.querySelector('input[name='+n+']:checked').value}
+  function list(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+  function draw(){
+    var d=val('d'),s=val('s'),t=Date.UTC(2027,0,4+d+7*s),end=Date.UTC(2028,0,1),pay={},n=0,c=[0,0,0,0,0,0,0,0,0,0,0,0];
+    while(t-14*DAY>=Date.UTC(2027,0,1))t-=14*DAY;
+    for(;t<end;t+=14*DAY){var x=new Date(t);pay[x.toISOString().slice(0,10)]=1;c[x.getUTCMonth()]++;n++}
+    document.querySelectorAll('#year td[data-d]').forEach(function(e){e.classList.toggle('pay',!!pay[e.getAttribute('data-d')])});
+    var three=[];document.querySelectorAll('#year .mo').forEach(function(e,i){var k=c[i]===3;e.classList.toggle('x3',k);if(k)three.push(M[i])});
+    document.getElementById('s0').textContent='Jan '+(4+d);document.getElementById('s1').textContent=d===4?'Jan 1 or 15':'Jan '+(11+d);
+    document.getElementById('big').textContent=list(three);
+    document.getElementById('line').textContent='Three paychecks in each. '+n+' paydays in 2027.'+(d===4&&s===1?' If January 1 is paid on December 31, 2026, January has two and the year has 26.':'');
+  }
+  f.addEventListener('change',function(){draw();if(!used){used=true;try{gtag('event','payday_calendar_pick',{page:location.pathname})}catch(e){}}});
+  draw();
+  var ok=document.querySelector('#get-it .row-success'),line=document.getElementById('consent-line'),sent=false;
+  if(ok&&window.MutationObserver)new MutationObserver(function(){if(getComputedStyle(ok).display==='none')return;if(line)line.style.display='none';if(!sent){sent=true;try{gtag('event','generate_lead',{method:'day1_form',page:location.pathname});gtag('event','sign_up_day1',{form_location:'payday_calendar',page:location.pathname})}catch(e){}}}).observe(ok,{attributes:true,attributeFilter:['style']});
+})();
+</script>
+</body>
+</html>

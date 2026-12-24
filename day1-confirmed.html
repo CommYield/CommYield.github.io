@@ -16,6 +16,14 @@
 .confirmed-wrap p{font-size:17px;line-height:1.55;color:var(--ink,#1a1a1a);margin:0 0 20px}
 .confirmed-wrap .btn-p{display:inline-block;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none;margin:12px 0 28px}
 .confirmed-wrap .timer-note{font-size:15px;color:var(--muted,#555)}
+.next1{margin:40px auto 0;text-align:left;background:#fff;border:1px solid #e3ddd2;border-radius:22px;padding:26px 24px 22px}
+.confirmed-wrap .next1 .tag{font-size:12px;letter-spacing:.2em;font-weight:700;color:var(--accd);text-transform:uppercase;margin:0 0 10px}
+.next1 h2{font-family:"CY Display","CY",sans-serif;font-size:25px;line-height:1.15;margin:0 0 10px}
+.confirmed-wrap .next1 p{font-size:16.5px;color:#374151;margin:0 0 14px}
+.next1 .btn{display:block;background:var(--bg2);color:#fff;margin:4px 0 12px}.next1 .btn:hover{background:#0f4a38}
+.confirmed-wrap .next1 .fine{font-size:14.5px;color:var(--muted);margin:0}
+.quiet{border-top:1px solid #e3ddd2;margin-top:40px;padding-top:18px}.confirmed-wrap .quiet p{font-size:14px;color:var(--muted);margin:0 0 6px}.quiet a{color:inherit;text-decoration:underline}
+@media(max-width:560px){.confirmed-wrap{padding:32px 20px 28px}.next1{padding:22px 18px 18px;margin-top:28px}}
 </style>
 </head>
 <body>
@@ -25,12 +33,19 @@
 <main class="confirmed-wrap">
 <h1>You're in. Here's Day 1.</h1>
 
-<!-- OPEN ITEM, G: paste the direct link MailerLite hosts the Day 1 Money Find PDF at (same file the email already links to). This placeholder points at the email instead until that link is pasted in. -->
-<a class="btn btn-p" href="https://storage.googleapis.com/mailerlite-uploads-prod/S2222999/1SPlUkoyeJSIQIt1y2I0LCAzt6VacJtgHl9Rm0jv.pdf" id="guide-dl-link" data-evt="confirmed_download_guide">Download the Day 1 Money Find</a>
+<a class="btn btn-p" href="/day-1-money-find.pdf" id="guide-dl-link" data-evt="confirmed_download_guide">Download the Day 1 Money Find</a>
 
 <p>Set a timer for 20 minutes and open your bank or card statement. Your only job today: find one subscription you don't use, and cancel or downgrade it.</p>
 <p class="timer-note">We've also emailed you a copy, so you can come back to it. Tomorrow we'll send what to do with the money you just found.</p>
+<!-- VERSION B. Works today. After Share & Save is on, swap in that link for listing 4619062347. Built Dec 22 2026 on the live page. -->
+<section class="next1" aria-labelledby="next1-h"><p class="tag">After tonight</p>
+<h2 id="next1-h">Give the next charge nowhere to hide</h2>
+<p>Finding one charge takes about 20 minutes. The next one slips by when there is nowhere to write it down. The printable planner covers 12 months, with a bill tracker, a subscription audit page and an example month to copy from. You print only the pages you need.</p>
+<a class="btn" id="next1-btn" href="https://www.etsy.com/listing/4619062347" data-evt="day1_confirmed_printable">See the planner, $13.99</a>
+<p class="fine">Not today? Day 1 is still yours. Scroll up and start the timer.</p></section>
+<div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div>
 </main>
+<script>(function(){var a=document.getElementById('next1-btn');a.addEventListener('click',function(){try{gtag('event','cta_click',{cta:a.getAttribute('data-evt'),link_url:a.href,transport_type:'beacon'})}catch(x){}})})();</script>
 
 <script>
   try{gtag('event','day1_confirmed',{page:location.pathname});}catch(x){}
