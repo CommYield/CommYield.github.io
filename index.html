@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<!-- New home page, built Dec 10 2026 by Claude (Opus 5.5) from the live site files (Documents/CommYield-Assets/CommYield Corporate/Website/index.html, Nov 18), following "Website layout and which free door leads - Fable report - Dec 10". FOR G'S REVIEW. Not uploaded. Day 1 leads; the 7-Day Money System is what the page sells. Uses the site's own styles.css; page-only styles are in the style block below, so no other page changes. -->
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CommYield | Find your money. Fund what matters.</title>
-<meta name="description" content="The 7-Day Money System: seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free. A portion of everything we earn is set aside to support others.">
+<title>CommYield | Budget Planners and the 7-Day Money System</title>
+<meta name="description" content="The 7-Day Money System: seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free. A portion of proceeds is set aside for giving.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://commyield.com/">
 <meta name="theme-color" content="#06110D">
@@ -25,10 +24,16 @@
 <meta name="twitter:title" content="CommYield | Find your money. Fund what matters.">
 <meta name="twitter:description" content="Seven short days to find the money leaking out of your accounts and keep it. Start with Day 1, free.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"CommYield","url":"https://commyield.com","sameAs":["https://ca.pinterest.com/commyield/","https://commyield.etsy.com","https://tiktok.com/@commyield","https://instagram.com/commyield","https://youtube.com/@commyield","https://www.facebook.com/profile.php?id=61595355338816","https://patreon.com/commyield","https://x.com/commyield"],"description":"Printables, planners, puzzle packs, and e-books. A portion of everything we earn is set aside to support others.","slogan":"Fund What Matters Together"}
+{"@context":"https://schema.org","@type":"WebSite","name":"CommYield","url":"https://commyield.com/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"CommYield","url":"https://commyield.com","logo":"https://commyield.com/icon-192.png","sameAs":["https://ca.pinterest.com/commyield/","https://commyield.etsy.com","https://tiktok.com/@commyield","https://instagram.com/commyield","https://youtube.com/@commyield","https://www.facebook.com/profile.php?id=61595355338816","https://patreon.com/commyield","https://x.com/commyield"],"description":"Printables, planners, puzzle packs, and e-books. A portion of proceeds is set aside for giving.","slogan":"Fund What Matters Together"}
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CYG6SSP0XV"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYG6SSP0XV');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 <style>
 /* home page only (Dec 10 rebuild) */
@@ -63,7 +68,8 @@
 .d1card{background:var(--cream);color:var(--ink);border-radius:24px;padding:28px;margin-top:32px;max-width:560px}
 .d1card .tag{font-size:12px;letter-spacing:.24em;font-weight:700;color:var(--accd);text-transform:uppercase;margin-bottom:14px}
 .d1form{display:flex;gap:10px;flex-wrap:wrap}
-.d1form input{flex:1 1 220px;padding:16px 24px;border-radius:50px;border:1.5px solid #cfc9bf;background:#fff;font:inherit;font-size:17px;color:var(--ink)}
+.d1band .wrap>*{min-width:0}
+.d1form input{min-width:0;width:100%;flex:1 1 220px;padding:16px 24px;border-radius:50px;border:1.5px solid #cfc9bf;background:#fff;font:inherit;font-size:17px;color:var(--ink)}
 .d1form input:focus{outline:2px solid var(--bg2);outline-offset:2px}
 .d1form button{flex:1 1 100%}
 .d1card .consent{font-size:14px;color:var(--muted);margin-top:14px;line-height:1.45}
@@ -102,10 +108,21 @@
  .days-cta .btn{width:100%}
 }
 </style>
+<script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
+(function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
+k.forEach(function(x){var v=q.get(x);if(v){t[x.replace('utm_','')]=v.slice(0,40);h=1;}});
+if(q.get('fbclid')){t.click='meta';h=1;}if(q.get('epik')){t.click='pinterest';h=1;}if(q.get('gclid')){t.click='google';h=1;}
+if(h){t.land=location.pathname;localStorage.setItem('cy_src',JSON.stringify(t));}
+else if(!localStorage.getItem('cy_src')){var d='';try{d=document.referrer?new URL(document.referrer).hostname:'';}catch(e){}
+if(d.indexOf('commyield.com')<0)localStorage.setItem('cy_src',JSON.stringify({ref:d||'direct',land:location.pathname}));}}catch(e){}
+window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_src')||'{}');}catch(e){}
+var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
+document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
+</script>
 </head>
 <body><header class="top"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var u=document.getElementById('nav');u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">Menu</button>
-<ul id="nav"><li><a href="/">Home</a></li><li><a href="#system" data-evt="nav_system">7-Day Money System</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/mission.html">Our Mission</a></li><li><a href="/wishlist.html">Wish List</a></li><li><a class="pill" href="/free-day-1" data-evt="nav_day1">Start the Day 1 Money Find</a></li></ul></div></header>
+<ul id="nav"><li><a href="/">Home</a></li><li><a href="#system" data-evt="nav_system">7-Day Money System</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/tools">Tools</a></li><li><a href="/mission.html">Our Mission</a></li><li><a href="/wishlist.html">Wish List</a></li><li><a class="pill" href="/free-day-1" data-evt="nav_day1">Start the Day 1 Money Find</a></li></ul></div></header>
 
 <section class="hero"><div class="wrap"><div><div class="eyebrow">The 7-Day Money System</div><h1>Find your <em>money.</em></h1>
 <p class="sub">Seven short days, about 20 minutes each, to find the money quietly leaving your accounts and keep it. Day 1 is free.</p>
@@ -173,8 +190,8 @@
 </div></div></section>
 
 <section class="sec dark mis"><div class="wrap"><div class="eyebrow">Our mission</div><h2>A community that <em>earns, gives and votes</em> together.</h2>
-<p class="lead">A portion of everything we earn is set aside to support others. Members vote on where the support goes.</p>
-<div class="three"><div><i>Earn</i><span>Useful products that help people with their money.</span></div><div><i>Give</i><span>A portion of everything we earn is set aside to support others.</span></div><div><i>Vote</i><span>One member, one vote on where the support goes.</span></div></div>
+<p class="lead">A portion of proceeds is set aside for giving. Our community has a voice in where it goes, and members vote on the causes we support.</p>
+<div class="three"><div><i>Earn</i><span>Useful products that help people with their money.</span></div><div><i>Give</i><span>A portion of proceeds is set aside for giving.</span></div><div><i>Vote</i><span>One member, one vote on where the support goes.</span></div></div>
 <a class="btn btn-s" href="/mission.html" data-evt="mission_cta">Read our mission</a></div></section>
 
 <section class="sec"><div class="wrap"><div class="head"><div><div class="eyebrow">More from CommYield</div><h2>Planners and more.</h2></div><a class="more" href="/shop.html">See all products &rarr;</a></div>
@@ -184,8 +201,8 @@
 <div class="card"><div class="im"><img src="img/p01.jpg" alt="Christmas Planner &amp; Organizer" loading="lazy"></div><div class="bd"><div class="pill2">Paperback</div><b>Christmas Planner &amp; Organizer</b><span class="d">Plan gifts, meals and the budget in one place.</span><div class="lk"><a href="https://www.amazon.com/dp/B0HP7LKHF4" target="_blank" rel="noopener" data-evt="xmas_amazon">View on Amazon</a></div></div></div>
 </div></div></section>
 
-<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of everything we earn is set aside to support others.</div>
-<div class="links"><a href="/">Home</a><a href="#system">7-Day Money System</a><a href="/free-day-1">Day 1 free</a><a href="/free-planner">Free Planner</a><a href="/shop.html">Shop</a><a href="/mission.html">Our Mission</a><a href="/wishlist.html">Wish List</a></div></div>
+<footer><div class="wrap"><div class="row"><div><b>CommYield</b><br>Fund What Matters Together<br>A portion of proceeds is set aside for giving.</div>
+<div class="links"><a href="/">Home</a><a href="#system">7-Day Money System</a><a href="/free-day-1">Day 1 free</a><a href="/free-planner">Free Planner</a><a href="/payday-calendar">2027 Payday Calendar</a><a href="/shop.html">Shop</a><a href="/mission.html">Our Mission</a><a href="/wishlist.html">Wish List</a></div></div>
 <div class="row" style="margin-top:26px"><div class="soc"><a href="https://ca.pinterest.com/commyield/" target="_blank" rel="noopener">Pinterest</a><a href="https://commyield.etsy.com" target="_blank" rel="noopener">Etsy</a><a href="https://tiktok.com/@commyield" target="_blank" rel="noopener">TikTok</a><a href="https://instagram.com/commyield" target="_blank" rel="noopener">Instagram</a><a href="https://youtube.com/@commyield" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/profile.php?id=61595355338816" target="_blank" rel="noopener">Facebook</a><a href="https://patreon.com/commyield" target="_blank" rel="noopener">Patreon</a><a href="https://x.com/commyield" target="_blank" rel="noopener">X</a></div></div>
 <div class="legal"><div>CommYield is not a registered charity. Contributions are not tax-deductible. Educational only, not financial advice.</div><div><a href="/privacy.html" style="color:inherit">Privacy</a> &middot; <a href="/terms.html" style="color:inherit">Terms</a> &middot; &copy; 2026 CommYield</div></div></div></footer>
 <script src="app.js"></script>
@@ -207,7 +224,7 @@
       ok(); }
     var cb='ml_d1_'+Date.now();
     window[cb]=function(){ok();var s=document.getElementById('ml-d1-script');if(s)s.remove();};
-    var p=new URLSearchParams({'fields[email]':em,'ml-submit':'1','anticsrf':'true','callback':cb});
+    var p=new URLSearchParams({'fields[email]':em,'ml-submit':'1','anticsrf':'true','callback':cb,'fields[signup_source]':(window.cySource?cySource():'')});
     var s=document.createElement('script'); s.id='ml-d1-script';
     s.src='https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/subscribe?'+p.toString();
     s.onerror=fail; timer=setTimeout(fail,8000); document.body.appendChild(s);

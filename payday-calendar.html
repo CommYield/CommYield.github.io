@@ -94,6 +94,17 @@
 @media(max-width:980px){.pc{padding:96px 0 40px}.pc .wrap,.two{grid-template-columns:minmax(0,1fr);gap:28px}#side{position:static;grid-template-columns:minmax(0,1fr)}.year{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.top .wrap{height:58px}.top .logo{font-size:20px}.top .logo img{width:32px;height:32px}.wrap{padding:0 18px}.pc{padding:66px 0 28px}.pc .wrap{gap:18px}.pc .eyebrow{font-size:11.5px;letter-spacing:.13em;margin-bottom:8px}.pc h1{font-size:30px}.pc .sub{margin-top:10px;font-size:16px;line-height:1.4}.pick{padding:16px;border-radius:20px}.pick .row{gap:6px}.pick label span{padding:12px 4px;font-size:15px}.pick .d label{flex:1 1 0}.pick fieldset{margin-bottom:12px}.ans .big{font-size:25px}.body.sec{padding:26px 0 44px}.year{grid-template-columns:minmax(0,1fr);gap:14px}.mo td{height:38px;font-size:16px}.mo td.pay,.mo.x3 td.pay{background-size:100% 100%}.tb th,.tb td{padding:11px 9px;font-size:15px}}
 </style>
+<script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
+(function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
+k.forEach(function(x){var v=q.get(x);if(v){t[x.replace('utm_','')]=v.slice(0,40);h=1;}});
+if(q.get('fbclid')){t.click='meta';h=1;}if(q.get('epik')){t.click='pinterest';h=1;}if(q.get('gclid')){t.click='google';h=1;}
+if(h){t.land=location.pathname;localStorage.setItem('cy_src',JSON.stringify(t));}
+else if(!localStorage.getItem('cy_src')){var d='';try{d=document.referrer?new URL(document.referrer).hostname:'';}catch(e){}
+if(d.indexOf('commyield.com')<0)localStorage.setItem('cy_src',JSON.stringify({ref:d||'direct',land:location.pathname}));}}catch(e){}
+window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_src')||'{}');}catch(e){}
+var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
+document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
+</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
@@ -101,7 +112,7 @@
 <section class="hero pc"><div class="wrap">
 <div>
 <div class="eyebrow">Free 2027 biweekly pay calendar</div>
-<h1>Two months in 2027 bring a <em>third</em> paycheck. Which ones are yours?</h1>
+<h1>Some months in 2027 bring a <em>third</em> paycheck. Which ones are yours?</h1>
 <p class="sub">Rent comes twelve times a year. Paid every two weeks, you get about twenty-six checks. Pick your payday and see where they all fall.</p>
 </div>
 <form class="pick" id="pick" onsubmit="return false">
@@ -701,7 +712,7 @@
               </div>
               <!-- Privacy policy -->
               <!-- /Privacy policy -->
-              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="fields[signup_source]" value="">
               <div class="ml-form-embedSubmit">
                   <button type="submit" class="primary">Send me the free check</button>
                 <button disabled="disabled" style="display: none;" type="button" class="loading">
@@ -736,6 +747,7 @@
             fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
         </script>
 <p class="consent" id="consent-line">No app. No bank login. Confirm the email we send and the guide opens, then three short emails this week. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
+<div class="box"><h2>Free printable planner</h2><p>Four sheets to print, with a bills due list and a week-by-week page. Sent by email.</p><a class="btn btn-o" href="/free-planner" data-evt="payday_calendar_to_planner">See the free planner</a></div>
 </aside>
 </div>
 <div class="wrap low">
@@ -746,6 +758,7 @@
 <h3>How many paychecks are there in 2027 if I am paid every two weeks?</h3><p>Twenty-six for almost everyone. Twenty-seven if you are paid on Fridays and one of them is January 1.</p>
 <h3>Why do some months have three?</h3><p>Most months are longer than four weeks. Your paydays drift earlier in each month until a third one fits at the end, and that happens twice in most years.</p>
 <h3>What if my payday is a bank holiday?</h3><p>Employers handle it differently. Ask payroll which day yours lands on, and mark that day instead.</p></div>
+<p class="key" style="margin-top:30px">More 2027 pay calendars: <a href="/federal-payday-calendar">Federal civilian workers</a> &middot; <a href="/postal-payday-calendar">Postal workers</a> &middot; <a href="/military-payday-calendar">Military</a> &middot; <a href="/teacher-summer-pay">Teachers paid over 10 months</a></p>
 </div></section>
 </main>
 <footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>
