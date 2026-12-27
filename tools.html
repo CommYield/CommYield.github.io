@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Money Tools: 2027 Paydays and Pay Planning | CommYield</title>
+<meta name="description" content="Free 2027 payday pages and pay calculators, sorted by the question you came with: every two weeks, federal, postal, military and teacher pay. No account.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://commyield.com/tools">
+<meta name="theme-color" content="#06110D">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://commyield.com/tools">
+<meta property="og:title" content="Free Money Tools, Sorted by Question">
+<meta property="og:description" content="Payday pages and pay calculators for 2027. Free, no account and no bank login.">
+<meta property="og:site_name" content="CommYield">
+<meta property="og:image" content="https://commyield.com/social-card-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CommYield tree logo. Fund What Matters Together. Join the community at commyield.com">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CYG6SSP0XV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYG6SSP0XV');</script>
+<link rel="stylesheet" href="styles.css">
+<style>
+@font-face{font-family:"CY Display";src:url(fonts/InterDisplay-Bold-latin.woff) format("woff"),url(fonts/InterDisplay-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Regular-latin.woff) format("woff"),url(fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Bold-latin.woff) format("woff"),url(fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+.hero.pc{overflow:visible;padding:112px 0 50px}
+.pc .wrap{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:56px;align-items:start}
+.pc .eyebrow{letter-spacing:.2em;margin-bottom:14px}
+.pc h1{font-size:clamp(38px,4.4vw,60px);line-height:1.05}
+.pc h1 em{white-space:nowrap}
+.pc .sub{margin-top:18px;font-size:19px}
+.ans.stuck{border-radius:0 !important}
+.tick{list-style:none;margin:26px 0 0;display:grid;gap:11px;font-size:17px;color:var(--soft)}
+.tick li{padding-left:26px;position:relative}.tick li:before{content:"";position:absolute;left:2px;top:.42em;width:11px;height:6px;border:solid var(--acc);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+@media(min-width:981px){.pc .in{padding-top:34px}}
+.pick{background:var(--cream);color:var(--ink);border-radius:24px;padding:0 24px 22px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.ans{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;padding:20px 0 16px;border-bottom:1px solid #ddd5c8;background:var(--cream);border-radius:24px 24px 0 0}
+.ans #num{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:92px;line-height:.86;letter-spacing:-.04em;color:var(--bg2);font-variant-numeric:tabular-nums}
+.ans #lab{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:27px;line-height:1.1;letter-spacing:-.01em}
+.ans #line{font-size:16px;line-height:1.35;color:#374151;margin-top:6px}
+.msg{font-size:15px;line-height:1.4;color:#374151;margin:12px 0 0}
+.pick fieldset{border:0;margin:16px 0 0;min-width:0}
+.pick legend,.fl>label.t{display:block;font-weight:700;font-size:16px;margin-bottom:8px}
+.pick .row{display:flex;gap:8px;flex-wrap:wrap}
+.pick label.c{position:relative;flex:1 1 auto}
+.pick label.c input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0;left:0;top:0}
+.pick label.c span{display:flex;flex-direction:column;justify-content:center;height:100%;min-height:46px;text-align:center;padding:8px 10px;border:1.5px solid #a9a397;border-radius:40px;background:#fff;font-size:16px;line-height:1.2}
+.pick label.c small{display:block;font-size:13px;font-weight:400;color:#4b5563}
+.pick label.c input:checked+span{background:var(--bg2);border-color:var(--bg2);color:#fff;font-weight:700}.pick label.c input:checked+span small{color:#e3efe9}
+.pick label.c input:focus-visible+span{outline:3px solid var(--accd);outline-offset:2px}
+.un label.c{flex:1 1 30%}
+.fl{margin-top:16px}
+.fl .in1,.fl select,.pair select{appearance:none;-webkit-appearance:none;display:block;width:100%;min-height:48px;border:1.5px solid #a9a397;border-radius:40px;background:#fff;color:var(--ink);font:inherit;font-size:17px;line-height:1.3;padding:11px 18px;text-align:left}
+.fl select,.pair select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1411' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 18px center;padding-right:40px}
+.fl .in1::-webkit-date-and-time-value{text-align:left}
+.fl .in1:focus-visible,.fl select:focus-visible,.pair select:focus-visible,.btn:focus-visible,.ck input:focus-visible,.pr:focus-visible{outline:3px solid var(--accd);outline-offset:2px}
+.hint{font-size:14px;line-height:1.4;color:var(--muted);margin:7px 0 0}
+.ck{display:flex;gap:10px;align-items:center;font-size:16px;min-height:44px;margin-top:4px;cursor:pointer}.ck input{width:22px;height:22px;accent-color:var(--bg2)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.pair label{font-size:14px;color:var(--muted)}.pair select{margin-top:4px}
+.sv{display:grid;grid-template-columns:148px minmax(0,1fr);gap:14px;align-items:center}
+.usd{position:relative}.usd:before{content:"$";position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:17px;font-weight:700}.usd .in1{padding-left:34px;font-weight:700}
+#save{font-size:16px;line-height:1.35;color:#374151}#save b{font-family:"CY Display","CY",sans-serif;font-size:27px;color:var(--bg2);letter-spacing:-.01em}#save i{font-style:normal;color:var(--muted);font-size:14px;display:block}
+.body.sec{padding:50px 0 60px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:44px;align-items:start}
+.lh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.lh h2{font-size:clamp(26px,3vw,36px)}
+.pr{flex:none;font:inherit;font-size:16px;font-weight:700;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:40px;padding:11px 20px;min-height:46px;cursor:pointer}.pr:hover{background:#efe8dc}
+#months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mc{background:#fff;border:1.5px solid #e3ddd2;border-radius:16px;padding:14px 14px 12px}
+.mc h3{font-size:18px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;min-height:25px;margin-bottom:8px}.mc h3 small{font:400 14px "CY",sans-serif;letter-spacing:0;color:var(--muted)}
+.tag{margin-left:auto;font:700 12px/1 "CY",sans-serif;letter-spacing:0;background:var(--acc);color:var(--accink);border-radius:20px;padding:6px 9px}
+.mc.x{border-color:var(--accd);box-shadow:0 0 0 1.5px var(--accd)}
+.mc ol{list-style:none}.mc li{display:flex;gap:10px;align-items:center;font-size:16px;padding:4px 0;min-height:38px;line-height:1.2}
+.mc li b{flex:none;min-width:30px;height:30px;padding:0 5px;border-radius:20px;background:#e4efe9;color:#0f4a38;font-size:14px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.mc li.e b{background:#96463f;color:#fff}.mc li small{display:block;font-size:13px;color:#8a3d38;margin-top:2px}
+.mc.far{display:none}
+#more{margin-top:18px}
+.key{font-size:15px;color:#374151;margin:16px 2px 0;max-width:760px}
+.unof{margin-top:16px;font-size:15px;color:#374151;border-left:3px solid var(--accd);padding-left:12px;max-width:760px}
+#side{display:grid;gap:18px}
+.box{background:#fff;border:1px solid #e3ddd2;border-radius:20px;padding:22px}.box[hidden]{display:none}
+.box h2,.fcard h2{font-size:24px;line-height:1.12}.box p,.fcard p{font-size:16px;color:#374151;margin:8px 0 14px}.box .btn{display:block}
+.fcard{background:#fff;border:1px solid #e3ddd2;color:var(--ink);border-radius:20px;padding:22px}
+.fcard .consent{font-size:13.5px;line-height:1.45;color:var(--muted);margin:12px 0 0}
+.low{margin-top:54px}.low>div{max-width:900px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:20px}.how div{border-top:3px solid var(--acc);padding-top:14px}.how h3{font-size:20px;margin-bottom:6px}.how p{font-size:16.5px;color:#374151}
+.low h2{font-size:clamp(26px,3vw,36px)}.tb,.qa{margin-top:48px}
+.tb table{width:100%;border-collapse:collapse;margin-top:18px;background:#fff;border-radius:16px;overflow:hidden}
+.tb th,.tb td{text-align:left;padding:13px 14px;border-bottom:1px solid #ece6db;font-size:16px;vertical-align:middle}.tb thead th{vertical-align:bottom}
+.tb td,.tb th+th{text-align:right;font-variant-numeric:tabular-nums}.tb td{font-size:18px}.tb td.h{font-weight:700;color:var(--bg2)}.tb small{display:block;color:var(--muted);font-size:13.5px;font-weight:400}
+.qa h3{font-size:20px;margin:22px 0 6px}.qa p{font-size:17px;color:#374151;max-width:740px}.qa a,.rel a{text-decoration:underline}
+.rel{margin-top:48px}.rel ul{list-style:none;margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}.rel li{border-top:1px solid #ddd5c8}.rel a{display:block;padding:13px 0;font-size:17px;font-weight:700;text-decoration-color:var(--accd);text-underline-offset:4px}.rel small{display:inline-block;width:100%;font-weight:400;font-size:15px;color:#374151}
+.quiet{border-top:1px solid #e3ddd2;padding:26px 0 36px;font-size:14px;color:var(--muted)}.quiet p+p{margin-top:8px}.quiet a,.consent a{color:inherit;text-decoration:underline}
+.eg{font-size:14.5px;background:#fbeceb;color:#5a221e;border-radius:12px;padding:9px 14px}.lt{margin:0 0 0 32px}
+/* room for a thumb, 44px, without moving the words */
+.top .logo{min-height:44px}.quiet a,.consent a,.qa a{display:inline-block;padding:13px 6px;margin:-13px -6px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none !important}
+@media(max-width:980px){.hero.pc{padding:92px 0 40px}.pc .wrap,.two{grid-template-columns:minmax(0,1fr);gap:26px}.tick{display:none}.ans{position:sticky;top:0;z-index:2}.fl,.pick fieldset,.pick label.c,.pick label.c input,.pick .in1,.pick select,.ck,.ck input{scroll-margin-top:190px}#side{max-width:520px}}
+@media(max-width:560px){.top .wrap{height:58px}.top .logo{font-size:20px}.top .logo img{width:32px;height:32px}.wrap{padding:0 18px}.hero.pc{padding:64px 0 26px}.pc .wrap{gap:16px}.pc .eyebrow{display:none}.pc h1{font-size:29px;line-height:1.08}.pc .sub{margin-top:8px;font-size:16px;line-height:1.4}
+.pick{padding:0 16px 18px;border-radius:20px}.ans{gap:4px 14px;padding:14px 0 12px;border-radius:20px 20px 0 0}.ans #num{font-size:68px}.ans.w3 #num{font-size:54px}.ans #lab{font-size:21px}.ans #line{font-size:15px;margin-top:4px}
+.pick .row{gap:7px}.pick fieldset,.fl{margin-top:14px}.pick label.c{flex:1 1 46%}.pick label.c span{padding:7px 6px}.sv{grid-template-columns:128px minmax(0,1fr);gap:12px}#save b{font-size:24px}
+.body.sec{padding:30px 0 44px}.lh{align-items:flex-end}.lh h2{font-size:25px}.pr{font-size:15px;padding:10px 16px}#months{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mc{padding:12px 10px 10px;border-radius:14px}.mc h3{font-size:15px;gap:3px}.mc h3 small{font-size:12px}.mc li{font-size:15px;gap:8px}.mc li b{min-width:28px;height:28px;font-size:13px}.tag{padding:5px 5px;font-size:11px}
+.how,.rel ul{grid-template-columns:minmax(0,1fr);gap:20px}.rel ul{gap:0}.tb th,.tb td{padding:11px 6px;font-size:14px}.tb td{font-size:16.5px}.tb th:first-child{padding-left:12px}.tb td:last-child,.tb th:last-child{padding-right:12px}.tb small{font-size:12.5px}}
+.nc{display:grid;gap:10px}.nc input{width:100%;border:1.5px solid #a9a397;border-radius:50px;background:#fff;font:inherit;font-size:17px;padding:14px 22px}
+
+#ps{display:none}
+/* Tools hub. Built Dec 24 2026 on the payday pages' parts. */
+.hub .wrap{display:block}.hub .in{max-width:760px;padding-top:0 !important}.hero.pc.hub{padding:112px 0 46px}
+.body.sec{padding:14px 0 56px}
+.grp{padding-top:40px}.grp h2{font-size:clamp(25px,2.8vw,34px)}
+.cards{list-style:none;margin-top:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{display:flex;flex-direction:column;height:100%;background:#fff;border:1.5px solid #e3ddd2;border-radius:18px;padding:20px 48px 20px 20px;position:relative;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.card b{font-family:"CY Display","CY",sans-serif;font-size:20px;line-height:1.18;letter-spacing:-.01em}.card span{font-size:16px;line-height:1.45;color:#374151;margin-top:7px}
+.card:after{content:"";position:absolute;right:21px;top:27px;width:9px;height:9px;border:solid var(--bg2);border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+.card:hover{border-color:var(--bg2)}.card:focus-visible{outline:3px solid var(--accd);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.grp{grid-column:1/-1;min-width:0}.grp.solo{grid-column:auto;display:flex;flex-direction:column}.solo .cards{grid-template-columns:minmax(0,1fr);flex:1}.card span,.pc .sub{text-wrap:pretty}
+.mail{margin-top:52px;background:#fff;border:1.5px solid #e3ddd2;border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px 40px}.mail h2{grid-column:1/-1;font-size:26px}.mail h3{font-size:20px}.mail p{font-size:16px;color:#374151;margin:6px 0 14px}.mail .btn{display:inline-block}
+.wrap>.key{margin-top:34px}
+@media(max-width:980px){.hero.pc.hub{padding:92px 0 36px}}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.hero.pc.hub{padding:68px 0 24px}.body.sec{padding:0 0 40px}.grp{padding-top:28px}.grp h2{font-size:23px}.cards{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:12px}.card{padding:15px 44px 15px 16px;border-radius:16px}.card b{font-size:18px}.card span{font-size:15.5px;margin-top:4px}.card:after{top:21px}.mail{grid-template-columns:minmax(0,1fr);padding:20px;margin-top:36px}.mail .btn{display:block}}
+@page{size:letter;margin:14mm 15mm}
+@media print{html,body{background:#fff}.hero.pc.hub{background:#fff !important;color:#000;padding:0 !important}.hero:before,header,.mail .btn{display:none !important}.pc h1,.pc h1 em,.pc .sub,.pc .eyebrow{color:#000 !important}.hero:before,.card:after{display:none !important}.pc h1{font-size:30px}.pc .sub{font-size:14px;margin-top:4px}.body.sec{padding:0}.grid{grid-template-columns:1fr 1fr}.grp{padding-top:12px}.grp h2{font-size:18px}.cards{margin-top:6px;gap:8px;grid-template-columns:1fr 1fr}.card,.mail{break-inside:avoid;padding:8px 12px}.card b{font-size:15px}.card span,.mail p{font-size:12.5px;margin:2px 0 0}.mail{margin-top:14px;gap:4px 24px;grid-template-columns:1fr 1fr}.mail h2{font-size:16px}.mail h3{font-size:14px}.wrap>.key{margin-top:10px;font-size:12px}.quiet{padding:8px 0;font-size:11.5px}}
+</style>
+</head>
+<body>
+<header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
+<main>
+<section class="hero pc hub"><div class="wrap">
+<div class="in">
+<div class="eyebrow">Free tools, 2027</div>
+<h1>Free <em>money tools</em></h1>
+<p class="sub">Paydays and due dates do not always line up. Start with the question you have, and let a page do the counting. No account and no bank login.</p>
+</div>
+</div></section>
+<section class="body sec"><div class="wrap">
+<div class="grid">
+<section class="grp" id="paid"><h2>When do I get paid?</h2><ul class="cards">
+<li><a class="card" href="/payday-calendar" data-evt="tools_to_payday_calendar"><b>2027 biweekly pay calendar</b><span>Pick your payday and see all of 2027, with the three-paycheck months marked.</span></a></li>
+<li><a class="card" href="/federal-payday-calendar" data-evt="tools_to_federal_payday_calendar"><b>Federal pay dates</b><span>For civilian workers paid through NFC, GSA, HHS or Interior.</span></a></li>
+<li><a class="card" href="/postal-payday-calendar" data-evt="tools_to_postal_payday_calendar"><b>Postal pay dates</b><span>The 2027 dates the Postal Service has published so far.</span></a></li>
+<li><a class="card" href="/military-payday-calendar" data-evt="tools_to_military_payday_calendar"><b>Military paydays</b><span>Which 1sts and 15ths may move in 2027, and the rule for moving them.</span></a></li>
+<li><a class="card" href="/paychecks-until" data-evt="tools_to_paychecks_until"><b>How many paychecks until...?</b><span>Count your paydays to Christmas, summer or any date you pick.</span></a></li>
+</ul></section>
+<section class="grp solo" id="summer"><h2>How do I stretch school pay?</h2><ul class="cards">
+<li><a class="card" href="/teacher-summer-pay" data-evt="tools_to_teacher_summer_pay"><b>Teacher summer pay calculator</b><span>Type your pay and the checks left. See how much each one has to set aside.</span></a></li>
+</ul></section>
+<section class="grp solo" id="which"><h2>Which check pays which bill?</h2><ul class="cards">
+<li><a class="card" href="/which-payday-pays" data-evt="tools_to_which_payday_pays"><b>Which payday pays which bill?</b><span>Each bill goes on a payday. See what is left, and which check runs short.</span></a></li>
+</ul></section>
+<section class="grp solo" id="due"><h2>What is due this month?</h2><ul class="cards">
+<li><a class="card" href="/bill-calendar" data-evt="tools_to_bill_calendar"><b>Bill Payment Calendar 2027</b><span>Your bills and paydays on one page, printed in large, dark type.</span></a></li>
+</ul></section>
+<section class="grp solo" id="extra"><h2>What do I do with an extra check?</h2><ul class="cards">
+<li><a class="card" href="/third-paycheck" data-evt="tools_to_third_paycheck"><b>Third paycheck planner</b><span>Find the months that bring one. Name your own jars, and see what is left.</span></a></li>
+</ul></section>
+</div>
+<div class="mail"><h2>Two free guides, sent by email</h2>
+<div><h3>The Day 1 Money Find</h3><p>A 20-minute check for subscriptions you forgot.</p><a class="btn btn-o" href="/free-day-1" data-evt="tools_to_day1">See the free check</a></div>
+<div><h3>Free printable planner</h3><p>Four sheets to print, with a bills due list and a week-by-week page.</p><a class="btn btn-o" href="/free-planner" data-evt="tools_to_planner">See the free planner</a></div></div>
+<p class="key">These pages are unofficial. CommYield is not connected to any employer or government office. Your employer's own calendar governs.</p>
+</div></section>
+</main>
+<footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
