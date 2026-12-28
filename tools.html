@@ -123,6 +123,35 @@
 .wrap>.key{margin-top:34px}
 @media(max-width:980px){.hero.pc.hub{padding:92px 0 36px}}@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.hero.pc.hub{padding:68px 0 24px}.body.sec{padding:0 0 40px}.grp{padding-top:28px}.grp h2{font-size:23px}.cards{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:12px}.card{padding:15px 44px 15px 16px;border-radius:16px}.card b{font-size:18px}.card span{font-size:15.5px;margin-top:4px}.card:after{top:21px}.mail{grid-template-columns:minmax(0,1fr);padding:20px;margin-top:36px}.mail .btn{display:block}}
+/* Mini paycheck counter in the banner. Added Dec 27 2026. */
+.hub .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);grid-template-rows:auto 1fr;gap:0 68px;align-items:start}
+.hub .in{padding-top:12px !important}@media(min-width:981px){.hero.pc.hub{padding:92px 0 34px}.pc.hub h1{font-size:clamp(46px,5.4vw,78px);line-height:1}.pc.hub .eyebrow{margin-bottom:10px}.hub .mini{padding:18px 24px 6px}.mini .two3{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.hub .mini .what{margin-top:5px}.hub .mini fieldset,.hub .mini .fl{margin-top:13px}.hub .mini .run{margin-top:14px}.mini .row{grid-template-columns:repeat(4,auto) !important}.mini .row label.c span{padding:8px 4px;font-size:15.5px}}
+.hub .more{grid-column:1}.hub .more .sub{margin-top:14px;max-width:560px;font-size:19px;line-height:1.45}
+.mini .open:after{content:"";flex:none;width:9px;height:9px;border:solid currentColor;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+.cal{max-width:560px;margin-top:22px;padding:10px 18px 12px;border-radius:22px;background:#0B2C22;border:1.5px solid #2F6250;color:var(--cream)}.cal[hidden]{display:none}.cal:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.cal .hd{display:flex;align-items:center;justify-content:space-between}.cal h2{font-size:20px}.cal button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--soft);background:none;color:var(--cream);cursor:pointer;display:flex;align-items:center;justify-content:center}.cal button:hover{background:rgba(255,255,255,.1)}.cal button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.cal button i{width:10px;height:10px;border:solid currentColor;border-width:2.5px 2.5px 0 0;transform:translateX(-2px) rotate(45deg)}.cal button.pv i{transform:translateX(2px) rotate(-135deg)}
+.cal table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:4px}.cal th{font-size:13px;font-weight:400;color:var(--soft);padding:2px 0 4px}.cal td{padding:0;height:33px;text-align:center;font-size:15.5px;font-variant-numeric:tabular-nums}
+.cal td span{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;border:1.6px solid transparent}.cal td.b span,.cal .lg .b{border-color:var(--cream)}.cal td.p span{background:var(--acc);color:var(--accink);font-weight:700;border-radius:50%}.cal td.p.b span{border-radius:9px;border-color:var(--cream);box-shadow:inset 0 0 0 2px #0B2C22}.cal.old td.p span{background:none;color:inherit;border:1.6px dashed var(--acc)}
+.cal .lg{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:6px;font-size:14.5px;color:var(--soft)}.cal .lg span{display:inline-flex;align-items:center;gap:9px}.cal .lg i{width:15px;height:15px;border-radius:5px;border:1.6px solid transparent}.cal .lg .p{background:var(--acc);border-radius:50%}
+.hub .allt{margin-top:18px;padding:13px 26px;font-size:16.5px}
+.hub .more .btn:not(.allt){margin-top:30px}
+.hub .btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.mini{grid-column:2;grid-row:1/span 2;padding:24px 26px 8px}
+.mini h2{font-size:27px;line-height:1.12}.mini .what{text-wrap:pretty;font-size:16px;line-height:1.45;color:#374151;margin:8px 0 0}
+.mini .n{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;margin-right:8px;border-radius:50%;background:var(--bg2);color:#fff;font-size:13px;vertical-align:1px}
+.mini .run{width:100%;margin-top:18px;min-height:54px;padding:14px 20px;font-size:18px}.mini .run:focus-visible{outline:3px solid var(--bg2);outline-offset:3px}
+.res{margin-top:12px;border-radius:18px;padding:14px 18px;background:#e4efe9;color:#0f3a2d;border:1.5px solid #bcd6ca;scroll-margin:16px}
+.res .ans{background:none;border:0;border-radius:0;padding:0;gap:0 16px;min-height:62px}.res .ans #num{font-size:68px;color:inherit}.res .ans.w3 #num{font-size:54px}.res .ans #lab{font-size:22px;line-height:1.14;text-wrap:balance}
+.res .st{font-size:14.5px;line-height:1.35;margin:8px 0 0}
+.res.done{background:var(--bg2);border-color:var(--bg2);color:var(--cream)}.res.old{background:none;border:1.5px dashed #8d877b;color:var(--ink)}.res.old .ans{opacity:.32}.res.old .st{font-weight:700}
+.res.bad #num{display:none}.res.bad .ans{grid-template-columns:minmax(0,1fr)}
+.res.pop #num{animation:pop .3s ease-out}@keyframes pop{from{transform:translateY(8px);opacity:.3}}@media(prefers-reduced-motion:reduce){.res.pop #num{animation:none}}
+.mini .row{display:grid;grid-template-columns:1fr 1fr}
+.mini .open{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:54px;margin:12px 0 14px;padding:8px 22px;border:1.5px solid var(--bg2);border-radius:40px;color:var(--bg2);font-size:16.5px;font-weight:700;line-height:1.25;text-decoration:none}.mini .open small{display:block;font-size:14.5px;font-weight:400;color:#374151}.mini .open:hover{background:#e4efe9}.mini .open:focus-visible{outline:3px solid var(--accd);outline-offset:2px}
+@media(max-width:980px){.hub .wrap{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:20px}.hub .in{padding-top:0 !important}.mini{grid-column:1;grid-row:auto;max-width:560px}.hub .more .sub{margin-top:6px}.hub .more .btn:not(.allt){margin-top:20px}}
+@media(max-width:560px){.hub .wrap{gap:14px}.mini{padding:16px 16px 2px}.mini h2{font-size:19.5px}.mini .what{font-size:15px;line-height:1.38;margin-top:5px}.mini fieldset,.mini .fl{margin-top:11px}.mini legend,.mini .fl>label.t{margin-bottom:5px}.mini .hint{margin-top:4px}.mini .run{margin-top:13px;min-height:50px;padding:11px 18px}.res{margin-top:10px;padding:11px 14px}.res .ans{min-height:50px}.res .ans #num{font-size:54px}.res .ans.w3 #num{font-size:46px}.res .ans #lab{font-size:19px}.res .st{font-size:14px;margin-top:5px}.mini .open{margin:9px 0 13px;min-height:50px;padding:6px 18px;font-size:16px}.mini .open small{font-size:14px}.cal{padding:8px 12px 12px;margin-top:18px}.hub .more .btn{display:block}}
+@media print{.mini,.hub .more .btn,.allt,.cal{display:none !important}.hub .wrap{display:block}}
 @page{size:letter;margin:14mm 15mm}
 @media print{html,body{background:#fff}.hero.pc.hub{background:#fff !important;color:#000;padding:0 !important}.hero:before,header,.mail .btn{display:none !important}.pc h1,.pc h1 em,.pc .sub,.pc .eyebrow{color:#000 !important}.hero:before,.card:after{display:none !important}.pc h1{font-size:30px}.pc .sub{font-size:14px;margin-top:4px}.body.sec{padding:0}.grid{grid-template-columns:1fr 1fr}.grp{padding-top:12px}.grp h2{font-size:18px}.cards{margin-top:6px;gap:8px;grid-template-columns:1fr 1fr}.card,.mail{break-inside:avoid;padding:8px 12px}.card b{font-size:15px}.card span,.mail p{font-size:12.5px;margin:2px 0 0}.mail{margin-top:14px;gap:4px 24px;grid-template-columns:1fr 1fr}.mail h2{font-size:16px}.mail h3{font-size:14px}.wrap>.key{margin-top:10px;font-size:12px}.quiet{padding:8px 0;font-size:11.5px}}
 </style>
@@ -134,12 +163,41 @@
 <div class="in">
 <div class="eyebrow">Free tools, 2027</div>
 <h1>Free <em>money tools</em></h1>
-<p class="sub">Paydays and due dates do not always line up. Start with the question you have, and let a page do the counting. No account and no bank login.</p>
+</div>
+<form class="pick mini" id="mini" data-evt="tools_mini_paychecks_until" aria-labelledby="mq" novalidate autocomplete="off" onsubmit="return false">
+<h2 id="mq">How many paychecks do I have left?</h2>
+<p class="what">Count the paychecks you have before a bill, a trip or Christmas. It only counts. No money moves.</p>
+<noscript><p class="msg">The counter needs JavaScript. Paid every two weeks, next on January 8, 2027, you have 26 paychecks until Christmas 2027.</p></noscript>
+<fieldset><legend><b class="n" aria-hidden="true">1</b>How are you paid?</legend><div class="row"><label class="c"><input type="radio" name="type" value="w"><span>Weekly</span></label><label class="c"><input type="radio" name="type" value="b" checked><span>Every 2 weeks</span></label><label class="c"><input type="radio" name="type" value="s"><span>Twice a month</span></label><label class="c"><input type="radio" name="type" value="m"><span>Monthly</span></label></div></fieldset>
+<div class="fl" id="two" hidden><label class="t" for="days">On which days?</label><select id="days"><option value="1-15">1st and 15th</option><option value="15-31">15th and last day</option><option value="own">Other days</option></select>
+<div class="pair" id="own" hidden><label for="d1">First<select id="d1"></select></label><label for="d2">Second<select id="d2"></select></label></div></div>
+<div class="two3"><div class="fl"><label class="t" for="start"><b class="n" aria-hidden="true">2</b>Your next payday</label><input class="in1" type="date" id="start" value="2027-01-08" aria-describedby="sh"><label class="ck" id="ld" hidden><input type="checkbox" id="lastday" checked> I am paid on the last day of the month</label><p class="hint" id="sh"><span id="dow">Fri, Jan 8, 2027</span></p></div>
+<div class="fl"><label class="t" for="until"><b class="n" aria-hidden="true">3</b>Until when?</label><select id="until"><option value="christmas">Christmas</option><option value="summer">June 1</option><option value="school">August 15</option><option value="year">End of the year</option><option value="own">A date I pick</option></select></div>
+</div>
+<div class="fl" id="mine" hidden><label class="t" for="target">The date</label><input class="in1" type="date" id="target" value="2027-12-25"></div>
+<button class="btn btn-p run" id="run" type="submit">Count my paychecks</button>
+<div class="res" id="res"><div class="ans" id="ans"><div id="num">26</div><div id="lab">paychecks until Christmas 2027</div></div><p class="st" id="eg">Example. Put in your own dates, then press the button.</p></div>
+<p class="vh" id="say" role="status"></p>
+<p class="msg" id="edge" hidden></p>
+<a class="open" href="/paychecks-until" data-evt="tools_mini_to_paychecks_until"><span>See every payday listed<small>With how much to set aside from each</small></span></a>
+</form>
+<div class="more">
+<p class="sub">Paydays and due dates do not always line up. See where yours land, with no account and no bank login.</p>
+<div class="cal" id="cal" role="group" aria-label="Calendar of paydays. Left and right arrow keys change the month." tabindex="0" hidden><div class="hd"><button class="pv" id="pv" type="button" aria-label="Previous month"><i></i></button><h2 id="cm" aria-live="polite" aria-atomic="true"></h2><button id="nx" type="button" aria-label="Next month"><i></i></button></div><table aria-labelledby="cm"><thead><tr><th scope="col" abbr="Sunday">S</th><th scope="col" abbr="Monday">M</th><th scope="col" abbr="Tuesday">T</th><th scope="col" abbr="Wednesday">W</th><th scope="col" abbr="Thursday">T</th><th scope="col" abbr="Friday">F</th><th scope="col" abbr="Saturday">S</th></tr></thead><tbody id="cb"></tbody></table><div class="lg"><span><i class="p"></i><span id="cp">Example payday</span></span><span><i class="b"></i>Example bill due</span></div></div>
+<a class="btn btn-s allt" href="#paid" data-evt="tools_hub_see_all">See all the tools</a>
 </div>
 </div></section>
 <section class="body sec"><div class="wrap">
-<div class="grid">
-<section class="grp" id="paid"><h2>When do I get paid?</h2><ul class="cards">
+<div class="grid" id="paid">
+<section class="grp" id="interest"><h2>What does interest do to my money?</h2><ul class="cards">
+<li><a class="card" href="/compound-interest" data-evt="tools_to_compound_interest"><b>Compound interest calculator</b><span>Type what you start with, what you add and a rate. See it grow year by year, and what taking money out does.</span></a></li>
+<li><a class="card" href="/debt-snowball" data-evt="tools_to_debt_snowball"><b>Debt snowball calculator</b><span>List what you owe. See your debt-free month, the total interest and which debt to pay first.</span></a></li>
+</ul></section>
+<section class="grp" id="paycheck"><h2>How far does one paycheck go?</h2><ul class="cards">
+<li><a class="card" href="/paycheck-budget" data-evt="tools_to_paycheck_budget"><b>Paycheck budget calculator</b><span>Type your pay and what you spend. See what is left from one paycheck, and what takes the most.</span></a></li>
+<li><a class="card" href="/savings-goal" data-evt="tools_to_savings_goal"><b>Savings goal calculator</b><span>Type a goal and your payday. See how much to set aside from each paycheck, or when you would get there.</span></a></li>
+</ul></section>
+<section class="grp"><h2>When do I get paid?</h2><ul class="cards">
 <li><a class="card" href="/payday-calendar" data-evt="tools_to_payday_calendar"><b>2027 biweekly pay calendar</b><span>Pick your payday and see all of 2027, with the three-paycheck months marked.</span></a></li>
 <li><a class="card" href="/federal-payday-calendar" data-evt="tools_to_federal_payday_calendar"><b>Federal pay dates</b><span>For civilian workers paid through NFC, GSA, HHS or Interior.</span></a></li>
 <li><a class="card" href="/postal-payday-calendar" data-evt="tools_to_postal_payday_calendar"><b>Postal pay dates</b><span>The 2027 dates the Postal Service has published so far.</span></a></li>
@@ -167,5 +225,154 @@
 </main>
 <footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>
 <script src="app.js"></script>
+<script>
+(function(){
+/* MINI PAYCHECK COUNTER. The blocks marked SAME are copied unchanged from paychecks-until.html. If that page's counting changes, copy them again and rerun the equality test. */
+/* SAME: counting */
+/* Counting. Dates are "YYYY-MM-DD" text and worked in UTC, so clocks and time zones cannot shift a day. */
+var DAY=864e5,MN=["January","February","March","April","May","June","July","August","September","October","November","December"],WD=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function U(s){var p=s.split('-');return Date.UTC(+p[0],p[1]-1,+p[2])}
+function I(t){return new Date(t).toISOString().slice(0,10)}
+function P(t){var x=new Date(t);return{y:x.getUTCFullYear(),m:x.getUTCMonth(),d:x.getUTCDate(),w:x.getUTCDay()}}
+function last(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate()}
+/* US bank holidays by rule, checked against the Federal Reserve list for 2026 to 2030. On a Sunday the Monday is off. On a Saturday the Friday before stays open. */
+var HC={};
+function hol(t){
+  var y=P(t).y;
+  if(!HC[y]){
+    var h={},fix=function(m,d,n){var a=Date.UTC(y,m,d);if(P(a).w===0)a+=DAY;h[I(a)]=n},
+    nth=function(m,w,k,n){var f=P(Date.UTC(y,m,1)).w;h[I(Date.UTC(y,m,1+(w-f+7)%7+7*(k-1)))]=n};
+    fix(0,1,"New Year's Day");nth(0,1,3,"Martin Luther King Jr. Day");nth(1,1,3,"Presidents' Day");
+    var l=Date.UTC(y,5,0);h[I(l-((P(l).w+6)%7)*DAY)]="Memorial Day";
+    fix(5,19,"Juneteenth");fix(6,4,"Independence Day");nth(8,1,1,"Labor Day");nth(9,1,2,"Columbus Day");fix(10,11,"Veterans Day");nth(10,4,4,"Thanksgiving");fix(11,25,"Christmas Day");
+    HC[y]=h}
+  return HC[y][I(t)]||''}
+function off(t){var w=P(t).w;return hol(t)||(w===0||w===6?WD[w]:'')}
+function before(t){do{t-=DAY}while(off(t));return t}
+function after(t){do{t+=DAY}while(off(t));return t}
+/* type: w weekly, b every two weeks, s twice a month, m monthly. days: for s and m, days of the month; 31 means the last day. */
+function sched(type,start,end,days){
+  var a=[],t=U(start),e=U(end),i;
+  if(type==='w'||type==='b'){for(i=type==='w'?7:14;t<=e;t+=i*DAY)a.push(t);return a}
+  var y=P(t).y,m=P(t).m;
+  for(;Date.UTC(y,m,1)<=e;m===11?(m=0,y++):m++)days.forEach(function(d){var x=Date.UTC(y,m,Math.min(d,last(y,m)));if(x>=t&&x<=e)a.push(x)});
+  return a}
+/* The answer: every payday from the next one up to, and not including, the date. */
+function count(type,start,target,days){
+  var T=U(target),all=sched(type,start,I(T+45*DAY),days||[]),r={list:[],on:false,maybe:null,late:null,moves:[],extra:[]};
+  all.forEach(function(t){
+    if(t<T){var p=P(t),o=off(t),x=(type==='w'||type==='b')&&p.d>28;
+      r.list.push({iso:I(t),t:t,off:o,extra:x,early:o?I(before(t)):''});if(x)r.extra.push({y:p.y,m:p.m})}
+    else if(t===T)r.on=true;
+    if(t>=T&&!r.maybe&&off(t)&&before(t)<T)r.maybe={iso:I(t),early:I(before(t)),off:off(t)}});
+  r.n=r.list.length;
+  /* the last one, if it is paid after a weekend or holiday and that is too late */
+  var z=r.list[r.n-1];if(z&&z.off&&after(z.t)>=T)r.late={iso:z.iso,after:I(after(z.t))};
+  /* paydays that move into the month before when paid early, where that changes a year or an extra-paycheck month */
+  r.list.forEach(function(p){if(!p.off)return;var a=P(p.t),e=P(U(p.early));if(e.m===a.m)return;
+    var yr=e.y!==a.y,x=r.extra.some(function(q){return q.y===a.y&&q.m===a.m});if(yr||x)r.moves.push({iso:p.iso,early:p.early,year:yr,extra:x})});
+  return r}
+/* Goal divided by paychecks, rounded up to the next whole dollar. Works in cents. */
+function each(goal,n){return n>0&&goal>0?Math.ceil(Math.round(goal*100)/(n*100)):0}
+/* The quick picks. Each rolls to next year when it is only a few days off: k is how many days. */
+function presets(today){
+  var t=U(today),y=P(t).y,next=function(m,d,k){for(var j=y;;j++){var x=Date.UTC(j,m,d);if(x>=t+k*DAY)return I(x)}};
+  var c=next(11,25,7),s=next(5,1,7),b=next(7,15,7),e=next(0,1,10);
+  return{christmas:{date:c,big:'Christmas '+c.slice(0,4)},summer:{date:s,big:'June 1, '+s.slice(0,4)},school:{date:b,big:'August 15, '+b.slice(0,4)},year:{date:e,big:'the end of '+(e.slice(0,4)-1)}}}
+/* END SAME */
+var $=function(i){return document.getElementById(i)},f=$('mini'),A=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],used=false,prev='',touched=false,pressed=false,shown='',KEY='cy_until';
+var now=new Date(),today=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2),PS=presets(today),MAX='2030-12-31';
+function val(n){return n==='type'?f.querySelector('input[name=type]:checked').value:$(n).value}
+/* SAME: helpers */
+function sh(t,y){var p=P(t);return WD[p.w].slice(0,3)+', '+A[p.m]+' '+p.d+(y?', '+p.y:'')}
+function ord(n){var k=n%100;return n+(k>10&&k<14?'th':['th','st','nd','rd'][n%10]||'th')}
+function ok(s){return /^20\d\d-\d\d-\d\d$/.test(s)&&!isNaN(U(s))}
+function days(){
+  var t=val('type');
+  if(t==='m'){var p=P(U($('start').value||today)),e=p.d===last(p.y,p.m);return[e&&$('lastday').checked?31:p.d]}
+  if(t!=='s')return[];
+  var v=val('days');return v==='own'?[+$('d1').value,+$('d2').value]:v.split('-').map(Number)}
+function firstStart(t){ /* a sensible start before anyone touches it */
+  if(t==='w'||t==='b'){var x=U(today);while(P(x).w!==5)x+=DAY;return I(x)}
+  if(t==='m'){var q=P(U(today));return I(Date.UTC(q.y,q.m,last(q.y,q.m)))}
+  return I(sched('s',today,I(U(today)+45*DAY),days())[0])}
+/* END SAME */
+/* What was typed, kept in this tab only (sessionStorage), and read by the full tool. Never put in the address, which Google Analytics would see. */
+function read(){try{return JSON.parse(sessionStorage.getItem(KEY)||'null')}catch(e){return null}}
+function keep(){try{var s=read()||{};s.type=val('type');s.days=val('days');s.d1=$('d1').value;s.d2=$('d2').value;s.start=$('start').value;s.last=$('lastday').checked;s.until=val('until');s.target=$('target').value;s.touched=touched;s.picked=s.picked||s.type==='s'&&touched;s.pressed=pressed;sessionStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function snap(){var t=val('type'),u=val('until');return JSON.stringify([t,t==='s'&&val('days'),t==='s'&&val('days')==='own'&&[$('d1').value,$('d2').value],$('start').value,t==='m'&&$('lastday').checked,u,u==='own'&&$('target').value])}
+function put(s){
+  var g=function(i,v){if(typeof v==='string'&&(v===''||ok(v)||$(i).tagName==='SELECT'&&[].some.call($(i).options,function(o){return o.value===v})))$(i).value=v},i=f.querySelector('input[name=type][value="'+s.type+'"]');if(i)i.checked=true;
+  ['days','d1','d2','start','until','target'].forEach(function(i){g(i,s[i])});$('lastday').checked=s.last!==false;touched=!!s.touched;pressed=!!s.pressed}
+function fields(){
+  var type=val('type'),un=val('until'),s=$('start').value,ld=false;
+  $('two').hidden=type!=='s';$('own').hidden=type!=='s'||val('days')!=='own';$('mine').hidden=un!=='own';
+  if(type==='m'&&ok(s)){var q=P(U(s));ld=q.d===last(q.y,q.m)&&q.d<31}$('ld').hidden=!ld;
+  $('sh').textContent=ok(s)?sh(U(s),1)+(touched?'':' (example)'):'Your usual payday, even if a holiday moves it.'}
+/* The calendar. Paydays come from the same count as the answer, run to the end of the year. The bills are examples: rent 1st, phone 9th, car 15th, power 24th. */
+var CY=Math.max(2027,now.getFullYear()),CM=0,PD={},BILL={1:'rent',9:'phone',15:'car',24:'power'};
+function month(){
+  var f1=Date.UTC(CY,CM,1),w=P(f1).w,n=last(CY,CM),h='',c=0;
+  for(var i=0;i<42;i++){var d=i-w+1;if(i%7===0)h+='<tr>';
+    if(d<1||d>n)h+='<td></td>';else{var p=PD[I(Date.UTC(CY,CM,d))],b=BILL[d];if(p)c++;h+='<td'+(p||b?' class="'+(p?'p ':'')+(b?'b':'')+'"':'')+'><span>'+d+'</span>'+(p?'<b class="vh">payday</b>':'')+(b?'<b class="vh">example '+b+' bill due</b>':'')+'</td>'}
+    if(i%7===6)h+='</tr>'}
+  $('cb').innerHTML=h;$('cm').innerHTML=MN[CM]+' '+CY+'<span class="vh">, '+(c===1?'1 payday':c+' paydays')+'</span>'}
+function cal(type,st,dd){
+  PD={};var a=count(type,st,(CY+1)+'-01-01',dd).list;a.forEach(function(p){PD[p.iso]=1});
+  var f0=a.filter(function(p){return p.iso>=CY+'-01-01'})[0];CM=f0?P(f0.t).m:0;$('cp').textContent=touched?'Your payday':'Example payday';month();$('cal').hidden=false}
+function step(n){CM=(CM+n+12)%12;month()}
+/* The answer changes only when the button is pressed. Until then an answer that no longer fits the form is marked. */
+function mark(){
+  var old=snap()!==shown,c=$('res').classList;c.toggle('old',old);c.toggle('done',pressed&&!old);$('cal').classList.toggle('old',old);if(old)$('edge').hidden=true;
+  $('eg').textContent=old?'You changed something. Press the button to update this.':!pressed?'Example. Put in your own dates, then press the button.':'Counted from the example payday in step 2.';
+  $('eg').hidden=!old&&pressed&&(touched||c.contains('bad'))}
+function draw(){
+  var type=val('type'),err='',note='',s=$('start').value,un=val('until'),tg;
+  fields();shown=snap();$('res').classList.remove('bad');
+  if(type==='s'&&val('days')==='own'&&+$('d2').value-+$('d1').value<4)err='Pick two days that are further apart, the earlier one first.';
+  if(!ok(s))err=err||'Add your next payday to see the count.';
+  else if(s>MAX)err=err||'Pick a payday before 2031.';
+  tg=un==='own'?$('target').value:PS[un].date;
+  if(!ok(tg))err=err||'Add the date you are counting to.';
+  else if(tg>MAX&&un==='own')err=err||'This counter goes up to the end of 2030.';
+  else if(tg<today)err=err||'That date has passed. Pick one ahead of you.';
+  if(err){$('num').textContent='?';$('lab').textContent=err;$('edge').hidden=true;$('say').textContent=prev=err;$('res').classList.add('bad');mark();return false}
+/* SAME: a payday that has passed */
+  var dd=days(),st=s;
+  if(s<today&&(type==='w'||type==='b')){var x=U(s);while(x<U(today))x+=(type==='w'?7:14)*DAY;st=I(x);note='That payday has passed, so we count from your next one, '+sh(x)+'.'}
+  else if(s<today){st=today;note='That payday has passed, so we count from today.'}
+  if(!note&&type==='s'){var z=sched('s',st,I(U(st)+45*DAY),dd)[0];if(I(z)!==st)note='The first of those days after that is '+sh(z)+'. We count from there.'}
+/* END SAME */
+  cal(type,st,dd);
+  var r=count(type,st,tg,dd),L=U(tg),y=P(L).y!==P(U(today)).y&&P(L).y!==P(U(st)).y,big=un==='own'?sh(L,y):PS[un].big,lab=(r.n===1?'paycheck':'paychecks')+' until '+big;
+  $('num').textContent=r.n;$('lab').textContent=lab;$('ans').classList.toggle('w3',r.n>99);
+  if(note)$('sh').textContent=note;
+  var ex=[];
+  if(r.on)ex.push(un==='year'?'A payday on '+sh(L)+' falls after the year ends, so it is not counted.':'A payday on '+sh(L)+' itself is not counted.');
+  if(r.maybe||r.late)ex.push('A weekend or bank holiday could change this by one. The full tool shows how.');
+  $('edge').textContent=ex.join(' ');$('edge').hidden=!ex.length;
+  var say=r.n+' '+lab+'.';if(say!==prev){prev=say;$('say').textContent=say}
+  mark();return true}
+/* set up */
+(function(){
+  var o='',i,x={christmas:'Christmas ',summer:'June 1, ',school:'August 15, ',year:'End of '};for(i=1;i<31;i++)o+='<option value="'+i+'">'+ord(i)+'</option>';
+  $('d1').innerHTML=o;$('d2').innerHTML=o+'<option value="31">Last day</option>';$('d1').value='5';$('d2').value='20';
+  $('start').min=today;$('start').max=MAX;$('target').min=today;$('target').max=MAX;$('start').value=firstStart('b');$('target').value=PS.christmas.date;
+  for(i in x)$('until').querySelector('[value='+i+']').textContent=x[i]+(PS[i].date.slice(0,4)-(i==='year'?1:0));
+})();
+/* one event a visit, the first time the button gives an answer. No dates or pay details are sent. */
+f.addEventListener('submit',function(e){e.preventDefault();pressed=true;var c=$('res').classList;c.remove('pop');
+  if(draw()&&!used){used=true;try{gtag('event','mini_calc_answer',{cta:f.getAttribute('data-evt'),page:location.pathname})}catch(x){}}
+  keep();void $('res').offsetWidth;c.add('pop');$('res').scrollIntoView({block:'nearest',behavior:window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})});
+f.addEventListener('change',function(e){
+  var n=e.target.name||e.target.id;
+  if(n==='start')touched=true;
+  if((n==='type'||n==='days'||n==='d1'||n==='d2')&&!touched)$('start').value=firstStart(val('type'))||$('start').value;
+  fields();mark();keep()});
+$('pv').addEventListener('click',function(){step(-1)});$('nx').addEventListener('click',function(){step(1)});
+$('cal').addEventListener('keydown',function(e){if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}});
+var was=read();if(was)put(was);draw();
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savings Goal Calculator by Paycheck: How Much to Set Aside | CommYield</title>
+<meta name="description" content="Type a goal, your payday and a date. See how much to set aside from each paycheck, with every payday and running total listed. Or see when you would get there. Free.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://commyield.com/savings-goal">
+<meta name="theme-color" content="#06110D">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://commyield.com/savings-goal">
+<meta property="og:title" content="How Much Do I Set Aside From Each Paycheck?">
+<meta property="og:description" content="Type your goal and your payday. See the amount, every payday and your running total. Free, no email needed.">
+<meta property="og:site_name" content="CommYield">
+<meta property="og:image" content="https://commyield.com/social-card-v2.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CommYield tree logo. Fund What Matters Together. Join the community at commyield.com">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CYG6SSP0XV"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CYG6SSP0XV');</script>
+<link rel="stylesheet" href="styles.css">
+<style>
+/* How many paychecks until. Built Dec 24 2026 on the live styles.css, in the payday calendar's look. */
+@font-face{font-family:"CY Display";src:url(fonts/InterDisplay-Bold-latin.woff) format("woff"),url(fonts/InterDisplay-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Regular-latin.woff) format("woff"),url(fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Bold-latin.woff) format("woff"),url(fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+#side #get-it .ml-form-embedContainer,#side #get-it .ml-form-embedWrapper,#side #get-it .ml-form-align-center{display:block !important;width:100% !important;max-width:none !important;background:transparent !important;border:0 !important}
+#side #get-it .ml-form-embedBody,#side #get-it .ml-form-successBody{padding:0 !important}
+#side #get-it .ml-form-embedBody .ml-form-embedContent{display:none !important}
+#side #get-it .ml-form-embedBody .ml-form-formContent{margin:0 0 10px !important}
+#side #get-it .ml-form-fieldRow input{display:block;box-sizing:border-box !important;width:100% !important;height:auto !important;font-family:"CY",sans-serif !important;font-size:17px !important;line-height:1.35 !important;color:var(--ink) !important;background:#fff !important;border:1.5px solid #a9a397 !important;border-radius:50px !important;padding:14px 22px !important}
+#side #get-it .ml-form-fieldRow input::placeholder{color:var(--muted) !important}
+#side #get-it .ml-form-fieldRow input:focus{outline:2px solid var(--bg2) !important;outline-offset:2px}
+#side #get-it .ml-form-embedSubmit{float:none !important;margin:0 !important;width:100% !important}
+#side #get-it .ml-form-embedSubmit button{width:100% !important;box-sizing:border-box !important;font-family:"CY",sans-serif !important;font-size:18px !important;font-weight:700 !important;line-height:1.3 !important;color:var(--accink) !important;background-color:var(--acc) !important;border:0 !important;border-radius:50px !important;padding:16px !important;cursor:pointer}
+#side #get-it .ml-form-embedSubmit button:hover{background-color:#f7c9c6 !important}
+#side #get-it .ml-form-embedSubmit button:focus-visible{outline:2px solid var(--bg2) !important;outline-offset:2px}
+#side #get-it .ml-form-successContent{margin:0 !important;text-align:left !important}
+#side #get-it .ml-form-successContent h4{font-family:"CY Display","CY",sans-serif !important;font-size:26px !important;font-weight:700 !important;line-height:1.15 !important;color:var(--ink) !important;margin:0 0 10px !important}
+#side #get-it .ml-form-successContent p{font-family:"CY",sans-serif !important;font-size:16px !important;line-height:1.5 !important;color:var(--ink) !important;margin:0 0 8px !important}
+.hero.pc{overflow:visible;padding:112px 0 50px}
+.pc .wrap{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:56px;align-items:start}
+.pc .eyebrow{letter-spacing:.2em;margin-bottom:14px}
+.pc h1{font-size:clamp(38px,4.4vw,60px);line-height:1.05}
+.pc h1 em{white-space:nowrap}
+.pc .sub{margin-top:18px;font-size:19px}
+.ans.stuck{border-radius:0 !important}
+.tick{list-style:none;margin:26px 0 0;display:grid;gap:11px;font-size:17px;color:var(--soft)}
+.tick li{padding-left:26px;position:relative}.tick li:before{content:"";position:absolute;left:2px;top:.42em;width:11px;height:6px;border:solid var(--acc);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+@media(min-width:981px){.pc .in{padding-top:34px}}
+.pick{background:var(--cream);color:var(--ink);border-radius:24px;padding:0 24px 22px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.ans{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;padding:20px 0 16px;border-bottom:1px solid #ddd5c8;background:var(--cream);border-radius:24px 24px 0 0}
+.ans #num{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:92px;line-height:.86;letter-spacing:-.04em;color:var(--bg2);font-variant-numeric:tabular-nums}
+.ans #lab{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:27px;line-height:1.1;letter-spacing:-.01em}
+.ans #line{font-size:16px;line-height:1.35;color:#374151;margin-top:6px}
+.msg{font-size:15px;line-height:1.4;color:#374151;margin:12px 0 0}
+.pick fieldset{border:0;margin:16px 0 0;min-width:0}
+.pick legend,.fl>label.t{display:block;font-weight:700;font-size:16px;margin-bottom:8px}
+.pick .row{display:flex;gap:8px;flex-wrap:wrap}
+.pick label.c{position:relative;flex:1 1 auto}
+.pick label.c input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer;margin:0;left:0;top:0}
+.pick label.c span{display:flex;flex-direction:column;justify-content:center;height:100%;min-height:46px;text-align:center;padding:8px 10px;border:1.5px solid #a9a397;border-radius:40px;background:#fff;font-size:16px;line-height:1.2}
+.pick label.c small{display:block;font-size:13px;font-weight:400;color:#4b5563}
+.pick label.c input:checked+span{background:var(--bg2);border-color:var(--bg2);color:#fff;font-weight:700}.pick label.c input:checked+span small{color:#e3efe9}
+.pick label.c input:focus-visible+span{outline:3px solid var(--accd);outline-offset:2px}
+.un label.c{flex:1 1 30%}
+.fl{margin-top:16px}
+.fl .in1,.fl select,.pair select{appearance:none;-webkit-appearance:none;display:block;width:100%;min-height:48px;border:1.5px solid #a9a397;border-radius:40px;background:#fff;color:var(--ink);font:inherit;font-size:17px;line-height:1.3;padding:11px 18px;text-align:left}
+.fl select,.pair select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1411' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 18px center;padding-right:40px}
+.fl .in1::-webkit-date-and-time-value{text-align:left}
+.fl .in1:focus-visible,.fl select:focus-visible,.pair select:focus-visible,.btn:focus-visible,.ck input:focus-visible,.pr:focus-visible{outline:3px solid var(--accd);outline-offset:2px}
+.hint{font-size:14px;line-height:1.4;color:var(--muted);margin:7px 0 0}
+.ck{display:flex;gap:10px;align-items:center;font-size:16px;min-height:44px;margin-top:4px;cursor:pointer}.ck input{width:22px;height:22px;accent-color:var(--bg2)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.pair label{font-size:14px;color:var(--muted)}.pair select{margin-top:4px}
+.sv{display:grid;grid-template-columns:148px minmax(0,1fr);gap:14px;align-items:center}
+.usd{position:relative}.usd:before{content:"$";position:absolute;left:18px;top:50%;transform:translateY(-50%);font-size:17px;font-weight:700}.usd .in1{padding-left:34px;font-weight:700}
+#save{font-size:16px;line-height:1.35;color:#374151}#save b{font-family:"CY Display","CY",sans-serif;font-size:27px;color:var(--bg2);letter-spacing:-.01em}#save i{font-style:normal;color:var(--muted);font-size:14px;display:block}
+.body.sec{padding:50px 0 60px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:44px;align-items:start}
+.lh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.lh h2{font-size:clamp(26px,3vw,36px)}
+.pr{flex:none;font:inherit;font-size:16px;font-weight:700;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:40px;padding:11px 20px;min-height:46px;cursor:pointer}.pr:hover{background:#efe8dc}
+#months{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.mc{background:#fff;border:1.5px solid #e3ddd2;border-radius:16px;padding:14px 14px 12px}
+.mc h3{font-size:18px;display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;min-height:25px;margin-bottom:8px}.mc h3 small{font:400 14px "CY",sans-serif;letter-spacing:0;color:var(--muted)}
+.tag{margin-left:auto;font:700 12px/1 "CY",sans-serif;letter-spacing:0;background:var(--acc);color:var(--accink);border-radius:20px;padding:6px 9px}
+.mc.x{border-color:var(--accd);box-shadow:0 0 0 1.5px var(--accd)}
+.mc ol{list-style:none}.mc li{display:flex;gap:10px;align-items:center;font-size:16px;padding:4px 0;min-height:38px;line-height:1.2}
+.mc li b{flex:none;min-width:30px;height:30px;padding:0 5px;border-radius:20px;background:#e4efe9;color:#0f4a38;font-size:14px;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.mc li.e b{background:#96463f;color:#fff}.mc li small{display:block;font-size:13px;color:#8a3d38;margin-top:2px}
+.mc.far{display:none}
+#more{margin-top:18px}
+.key{font-size:15px;color:#374151;margin:16px 2px 0;max-width:760px}
+.unof{margin-top:16px;font-size:15px;color:#374151;border-left:3px solid var(--accd);padding-left:12px;max-width:760px}
+#side{display:grid;gap:18px}
+.box{background:#fff;border:1px solid #e3ddd2;border-radius:20px;padding:22px}.box[hidden]{display:none}
+.box h2,.fcard h2{font-size:24px;line-height:1.12}.box p,.fcard p{font-size:16px;color:#374151;margin:8px 0 14px}.box .btn{display:block}
+.fcard{background:#fff;border:1px solid #e3ddd2;color:var(--ink);border-radius:20px;padding:22px}
+.fcard .consent{font-size:13.5px;line-height:1.45;color:var(--muted);margin:12px 0 0}
+.low{margin-top:54px}.low>div{max-width:900px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:20px}.how div{border-top:3px solid var(--acc);padding-top:14px}.how h3{font-size:20px;margin-bottom:6px}.how p{font-size:16.5px;color:#374151}
+.low h2{font-size:clamp(26px,3vw,36px)}.tb,.qa{margin-top:48px}
+.tb table{width:100%;border-collapse:collapse;margin-top:18px;background:#fff;border-radius:16px;overflow:hidden}
+.tb th,.tb td{text-align:left;padding:13px 14px;border-bottom:1px solid #ece6db;font-size:16px;vertical-align:middle}.tb thead th{vertical-align:bottom}
+.tb td,.tb th+th{text-align:right;font-variant-numeric:tabular-nums}.tb td{font-size:18px}.tb td.h{font-weight:700;color:var(--bg2)}.tb small{display:block;color:var(--muted);font-size:13.5px;font-weight:400}
+.qa h3{font-size:20px;margin:22px 0 6px}.qa p{font-size:17px;color:#374151;max-width:740px}.qa a,.rel a{text-decoration:underline}
+.rel{margin-top:48px}.rel ul{list-style:none;margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 34px}.rel li{border-top:1px solid #ddd5c8}.rel a{display:block;padding:13px 0;font-size:17px;font-weight:700;text-decoration-color:var(--accd);text-underline-offset:4px}.rel small{display:inline-block;width:100%;font-weight:400;font-size:15px;color:#374151}
+.quiet{border-top:1px solid #e3ddd2;padding:26px 0 36px;font-size:14px;color:var(--muted)}.quiet p+p{margin-top:8px}.quiet a,.consent a{color:inherit;text-decoration:underline}
+.eg{font-size:14.5px;background:#fbeceb;color:#5a221e;border-radius:12px;padding:9px 14px}.lt{margin:0 0 0 32px}
+/* room for a thumb, 44px, without moving the words */
+.top .logo{min-height:44px}.quiet a,.consent a,.qa a{display:inline-block;padding:13px 6px;margin:-13px -6px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none !important}
+#ps{display:none}
+@media(max-width:980px){.hero.pc{padding:92px 0 40px}.pc .wrap,.two{grid-template-columns:minmax(0,1fr);gap:26px}.tick{display:none}.ans{position:sticky;top:0;z-index:2}.fl,.pick fieldset,.pick label.c,.pick label.c input,.pick .in1,.pick select,.ck,.ck input{scroll-margin-top:190px}#side{max-width:520px}}
+@media(max-width:560px){.top .wrap{height:58px}.top .logo{font-size:20px}.top .logo img{width:32px;height:32px}.wrap{padding:0 18px}.hero.pc{padding:64px 0 26px}.pc .wrap{gap:16px}.pc .eyebrow{display:none}.pc h1{font-size:29px;line-height:1.08}.pc .sub{margin-top:8px;font-size:16px;line-height:1.4}
+.pick{padding:0 16px 18px;border-radius:20px}.ans{gap:4px 14px;padding:14px 0 12px;border-radius:20px 20px 0 0}.ans #num{font-size:68px}.ans.w3 #num{font-size:54px}.ans #lab{font-size:21px}.ans #line{font-size:15px;margin-top:4px}
+.pick .row{gap:7px}.pick fieldset,.fl{margin-top:14px}.pick label.c{flex:1 1 46%}.pick label.c span{padding:7px 6px}.sv{grid-template-columns:128px minmax(0,1fr);gap:12px}#save b{font-size:24px}
+.body.sec{padding:30px 0 44px}.lh{align-items:flex-end}.lh h2{font-size:25px}.pr{font-size:15px;padding:10px 16px}#months{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mc{padding:12px 10px 10px;border-radius:14px}.mc h3{font-size:15px;gap:3px}.mc h3 small{font-size:12px}.mc li{font-size:15px;gap:8px}.mc li b{min-width:28px;height:28px;font-size:13px}.tag{padding:5px 5px;font-size:11px}
+.how,.rel ul{grid-template-columns:minmax(0,1fr);gap:20px}.rel ul{gap:0}.tb th,.tb td{padding:11px 6px;font-size:14px}.tb td{font-size:16.5px}.tb th:first-child{padding-left:12px}.tb td:last-child,.tb th:last-child{padding-right:12px}.tb small{font-size:12.5px}}
+/* Steps, button and result. Dec 27 2026. */
+.pick{padding-top:22px}.pick .n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-right:9px;border-radius:50%;background:var(--bg2);color:#fff;font-size:14px;vertical-align:1px}
+.pick .at fieldset:first-child{margin-top:0}
+.dn{flex:none;display:inline-block;width:9px;height:9px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.res .to{margin-top:14px;padding-top:14px;border-top:1px solid #bcd6ca}.res.done .to{border-color:rgba(255,255,255,.28)}
+.res .to p{font-size:16px;line-height:1.4}.res .to div{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.res .to .btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:50px;padding:11px 18px;font-size:16.5px;background:var(--bg2);color:#fff;border:1.5px solid var(--bg2)}.res .to .btn.b2{background:transparent;color:inherit}
+.res.done .to .btn{background:var(--cream);color:#0f3a2d;border-color:var(--cream)}.res.done .to .btn.b2{background:transparent;color:var(--cream)}.res .to .btn:focus-visible{outline:3px solid var(--accd);outline-offset:3px}.res.done .to .btn:focus-visible{outline-color:var(--acc)}
+.res:not(.done) .to,.res.bad .to{display:none}
+#list{scroll-margin-top:22px}
+.run{width:100%;margin-top:18px;min-height:56px;font-size:18px}.run:focus-visible{outline:3px solid var(--bg2);outline-offset:3px}
+.res{margin-top:14px;border-radius:18px;padding:16px 20px 18px;background:#e4efe9;color:#0f3a2d;border:1.5px solid #bcd6ca;scroll-margin:16px}
+.res .ans{position:static;background:none;border:0;border-radius:0;padding:0;gap:0 18px}.res #num{font-size:80px}.res .ans #line{color:inherit}
+.res .st{font-size:15px;line-height:1.4;font-weight:700;margin:0 0 12px}
+.res #save{margin-top:14px;padding-top:14px;border-top:1px solid #bcd6ca;color:inherit;font-size:18px;line-height:1.4}.res #save b{color:inherit;font-size:28px}.res #save i{color:inherit;font-size:14.5px;margin-top:2px}.res #save:empty{display:none}
+.res.done{background:var(--bg2);border-color:var(--bg2);color:var(--cream)}.res.done #num,.res.done #lab{color:var(--cream)}.res.done #save{border-color:rgba(255,255,255,.28)}
+.res.old{background:none;border:1.5px dashed #8d877b;color:var(--ink)}.res.old .ans,.res.old #save,.old2{opacity:.32}.res.old .st{font-size:16px;margin-bottom:14px}
+.res.pop #num{animation:pop .3s ease-out}@keyframes pop{from{transform:translateY(8px);opacity:.3}}@media(prefers-reduced-motion:reduce){.res.pop #num{animation:none}}
+.usd{max-width:220px}
+.lst{font-size:16px;color:#374151;margin:-8px 0 14px;max-width:640px}
+.lgd{list-style:none;display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 18px;font-size:15px;color:#374151}.lgd li{display:flex;align-items:center;gap:9px}.lgd b{flex:none;min-width:30px;height:30px;border-radius:20px;background:#e4efe9;color:#0f4a38;font-size:14px;display:flex;align-items:center;justify-content:center}.lgd .e b{background:#96463f;color:#fff}.lgd .tag{margin:0;flex:none}
+.key a{color:inherit;display:inline-block;padding:13px 6px;margin:-13px -6px}.pr:disabled{opacity:.4;cursor:default}
+.solo.hero.pc{padding:78px 0 26px}.solo .wrap{display:block}.solo .in{padding:0 !important;text-align:center;max-width:900px;margin:0 auto}
+.solo h1{font-size:clamp(25px,2.8vw,37px)}.solo .sub{margin:8px auto 0;max-width:none;font-size:17px;line-height:1.45}.solo .sub.lead{font-size:17px;max-width:820px}
+.solo .pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px;max-width:1120px;margin:18px auto 0;padding:20px 22px;align-items:stretch}
+.solo .pick fieldset,.solo .fl{margin-top:14px}.solo .pick legend,.solo .fl>label.t{margin-bottom:7px}.solo .fl .in1,.solo .pair select{min-height:46px;padding:9px 18px}.solo .hint{margin-top:5px}.solo .pair{margin-top:8px}
+.solo .un .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:7px}.solo .un label.c span{padding:5px 4px;font-size:15px;min-height:48px;border-radius:24px}.solo .un label.c small{font-size:12.5px}
+.solo .at .two2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.solo .gl{display:grid;grid-template-columns:minmax(0,1fr) 170px;align-items:center;gap:14px}.solo .gl>label.t{margin:0}.solo .usd{max-width:none}.solo .usd .in1{padding-left:34px}.solo #save,.solo .res .to p,.solo .sub,.solo .res .st{text-wrap:pretty}.und summary{white-space:nowrap}.solo .run{margin-top:14px;min-height:54px}
+.solo .res{margin:0;display:flex;flex-direction:column;justify-content:center}.solo .res .btn{padding:10px 14px;font-size:15.5px;gap:10px;min-height:48px}
+.solo #edge{max-width:1120px;margin:12px auto 0;color:var(--soft);font-size:15px}
+.und{display:flex;justify-content:space-between;align-items:flex-start;gap:4px 24px;flex-wrap:wrap;max-width:1120px;margin:8px auto 0;font-size:15.5px}.und summary,.und .down,.und .psj a{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;color:var(--cream);font-weight:700;text-decoration:none}.und summary:hover,.und .down:hover{text-decoration:underline;text-underline-offset:4px}.und summary:focus-visible,.und .down:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.und details{flex:1 1 0;min-width:0;max-width:760px}.und details p{color:var(--soft);margin:0 0 8px;line-height:1.5}.und .psj{margin:0}.und .psj a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:980px){.solo.hero.pc{padding:76px 0 26px}.solo .pick{grid-template-columns:minmax(0,1fr);gap:14px;max-width:620px}.solo #edge,.und{max-width:620px}}
+@media(max-width:560px){.solo.hero.pc{padding:58px 0 20px}.solo h1{font-size:24px;line-height:1.12}.solo .sub,.solo .sub.lead{font-size:15px;line-height:1.38;margin-top:5px}.solo .pick{padding:14px 14px 16px;margin-top:11px}.solo .pick fieldset,.solo .fl{margin-top:11px}.solo .pick legend,.solo .fl>label.t{margin-bottom:5px}.solo .un .row{grid-template-columns:repeat(6,1fr)}.solo .un label.c{grid-column:span 2}.solo .un label.c:nth-child(n+4),.solo .un label.c:nth-last-child(2):first-child,.solo .un label.c:nth-last-child(2):first-child~label.c{grid-column:span 3}.solo .un label.c span{font-size:13.5px;padding:5px 1px;min-height:46px}.solo .sub{text-wrap:balance}.solo .gl{grid-template-columns:minmax(0,1fr) 124px;gap:10px}.solo .gl>label.t{display:flex;align-items:center;line-height:1.25}.solo .gl .n{flex:none}.solo .run{margin-top:12px;min-height:52px}}
+@media(max-width:560px){.pick{padding-top:18px}.res{padding:14px 16px 16px}.res #num{font-size:64px}.res #save b{font-size:25px}.lst{margin-top:-6px}.lgd{gap:8px 18px}.only{font-size:15.5px;margin-top:12px}}
+@page{size:letter;margin:14mm 15mm}
+@media print{html,body{background:#fff}header,main,footer{display:none !important}#ps{display:block;color:#0B1411}#ps h2{font-size:25pt}#ps p{font-size:11pt;margin:5pt 0 11pt}#ps ol{list-style:none}#ps ol.c2{columns:2;column-gap:12mm}#ps li{display:flex;align-items:center;gap:8pt;font-size:11.5pt;padding:2.7pt 0;border-bottom:.6pt solid #cfc8bb;break-inside:avoid}#ps .c2 li{font-size:10.5pt;padding:3pt 0}#ps .c3 li{padding:2.6pt 0}#ps li i{width:12pt;height:12pt;border:1.2pt solid #17604A;border-radius:3pt;flex:none}#ps li b{min-width:20pt;color:#17604A}#ps li em{font-style:normal;font-size:.82em;color:#8a3d38}#ps li u{margin-left:auto;text-decoration:none}#ps .pf{font-size:8.5pt;color:#4b5563;margin-top:10pt}}
+.nc{display:grid;gap:10px}.nc input{width:100%;border:1.5px solid #a9a397;border-radius:50px;background:#fff;font:inherit;font-size:17px;padding:14px 22px}
+#ld[hidden]+.lt{display:none}
+/* Sister tools, Dec 27 2026. The approved paycheck counter's layout, plus the parts for these pages. */
+.tl .in1,.tl select{appearance:none;-webkit-appearance:none;display:block;width:100%;min-width:0;min-height:46px;border:1.5px solid #a9a397;border-radius:40px;background-color:#fff;color:var(--ink);font:inherit;font-size:16.5px;line-height:1.3;padding:9px 16px;text-align:left}
+.tl select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230B1411' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:32px}
+.tl .in1::-webkit-date-and-time-value{text-align:left}.tl .in1:focus-visible,.tl select:focus-visible,.tl .rm:focus-visible,.tl .pm:focus-visible,.tl .add:focus-visible{outline:3px solid var(--accd);outline-offset:2px}
+.tl .usd .in1{padding-left:33px;font-weight:700}.tl .usd:before{left:17px;font-size:16.5px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}.g2+.g2,.lf>*+*{margin-top:14px}.lf>.run{margin-top:16px}.g2>*{min-width:0}.lf label.t{display:block;font-weight:700;font-size:16px;margin-bottom:7px;white-space:nowrap}
+.lf fieldset{margin:0 !important}.lf>*+fieldset{margin-top:14px !important}
+label.s{display:block;font-size:14.5px;color:#374151;margin-bottom:4px}
+.lf .side{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}.lf .side legend,.lf .side .t{margin:0 !important}
+.lf .side .row{flex-wrap:nowrap}.lf label.c span{min-height:46px;padding:6px 10px}
+.pct{position:relative}.pct .in1{font-weight:700;padding-right:36px}.pct:after{content:"%";position:absolute;right:16px;top:50%;transform:translateY(-50%);font-weight:700;font-size:16px;pointer-events:none}
+.pct.sg .in1{padding-right:88px}.pct.sg:after{right:62px}.pm{position:absolute;right:2px;top:50%;transform:translateY(-50%);width:52px;height:44px;border:0;border-left:1.5px solid #ddd5c8;background:none;font:700 16px/1 "CY",sans-serif;color:var(--bg2);cursor:pointer;border-radius:0 40px 40px 0}
+.yrs{position:relative}.yrs .in1{font-weight:700;padding-right:64px}.yrs:after{content:"years";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:16px;color:#374151;pointer-events:none}
+.tl .res{min-height:330px}.tl .res .q{font-size:18.5px;line-height:1.35}.tl .res .big{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:76px;line-height:1;letter-spacing:-.035em;font-variant-numeric:tabular-nums;margin:6px 0 8px;color:var(--bg2)}
+.tl .res .big.m{font-size:58px}.tl .res .big.l{font-size:46px;letter-spacing:-.025em}.tl .res .big.s{font-size:34px;letter-spacing:-.02em}
+.tl .res .a{font-family:"CY Display","CY",sans-serif;font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-.01em;text-wrap:pretty}.tl .res .b{font-size:16px;line-height:1.42;margin-top:9px;text-wrap:pretty}.tl .res p:empty{display:none}
+.tl .say{min-width:0;overflow-wrap:anywhere}.res.done .big{color:var(--cream)}.res.old .say{opacity:.32}.res.pop .big{animation:pop .3s ease-out}@media(prefers-reduced-motion:reduce){.res.pop .big{animation:none}}
+.res.bad:not(.old){background:#fbeceb;border-color:var(--accd);color:#5a221e}.res.bad .big{display:none}.res.bad .q{font-weight:700;font-size:20px}
+.quietline{max-width:1120px;margin:6px auto 0;font-size:15.5px;color:var(--soft)}.quietline a{color:var(--cream);font-weight:700;display:inline-block;padding:12px 4px;margin:-12px -4px;text-underline-offset:4px}
+.und details p b{color:var(--cream)}
+#det{scroll-margin-top:0}.lh{scroll-margin-top:22px}
+.mc li em{display:block;font-style:normal;font-size:14px;color:#374151;margin-top:1px}#months .mc li{align-items:flex-start}#months .mc li span{padding-top:5px}
+.tb{overflow-x:auto}.tb.n{margin-top:26px}.tb.n:first-child{margin-top:0}.tb.n h3{font-size:22px}.tb .me th,.tb .me td{background:#e4efe9;font-weight:700}.tb tr.far{display:none}.tb.n td small{color:#8a3d38;font-weight:700}
+.chart{background:#fff;border:1.5px solid #e3ddd2;border-radius:16px;padding:16px 16px 12px}
+.cols{display:flex;align-items:flex-end;height:220px;gap:min(1.2%,8px);border-bottom:1.5px solid #8d877b}.cols span{position:relative;flex:1 1 0;min-width:2px;height:100%}.cols u{position:absolute;left:0;right:0;bottom:0;background:var(--bg2);border-radius:3px 3px 0 0}.cols s{position:absolute;left:-1px;right:-1px;height:3px;background:#d0716c;box-shadow:0 0 0 1px #fff}
+.axis{display:flex;justify-content:space-between;font-size:14px;color:#374151;margin-top:6px}
+.lg2{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;font-size:15px;color:#374151;margin-bottom:14px}.lg2 li{display:flex;align-items:center;gap:8px}.lg2 i{width:16px;height:14px;border-radius:3px;background:var(--bg2)}.lg2 .p i{height:4px;background:#d0716c;border-radius:0}
+/* debts */
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}.dh h2{font:700 16px/1.3 "CY",sans-serif;letter-spacing:0}
+.add{font:inherit;font-size:15px;font-weight:700;color:var(--bg2);background:none;border:0;min-height:44px;padding:8px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}.add:disabled{opacity:.4;cursor:default}
+.dr{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.05fr) minmax(0,.8fr) minmax(0,.95fr) 44px;gap:8px;align-items:center}.dr+.dr{margin-top:7px}.dc{font-size:14.5px;color:#374151;margin-bottom:4px}.dr .in1{padding-left:14px;padding-right:10px}.dr .usd .in1{padding-left:27px}.dr .usd:before{left:14px}.dr .pct .in1{padding-right:28px}.dr .pct:after{right:12px}.dr .eg .in1{font-style:italic}
+.rm{width:44px;height:44px;border:0;background:none;font:400 24px/1 "CY",sans-serif;color:#5b554b;cursor:pointer;border-radius:50%}.rm:hover{background:#eae2d5}.rm:disabled{opacity:.25;cursor:default}
+/* categories */
+.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 12px}.sh{display:block;height:10px;border-radius:4px;background:#e4efe9;overflow:hidden;min-width:60px}.sh i{display:block;height:100%;background:var(--bg2)}
+@media(max-width:980px){.tl .res{min-height:0}.quietline{max-width:620px}}
+@media(max-width:560px){.g2{gap:9px}.g2+.g2,.lf>*+*{margin-top:10px}.lf>*+fieldset{margin-top:10px !important}.lf>.run{margin-top:12px}.lf label.t{font-size:15px;margin-bottom:4px}.pick .n{width:23px;height:23px;margin-right:6px;font-size:13px}.tl .in1,.tl select{min-height:44px;padding:8px 13px;font-size:16px}.tl select{padding-right:27px;background-position:right 11px center}.tl .usd .in1{padding-left:29px}.tl .usd:before{left:14px}label.s{font-size:14px;margin-bottom:2px}.lf label.c{flex:1 1 40%}.lf label.c span{min-height:44px;font-size:14.5px;padding:5px 4px}.lf .side{gap:10px}
+.tl .res .q{font-size:16.5px}.tl .res .big{font-size:58px}.tl .res .big.m{font-size:46px}.tl .res .big.l{font-size:36px}.tl .res .big.s{font-size:27px}.tl .res .a{font-size:19px}.tl .res .b{font-size:15.5px}
+.dcs{display:none !important}.dr{grid-template-columns:minmax(0,1.1fr) minmax(0,.85fr) minmax(0,1fr) 34px;gap:5px 6px}.dr .nm{grid-column:1/4}.dr .rm{grid-column:4;grid-row:1;width:44px;margin-left:-8px}.dr .q3{display:block}.dr+.dr{margin-top:9px;padding-top:9px;border-top:1px solid #ddd5c8}.dr .in1{min-height:44px}
+.cat{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 9px}.cols{height:170px}.axis{font-size:13px}.wrapok{white-space:normal !important}.lf .side.st{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(min-width:561px){.dr label.s{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media print{.pick,.und,.quietline{display:none !important}#ps li b,#ps li u{white-space:nowrap;flex:none}}
+.axis{flex-wrap:wrap;gap:0 10px}
+@media(max-width:380px){.lf label.t,.lf .side .t{font-size:13px !important;letter-spacing:-.01em}.pick .n{width:18px;height:18px;margin-right:4px;font-size:11px}.lf label.c span{font-size:13px}.tl .res .big.s{font-size:22px}}
+</style>
+<noscript><style>.lf,.pick .st,.res .to,.down,#det .two>div:first-child{display:none !important}</style></noscript>
+<script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
+(function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
+k.forEach(function(x){var v=q.get(x);if(v){t[x.replace('utm_','')]=v.slice(0,40);h=1;}});
+if(q.get('fbclid')){t.click='meta';h=1;}if(q.get('epik')){t.click='pinterest';h=1;}if(q.get('gclid')){t.click='google';h=1;}
+if(h){t.land=location.pathname;localStorage.setItem('cy_src',JSON.stringify(t));}
+else if(!localStorage.getItem('cy_src')){var d='';try{d=document.referrer?new URL(document.referrer).hostname:'';}catch(e){}
+if(d.indexOf('commyield.com')<0)localStorage.setItem('cy_src',JSON.stringify({ref:d||'direct',land:location.pathname}));}}catch(e){}
+window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_src')||'{}');}catch(e){}
+var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
+document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
+</script>
+</head>
+<body>
+<header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
+<main>
+<section class="hero pc solo tl"><div class="wrap">
+<div class="in">
+<h1>How much do I set aside from <em>each paycheck?</em></h1>
+<p class="sub">Type a goal and your payday. It only does the math. No money moves.</p>
+</div>
+<form class="pick" id="pick" novalidate autocomplete="off" onsubmit="return false">
+<div class="lf">
+<div class="g2"><div><label class="t" for="goal"><b class="n" aria-hidden="true">1</b>Your goal</label><div class="usd"><input class="in1" id="goal" type="text" inputmode="decimal" maxlength="13" value="1000"></div></div><div><label class="t" for="saved"><b class="n" aria-hidden="true">2</b>Saved already</label><div class="usd"><input class="in1" id="saved" type="text" inputmode="decimal" maxlength="13" value="0"></div></div></div>
+<div class="g2"><div><label class="t" for="type"><b class="n" aria-hidden="true">3</b>How often paid</label><select id="type"><option value="w">Weekly</option><option value="b" selected>Every 2 weeks</option><option value="s">Twice a month</option><option value="m">Monthly</option></select></div><div><label class="t" for="start"><b class="n" aria-hidden="true">4</b>Next payday</label><input class="in1" type="date" id="start" value="2027-01-08" aria-describedby="dow"><p class="hint" id="dow">Fri, Jan 8, 2027</p></div></div>
+<div class="fl" id="two" hidden><label class="t" for="days">On which days?</label><select id="days"><option value="1-15" selected>1st and 15th</option><option value="15-31">15th and last day</option><option value="own">Other days</option></select><div class="pair" id="own" hidden><label for="d1">First<select id="d1"></select></label><label for="d2">Second<select id="d2"></select></label></div></div>
+<label class="ck" id="ld" hidden><input type="checkbox" id="lastday" checked> I am paid on the last day of the month</label>
+<p class="msg" id="note" hidden></p>
+<fieldset><legend><b class="n" aria-hidden="true">5</b>Which one do you know?</legend><div class="row"><label class="c"><input type="radio" name="mode" value="date" checked><span>The date I need it</span></label><label class="c"><input type="radio" name="mode" value="amt"><span>What I can set aside</span></label></div></fieldset>
+<div><div id="fd"><label class="vh" for="target">The date I need it</label><input class="in1" type="date" id="target" value="2027-06-01"></div><div id="fa" hidden><label class="vh" for="amt">Dollars from each paycheck</label><div class="usd"><input class="in1" id="amt" type="text" inputmode="decimal" maxlength="13" value="50"></div></div></div>
+<button class="btn btn-p run" id="run" type="submit">Show my savings plan</button>
+</div>
+<div class="res" id="res"><p class="st" id="eg">Example numbers. Put in your own, then press the button.</p><div class="say"><p class="q" id="q">Set aside</p><p class="big" id="big">$91</p><p class="a" id="a">from each of your next 11 paychecks to have $1,000 by Jun 1, 2027.</p><p class="b" id="b">Rounded up, so the last one, on Fri, May 28, 2027, is $90.</p></div><div class="to" id="to"><p id="tol"></p><div><a class="btn" id="see" href="#list" data-evt="savings_goal_see_detail"><span id="seen">See all the paydays</span><i class="dn" aria-hidden="true"></i></a><button class="btn b2" id="print2" type="button">Print the sheet</button></div></div></div>
+<noscript><p class="msg">The calculator needs JavaScript. The answer shown is an example.</p></noscript>
+<p class="vh" id="say" role="status"></p>
+</form>
+<p class="msg" id="edge" hidden></p>
+<!-- FULL-YEAR SPREADSHEET. OFF. Turn on only after G has listed it: take the line below out of this comment, remove "hidden", replace SPREADSHEET-LINK, check the price.
+<p class="quietline" id="sheet-line" hidden>Saving for more than one thing? The full-year Paycheck Budget Spreadsheet plans it into every paycheck. $9.99, once. <a href="SPREADSHEET-LINK" data-evt="savings_goal_to_sheet">See the spreadsheet</a></p> -->
+<div class="und"><details><summary>How this works</summary><p><b>Each paycheck = (goal &minus; saved already) &divide; paychecks left.</b> Rounded up to the next whole dollar, so the last one can be smaller. No interest is counted.</p>
+<p>We count from your next payday up to the date, and leave out a payday on the day itself. If a holiday moved your payday, put in your usual day.</p>
+<p>What you type here stays on your device.</p></details><a class="down" href="#list" data-evt="savings_goal_down">Every payday, listed below<i class="dn" aria-hidden="true"></i></a></div>
+</div></section>
+<section class="body sec" id="det"><div class="wrap two">
+<div>
+<div class="lh" id="list"><h2 id="lh">Your plan, payday by payday</h2><button class="pr" id="print" type="button">Print the sheet</button></div>
+<p class="lst" id="lst">Each payday, numbered in order, with your total after it. Print it and check them off.</p>
+<ul class="lgd" id="lgd"><li class="e"><b>9</b>An extra paycheck that month</li><li><span class="tag">Extra</span><span id="xw">A month with three paychecks, not the usual two</span></li></ul>
+<div id="months"></div>
+<button class="pr" id="more" type="button" hidden>Show all months</button>
+<p class="key" id="flag" hidden>A date marked weekend, or with a US bank holiday, may be paid on another day. The usual practice is to pay on the business day before, but your employer decides. Check your own pay calendar.</p>
+<p class="unof">Unofficial. CommYield made this page and is not connected to any employer. Your employer's own calendar governs.</p>
+</div>
+<aside id="side">
+<div class="fcard" id="get-it"><h2>What if the money is already leaving your account?</h2><p>The Day 1 Money Find is a free 20-minute check for subscriptions you forgot. What you find can go toward the goal. We send it by email.</p>
+
+
+    <style type="text/css">
+    /* LOADER */
+    .ml-form-embedSubmitLoad {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+    }
+    .g-recaptcha {
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    transform-origin: 0 0;
+    -webkit-transform-origin: 0 0;
+    height: ;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+    .ml-form-embedSubmitLoad:after {
+      content: " ";
+      display: block;
+      width: 11px;
+      height: 11px;
+      margin: 1px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+    border-color: #ffffff #ffffff #ffffff transparent;
+    animation: ml-form-embedSubmitLoad 1.2s linear infinite;
+    }
+    @keyframes ml-form-embedSubmitLoad {
+      0% {
+      transform: rotate(0deg);
+      }
+      100% {
+      transform: rotate(360deg);
+      }
+    }
+      #mlb2-49754974.ml-form-embedContainer {
+        box-sizing: border-box;
+        display: table;
+        margin: 0 auto;
+        position: static;
+        width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer h4,
+      #mlb2-49754974.ml-form-embedContainer p,
+      #mlb2-49754974.ml-form-embedContainer span,
+      #mlb2-49754974.ml-form-embedContainer button {
+        text-transform: none !important;
+        letter-spacing: normal !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper {
+        background-color: #f6f6f6;
+        border-width: 0px;
+        border-color: transparent;
+        border-radius: 4px;
+        border-style: solid;
+        box-sizing: border-box;
+        display: inline-block !important;
+        margin: 0;
+        padding: 0;
+        position: relative;
+              }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedPopup,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedDefault { width: 400px; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper.embedForm { max-width: 400px; width: 100%; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-left { text-align: left; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-center { text-align: center; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-default { display: table-cell !important; vertical-align: middle !important; text-align: center !important; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-align-right { text-align: right; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedHeader img {
+        border-top-left-radius: 4px;
+        border-top-right-radius: 4px;
+        height: auto;
+        margin: 0 auto !important;
+        max-width: 100%;
+        width: undefinedpx;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
+        padding: 20px 20px 0 20px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody.ml-form-embedBodyHorizontal {
+        padding-bottom: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent {
+        text-align: left;
+        margin: 0 0 20px 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 30px;
+        font-weight: 400;
+        margin: 0 0 10px 0;
+        text-align: left;
+        word-break: break-word;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        margin: 0 0 10px 0;
+        text-align: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ul,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ul,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol {
+        color: #000000;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol {
+        list-style-type: lower-alpha;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol ol,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol ol {
+        list-style-type: lower-roman;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p a,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group {
+        text-align: left!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group label {
+        margin-bottom: 5px;
+        color: #333333;
+        font-size: 14px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-weight: bold; font-style: normal; text-decoration: none;;
+        display: inline-block;
+        line-height: 20px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p:last-child,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p:last-child {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form {
+        margin: 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        margin: 0 0 20px 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow {
+        float: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm {
+        margin: 0;
+        padding: 0 0 20px 0;
+        width: 100%;
+        height: auto;
+        float: left;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow {
+        margin: 0 0 10px 0;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-formfieldHorizintal {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-webkit-input-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-webkit-input-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-moz-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-moz-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-ms-input-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-ms-input-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-moz-placeholder,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-moz-placeholder { color: #333333; }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow textarea, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow textarea {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        height: auto;
+        line-height: 21px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          border-color: #cccccc!important;
+          background-color: #ffffff!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input.custom-control-input[type="checkbox"]{
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+        border-radius: 4px!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e");
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e");
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::before  {
+          border-color: #000000!important;
+          background-color: #000000!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::after {
+           top: 2px;
+           box-sizing: border-box;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+           top: 0px!important;
+           box-sizing: border-box!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+        top: 0px!important;
+           box-sizing: border-box!important;
+      }
+       #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after {
+            top: 0px!important;
+            box-sizing: border-box!important;
+            position: absolute;
+            left: -1.5rem;
+            display: block;
+            width: 1rem;
+            height: 1rem;
+            content: "";
+       }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before {
+        top: 0px!important;
+        box-sizing: border-box!important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::after {
+          position: absolute;
+          top: 2px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before {
+          position: absolute;
+          top: 4px;
+          left: -1.5rem;
+          display: block;
+          width: 16px;
+          height: 16px;
+          pointer-events: none;
+          content: "";
+          background-color: #ffffff;
+          border: #adb5bd solid 1px;
+          border-radius: 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          position: absolute;
+          top: 0px!important;
+          left: -1.5rem;
+          display: block;
+          width: 1rem;
+          height: 1rem;
+          content: "";
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-radio .custom-control-label::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-checkbox .custom-control-label::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after {
+          background: no-repeat 50%/50% 50%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-control, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-control {
+        position: relative;
+        display: block;
+        min-height: 1.5rem;
+        padding-left: 1.5rem;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input {
+          position: absolute;
+          z-index: -1;
+          opacity: 0;
+          box-sizing: border-box;
+          padding: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label {
+          color: #000000;
+          font-size: 12px!important;
+          font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+          line-height: 22px;
+          margin-bottom: 0;
+          position: relative;
+          vertical-align: top;
+          font-style: normal;
+          font-weight: 700;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-select, #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-select {
+        background-color: #ffffff !important;
+        color: #333333 !important;
+        border-color: #cccccc;
+        border-radius: 4px !important;
+        border-style: solid !important;
+        border-width: 1px !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        line-height: 20px !important;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 28px 10px 12px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        max-width: 100% !important;
+        height: auto;
+        display: inline-block;
+        vertical-align: middle;
+        background: url('https://assets.mlcdn.com/ml/images/default/dropdown.svg') no-repeat right .75rem center/8px 10px;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow {
+        height: auto;
+        width: 100%;
+        float: left;
+      }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 70%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal { width: 30%; float: left; }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal.labelsOn { padding-top: 25px;  }
+      .ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields { box-sizing: border-box; float: left; padding-right: 10px;  }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input {
+        background-color: #ffffff;
+        color: #333333;
+        border-color: #cccccc;
+        border-radius: 4px;
+        border-style: solid;
+        border-width: 1px;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 0;
+        margin-top: 0;
+        padding: 10px 10px;
+        width: 100%;
+        box-sizing: border-box;
+        overflow-y: initial;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button {
+        background-color: #000000 !important;
+        border-color: #000000;
+        border-style: solid;
+        border-width: 1px;
+        border-radius: 4px;
+        box-shadow: none;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 14px !important;
+        font-weight: 700;
+        line-height: 20px;
+        margin: 0 !important;
+        padding: 10px !important;
+        width: 100%;
+        height: auto;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button:hover {
+        background-color: #333333 !important;
+        border-color: #333333 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type="checkbox"] {
+        box-sizing: border-box;
+        padding: 0;
+        position: absolute;
+        z-index: -1;
+        opacity: 0;
+        margin-top: 5px;
+        margin-left: -1.5rem;
+        overflow: visible;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description {
+        color: #000000;
+        display: block;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        text-align: left;
+        margin-bottom: 0;
+        position: relative;
+        vertical-align: top;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label {
+        font-weight: normal;
+        margin: 0;
+        padding: 0;
+        position: relative;
+        display: block;
+        min-height: 24px;
+        padding-left: 24px;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p {
+        color: #000000 !important;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 12px !important;
+        font-weight: normal !important;
+        line-height: 18px !important;
+        padding: 0 !important;
+        margin: 0 5px 0 0 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p:last-child {
+        margin: 0;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit {
+        margin: 0 0 20px 0;
+        float: left;
+        width: 100%;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button {
+        background-color: #000000 !important;
+        border: none !important;
+        border-radius: 4px !important;
+        box-shadow: none !important;
+        color: #ffffff !important;
+        cursor: pointer;
+        font-family: 'Open Sans', Arial, Helvetica, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 21px !important;
+        height: auto;
+        padding: 10px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.loading {
+        display: none;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover {
+        background-color: #333333 !important;
+      }
+      .ml-subscribe-close {
+        width: 30px;
+        height: 30px;
+        background: url('https://assets.mlcdn.com/ml/images/default/modal_close.png') no-repeat;
+        background-size: 30px;
+        cursor: pointer;
+        margin-top: -10px;
+        margin-right: -10px;
+        position: absolute;
+        top: 0;
+        right: 0;
+      }
+      .ml-error input, .ml-error textarea, .ml-error select {
+        border-color: red!important;
+      }
+      .ml-error .custom-checkbox-radio-list {
+        border: 1px solid red !important;
+        border-radius: 4px;
+        padding: 10px;
+      }
+      .ml-error .label-description,
+      .ml-error .label-description p,
+      .ml-error .label-description p a,
+      .ml-error label:first-child {
+        color: #ff0000 !important;
+      }
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p,
+      #mlb2-49754974.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p:first-letter {
+        color: #ff0000 !important;
+      }
+            @media only screen and (max-width: 400px){
+        .ml-form-embedWrapper.embedDefault, .ml-form-embedWrapper.embedPopup { width: 100%!important; }
+        .ml-form-formContent.horozintalForm { float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow { height: auto!important; width: 100%!important; float: left!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div { padding-right: 0px!important; padding-bottom: 10px; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal { width: 100%!important; }
+        .ml-form-formContent.horozintalForm .ml-button-horizontal.labelsOn { padding-top: 0px!important; }
+      }
+    </style>
+    <div id="mlb2-49754974" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49754974">
+      <div class="ml-form-align-center ">
+        <div class="ml-form-embedWrapper embedForm">
+          <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+            <div class="ml-form-embedContent" style=" ">
+                <h4>The Day 1 Money Find, free</h4>
+                <p>Find one forgotten subscription in 20 minutes</p>
+            </div>
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/subscribe" data-code="" method="post" target="_blank">
+              <div class="ml-form-formContent">
+                  <div class="ml-form-fieldRow ml-last-item">
+                    <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                      <!-- input -->
+                      <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+                      <!-- /input -->
+                      <!-- textarea -->
+                      <!-- /textarea -->
+                      <!-- select -->
+                      <!-- /select -->
+                      <!-- checkboxes -->
+            <!-- /checkboxes -->
+                      <!-- radio -->
+                      <!-- /radio -->
+                      <!-- countries -->
+                      <!-- /countries -->
+                    </div>
+                  </div>
+              </div>
+              <!-- Privacy policy -->
+              <!-- /Privacy policy -->
+              <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="fields[signup_source]" value="">
+              <div class="ml-form-embedSubmit">
+                  <button type="submit" class="primary">Send me the free check</button>
+                <button disabled="disabled" style="display: none;" type="button" class="loading">
+                  <div class="ml-form-embedSubmitLoad"></div>
+                  <span class="sr-only">Loading...</span>
+                </button>
+              </div>
+              <input type="hidden" name="anticsrf" value="true">
+            </form>
+          </div>
+          <div class="ml-form-successBody row-success" style="display: none">
+            <div class="ml-form-successContent">
+                <h4>One more tap and it's yours.</h4>
+<p>Your Day 1 Money Find is not sent yet. We just emailed you a button.</p>
+<p>Open the email titled "Confirm your email address" from CommYield and tap "Confirm your email." It mentions a newsletter. That is just the wording on this screen, not a mistake.</p>
+<p>You will then see a screen that says "Thank you! You've signed up for the newsletter!" That is also just the wording. Tap the link on that screen (or come back here) and your Day 1 Money Find opens right away.</p>
+<p>Not there in a minute? Check Spam and Promotions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script>
+    function ml_webform_success_49754974() {
+      var $ = ml_jQuery || jQuery;
+      $('.ml-subscribe-form-49754974 .row-success').show();
+      $('.ml-subscribe-form-49754974 .row-form').hide();
+    }
+      </script>
+      <script>
+            fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
+        </script>
+<p class="consent" id="consent-line">No app. No bank login. Confirm the email we send and the guide opens, then three short emails this week. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
+<div class="box"><h2>Free printable planner</h2><p>Four sheets to print, with a bills due list and a week-by-week page. Sent by email.</p><a class="btn btn-o" href="/free-planner" data-evt="savings_goal_to_planner">See the free planner</a></div>
+</aside>
+</div>
+<div class="wrap low"><div>
+<div class="tb" id="common" style="margin-top:0"><h2>What common goals take</h2>
+<p class="key">Fixed examples, starting from zero, rounded up to the next dollar. This table does not change with what you type. Yours is in <a href="#pick">the calculator above</a>.</p>
+<table><thead><tr><th scope="col">Goal</th><th scope="col">13 checks<small>every 2 weeks, half a year</small></th><th scope="col">26 checks<small>every 2 weeks, a year</small></th><th scope="col">52 checks<small>weekly, a year</small></th></tr></thead><tbody><tr><th scope="row">$500</th><td>$39</td><td class="h">$20</td><td>$10</td></tr><tr><th scope="row">$1,000</th><td>$77</td><td class="h">$39</td><td>$20</td></tr><tr><th scope="row">$2,000</th><td>$154</td><td class="h">$77</td><td>$39</td></tr><tr><th scope="row">$5,000</th><td>$385</td><td class="h">$193</td><td>$97</td></tr><tr><th scope="row">$10,000</th><td>$770</td><td class="h">$385</td><td>$193</td></tr></tbody></table></div>
+<div class="qa"><h2>Quick answers</h2>
+<h3>How much do I need to save per paycheck to have $1,000 in six months?</h3><p>Paid every two weeks, six months is usually 13 paychecks, so $77 from each. Your own count depends on your payday, which is why the calculator asks for it.</p>
+<h3>What if I only know what I can afford?</h3><p>Pick "What I can set aside" in step 5 and type the amount. The answer becomes the payday you would reach the goal on.</p>
+<h3>Do extra paychecks help?</h3><p>Months with a third check (or a fifth, if you are paid weekly) are marked. They are already in the count. The <a href="/third-paycheck">third paycheck planner</a> is for deciding what that one does.</p>
+<h3>Does anything I type leave this page?</h3><p>What you type into the calculator stays on your device. This tab remembers it, so it is still there if you refresh or go back, and forgets it when you close the tab. The optional email form is separate. It sends only the email address you choose to give, to our email service. We use Google Analytics to see that the page was visited, the calculator was used and links were clicked, not what you typed.</p></div>
+<div class="rel"><h2>More free tools</h2><ul><li><a href="/paycheck-budget" data-evt="savings_goal_to_paycheck_budget">Paycheck budget calculator<small>What is left from one paycheck</small></a></li><li><a href="/compound-interest" data-evt="savings_goal_to_compound_interest">Compound interest calculator<small>What savings could grow to</small></a></li><li><a href="/debt-snowball" data-evt="savings_goal_to_debt_snowball">Debt snowball calculator<small>Your debt-free month and payoff order</small></a></li><li><a href="/paychecks-until" data-evt="savings_goal_to_paychecks_until">How many paychecks until...?<small>Count your paydays to any date</small></a></li><li><a href="/third-paycheck" data-evt="savings_goal_to_third_paycheck">Third paycheck planner<small>What to do with the extra one</small></a></li><li><a href="/tools" data-evt="savings_goal_to_tools">All the free money tools<small>No account and no bank login</small></a></li></ul></div>
+</div></div></section>
+</main>
+<div id="ps"></div>
+<footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>
+<script src="app.js"></script>
+<script>
+(function(){
+/* Counting. Dates are "YYYY-MM-DD" text and worked in UTC, so clocks and time zones cannot shift a day. */
+var DAY=864e5,MN=["January","February","March","April","May","June","July","August","September","October","November","December"],WD=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function U(s){var p=s.split('-');return Date.UTC(+p[0],p[1]-1,+p[2])}
+function I(t){return new Date(t).toISOString().slice(0,10)}
+function P(t){var x=new Date(t);return{y:x.getUTCFullYear(),m:x.getUTCMonth(),d:x.getUTCDate(),w:x.getUTCDay()}}
+function last(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate()}
+/* US bank holidays by rule, checked against the Federal Reserve list for 2026 to 2030. On a Sunday the Monday is off. On a Saturday the Friday before stays open. */
+var HC={};
+function hol(t){
+  var y=P(t).y;
+  if(!HC[y]){
+    var h={},fix=function(m,d,n){var a=Date.UTC(y,m,d);if(P(a).w===0)a+=DAY;h[I(a)]=n},
+    nth=function(m,w,k,n){var f=P(Date.UTC(y,m,1)).w;h[I(Date.UTC(y,m,1+(w-f+7)%7+7*(k-1)))]=n};
+    fix(0,1,"New Year's Day");nth(0,1,3,"Martin Luther King Jr. Day");nth(1,1,3,"Presidents' Day");
+    var l=Date.UTC(y,5,0);h[I(l-((P(l).w+6)%7)*DAY)]="Memorial Day";
+    fix(5,19,"Juneteenth");fix(6,4,"Independence Day");nth(8,1,1,"Labor Day");nth(9,1,2,"Columbus Day");fix(10,11,"Veterans Day");nth(10,4,4,"Thanksgiving");fix(11,25,"Christmas Day");
+    HC[y]=h}
+  return HC[y][I(t)]||''}
+function off(t){var w=P(t).w;return hol(t)||(w===0||w===6?WD[w]:'')}
+function before(t){do{t-=DAY}while(off(t));return t}
+function after(t){do{t+=DAY}while(off(t));return t}
+/* type: w weekly, b every two weeks, s twice a month, m monthly. days: for s and m, days of the month; 31 means the last day. */
+function sched(type,start,end,days){
+  var a=[],t=U(start),e=U(end),i;
+  if(type==='w'||type==='b'){for(i=type==='w'?7:14;t<=e;t+=i*DAY)a.push(t);return a}
+  var y=P(t).y,m=P(t).m;
+  for(;Date.UTC(y,m,1)<=e;m===11?(m=0,y++):m++)days.forEach(function(d){var x=Date.UTC(y,m,Math.min(d,last(y,m)));if(x>=t&&x<=e)a.push(x)});
+  return a}
+/* The answer: every payday from the next one up to, and not including, the date. */
+function count(type,start,target,days){
+  var T=U(target),all=sched(type,start,I(T+45*DAY),days||[]),r={list:[],on:false,maybe:null,late:null,moves:[],extra:[]};
+  all.forEach(function(t){
+    if(t<T){var p=P(t),o=off(t),x=(type==='w'||type==='b')&&p.d>28;
+      r.list.push({iso:I(t),t:t,off:o,extra:x,early:o?I(before(t)):''});if(x)r.extra.push({y:p.y,m:p.m})}
+    else if(t===T)r.on=true;
+    if(t>=T&&!r.maybe&&off(t)&&before(t)<T)r.maybe={iso:I(t),early:I(before(t)),off:off(t)}});
+  r.n=r.list.length;
+  /* the last one, if it is paid after a weekend or holiday and that is too late */
+  var z=r.list[r.n-1];if(z&&z.off&&after(z.t)>=T)r.late={iso:z.iso,after:I(after(z.t))};
+  /* paydays that move into the month before when paid early, where that changes a year or an extra-paycheck month */
+  r.list.forEach(function(p){if(!p.off)return;var a=P(p.t),e=P(U(p.early));if(e.m===a.m)return;
+    var yr=e.y!==a.y,x=r.extra.some(function(q){return q.y===a.y&&q.m===a.m});if(yr||x)r.moves.push({iso:p.iso,early:p.early,year:yr,extra:x})});
+  return r}
+/* Goal divided by paychecks, rounded up to the next whole dollar. Works in cents. */
+function each(goal,n){return n>0&&goal>0?Math.ceil(Math.round(goal*100)/(n*100)):0}
+/* The quick picks. Each rolls to next year when it is only a few days off: k is how many days. */
+function presets(today){
+  var t=U(today),y=P(t).y,next=function(m,d,k){for(var j=y;;j++){var x=Date.UTC(j,m,d);if(x>=t+k*DAY)return I(x)}};
+  var c=next(11,25,7),s=next(5,1,7),b=next(7,15,7),e=next(0,1,10);
+  return{christmas:{date:c,big:'Christmas '+c.slice(0,4)},summer:{date:s,big:'June 1, '+s.slice(0,4)},school:{date:b,big:'August 15, '+b.slice(0,4)},year:{date:e,big:'the end of '+(e.slice(0,4)-1)}}}
+/* Shared by the calculators: money in whole cents, what was typed kept in this tab only, and an answer that changes only on the button. */
+var $=function(i){return document.getElementById(i)},f=$('pick'),used=false,pressed=false,shown='',prev='';
+function money(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{})}
+function two(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function num(v){var s=v.replace(/[$,\s]/g,'');return /^(\d+\.?\d*|\.\d+)$/.test(s)?+s:s===''?null:NaN}
+function cents(i){var n=num(typeof i==='string'?$(i).value:i.value);return n===null?null:Math.round(+(n*100).toFixed(4))}
+function R0(x){return Math.round(+x.toFixed(6))}
+function pc(r){return(r<0?'\u2212':'')+Math.abs(r)+'%'}
+function and(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+function read(){try{return JSON.parse(sessionStorage.getItem(KEY)||'null')}catch(e){return null}}
+function keep(){try{sessionStorage.setItem(KEY,JSON.stringify(state()))}catch(e){}}
+function size(){var n=$('big').textContent.length;$('big').className='big'+(n>14?' s':n>9?' l':n>6?' m':'')}
+function hit(){if(!used){used=true;try{gtag('event',EVT,{page:location.pathname})}catch(e){}}}
+function told(){var t=[$('q'),$('big'),$('a'),$('b')].map(function(x){return x.textContent}).filter(Boolean).join(' ');if(t!==prev){prev=t;$('say').textContent=t}}
+/* say what is missing where the answer was, and clear the old one */
+function bad(t){$('q').textContent=t;$('big').textContent='?';$('a').textContent=$('b').textContent='';size();$('to').hidden=true;$('res').classList.add('bad');$('ps').innerHTML='';HIDE.forEach(function(i){$(i).hidden=true});$('lh').textContent='The detail will show here';told();mark();return false}
+function good(){$('res').classList.remove('bad');$('to').hidden=false;HIDE.forEach(function(i){$(i).hidden=false})}
+function mark(){
+  var old=snap()!==shown,c=$('res').classList,isBad=c.contains('bad');c.toggle('old',old);c.toggle('done',pressed&&!old&&!isBad);
+  DET.forEach(function(i){$(i).classList.toggle('old2',old)});$('print').disabled=old||isBad;
+  var e=old?'You changed something. Press the button to update this.':!pressed?EG:left();$('eg').textContent=e;$('eg').hidden=!e||(isBad&&!old)}
+function wire(){
+  f.addEventListener('submit',function(e){e.preventDefault();pressed=true;var c=$('res').classList;c.remove('pop');if(draw())hit();keep();void $('res').offsetWidth;c.add('pop');
+    $('res').scrollIntoView({block:'nearest',behavior:window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})});
+  $('print').addEventListener('click',function(){hit();window.print()});$('print2').addEventListener('click',function(){$('print').click()});
+  var ok1=document.querySelector('#get-it .row-success'),cl=$('consent-line'),sent=false;
+  if(ok1&&window.MutationObserver)new MutationObserver(function(){if(getComputedStyle(ok1).display==='none')return;if(cl)cl.style.display='none';if(!sent){sent=true;try{gtag('event','generate_lead',{method:'day1_form',page:location.pathname});gtag('event','sign_up_day1',{form_location:LOC,page:location.pathname})}catch(e){}}}).observe(ok1,{attributes:true,attributeFilter:['style']})}
+var KEY='cy_goal',EVT='savings_goal_used',LOC='savings_goal',EG='Example numbers. Put in your own, then press the button.',DET=['months','lh','lst','lgd','flag','edge'],HIDE=['lst'];
+var A=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],open=false,touched=false,picked=false,typed={},CAP=14,MAX='2030-12-31';
+var now=new Date(),today=now.getFullYear()+'-'+('0'+(now.getMonth()+1)).slice(-2)+'-'+('0'+now.getDate()).slice(-2);
+function val(n){return n==='mode'?f.querySelector('input[name=mode]:checked').value:$(n).value}
+function sh(t,y){var p=P(t);return WD[p.w].slice(0,3)+', '+A[p.m]+' '+p.d+(y?', '+p.y:'')}
+function why(o){return o==='Saturday'||o==='Sunday'?'Weekend':o}
+function isa(o){return why(o)==='Weekend'?'falls on a weekend':'is a bank holiday'}
+function ord(n){var k=n%100;return n+(k>10&&k<14?'th':['th','st','nd','rd'][n%10]||'th')}
+function ok(s){return /^20\d\d-\d\d-\d\d$/.test(s)&&!isNaN(U(s))}
+function days(){
+  var t=val('type');
+  if(t==='m'){var p=P(U($('start').value||today)),e=p.d===last(p.y,p.m);return[e&&$('lastday').checked?31:p.d]}
+  if(t!=='s')return[];
+  var v=val('days');return v==='own'?[+$('d1').value,+$('d2').value]:v.split('-').map(Number)}
+function firstStart(t){ /* a sensible start before anyone touches it */
+  if(t==='w'||t==='b'){var x=U(today);while(P(x).w!==5)x+=DAY;return I(x)}
+  if(t==='m'){var q=P(U(today));return I(Date.UTC(q.y,q.m,last(q.y,q.m)))}
+  return I(sched('s',today,I(U(today)+45*DAY),days())[0])}
+var IDS=['goal','saved','type','days','d1','d2','start','target','amt'];
+function state(){var o={mode:val('mode'),last:$('lastday').checked,touched:touched,picked:picked,pressed:pressed,typed:typed};IDS.forEach(function(i){o[i]=$(i).value});return o}
+function snap(){var s=state(),d=s.mode==='date';return JSON.stringify([s.goal,s.saved,s.type,s.type==='s'&&s.days,s.type==='s'&&s.days==='own'&&[s.d1,s.d2],s.start,s.type==='m'&&s.last,d,d?s.target:s.amt])}
+function put(s){IDS.forEach(function(i){if(typeof s[i]==='string')$(i).value=s[i]});var m=f.querySelector('input[name=mode][value="'+(s.mode==='amt'?'amt':'date')+'"]');m.checked=true;$('lastday').checked=s.last!==false;touched=!!s.touched;picked=!!s.picked;pressed=!!s.pressed;typed=s.typed||{}}
+function left(){var a=[];if(!typed.goal)a.push('goal');if(!touched&&!(val('type')==='s'&&picked))a.push('payday');if(!typed[val('mode')==='date'?'target':'amt'])a.push(val('mode')==='date'?'date':'amount');
+  return a.length?'Still the example '+(a.length>1?a.slice(0,-1).join(', ')+' and '+a[a.length-1]:a[0])+'. Put in your own.':''}
+function fields(){
+  var t=val('type'),s=$('start').value,ld=false;
+  $('two').hidden=t!=='s';$('own').hidden=t!=='s'||val('days')!=='own';$('fd').hidden=val('mode')!=='date';$('fa').hidden=val('mode')!=='amt';
+  if(t==='m'&&ok(s)){var q=P(U(s));ld=q.d===last(q.y,q.m)&&q.d<31}$('ld').hidden=!ld;
+  $('dow').textContent=ok(s)?sh(U(s),1):''}
+function none(t){$('months').innerHTML='';['more','flag','edge','note','lgd'].forEach(function(i){$(i).hidden=true});return bad(t)}
+function draw(){
+  fields();shown=snap();good();
+  var G=cents('goal'),S=cents('saved'),byDate=val('mode')==='date',M=cents('amt'),tg=$('target').value,s=$('start').value,type=val('type'),note='';
+  if(S===null)S=0;
+  if(!(G>0))return none('Type your goal in dollars, like 1000.');
+  if(G>1e9)return none('That is past what this calculator is for. Try a smaller goal.');
+  if(isNaN(S))return none('Type what you have saved in dollars, or leave it at 0.');
+  if(S>=G)return none(S===G?'You already have it. Your savings match the goal.':'You already have it, with '+money((S-G)/100)+' to spare.');
+  if(type==='s'&&val('days')==='own'&&+$('d2').value-+$('d1').value<4)return none('Pick two days that are further apart, the earlier one first.');
+  if(!ok(s))return none('Add your next payday.');
+  if(s>MAX)return none('Pick a payday before 2031.');
+  if(byDate){if(!ok(tg))return none('Add the date you need the money.');if(tg>MAX)return none('This calculator goes up to the end of 2030.');if(tg<today)return none('That date has passed. Pick one ahead of you.')}
+  else if(!(M>0))return none('Type what you can set aside from each paycheck, like 50.');
+  var dd=days(),st=s;
+  if(s<today&&(type==='w'||type==='b')){var x=U(s);while(x<U(today))x+=(type==='w'?7:14)*DAY;st=I(x);note='That payday has passed, so we count from your next one, '+sh(x)+'.'}
+  else if(s<today){st=today;note='That payday has passed, so we count from today.'}
+  if(!note&&type==='s'){var z=sched('s',st,I(U(st)+45*DAY),dd)[0];if(I(z)!==st)note='The first of those days after that is '+sh(z)+'. We count from there.'}
+  var r=count(type,st,byDate?tg:'2031-01-01',dd),need=G-S,ex=[],E,k,l;
+  if(!r.n){none(r.on?'Your next payday is the day itself, which may be too late to use. Pick a later date.':'No payday lands before that date. Pick a later one.');$('note').textContent=note;$('note').hidden=!note;return false}
+  E=byDate?each(need/100,r.n)*100:M;k=Math.ceil(need/E);
+  $('note').textContent=note;$('note').hidden=!note;
+  var end=byDate?sh(U(tg),1).slice(5):'';
+  if(k>r.n){ /* only when the amount is the visitor's: the list stops at the end of 2030 */
+    k=r.n;$('q').textContent='At '+money(E/100)+' a paycheck, this goes past the end of 2030, as far as our calendar goes. By then you would have';$('big').textContent=money((S+E*k)/100);$('a').textContent='of the '+money(G/100)+' you need, after '+k+' paychecks.';$('b').textContent='Try a larger amount, or a smaller goal.'}
+  else{l=need-E*(k-1);var tail=l<E;
+    if(byDate){
+      $('q').textContent='Set aside';$('big').textContent=money(E/100);
+      $('a').textContent=(k>1?'from each of your next '+k+' paychecks':r.n>1?'from your next paycheck':'from the one paycheck you have')+' to have '+money(G/100)+' by '+end+'.';
+      $('b').textContent=(k<r.n?'Rounded up to whole dollars, so you would be done '+(r.n-k)+' paycheck'+(r.n-k>1?'s':'')+' early, on '+sh(r.list[k-1].t,1)+(tail&&k>1?'. The last one is '+money(l/100):'')+'.':tail&&k>1?'Rounded up, so the last one, on '+sh(r.list[k-1].t,1)+', is '+money(l/100)+'.':(tail?'Rounded up to whole dollars. ':'')+(k>1?'The last one is ':'It is on ')+sh(r.list[k-1].t,1)+'.');
+      if(r.on)ex.push('One more payday lands on '+sh(U(tg))+' itself. We leave it out, since it may arrive too late to use.');
+      if(r.late&&k===r.n)ex.push('Your '+sh(U(r.late.iso))+' payday '+isa(r.list[r.n-1].off)+'. If your employer pays after it, it could arrive '+sh(U(r.late.after))+', too late for your date.')}
+    else{
+      $('q').textContent='You reach '+money(G/100)+' on';$('big').textContent=sh(r.list[k-1].t,1).slice(5);
+      $('a').textContent=k>1?'after '+k+' paychecks at '+money(E/100)+' each.':'with one paycheck.';
+      $('b').textContent=tail?(k>1?'The last one only needs to be '+money(l/100)+'.':'It only needs to be '+money(l/100)+'.'):'';
+      if(r.list[k-1].off)ex.push('That payday '+isa(r.list[k-1].off)+', so it may be paid on another day.')}}
+  size();$('edge').textContent=ex.join(' ');$('edge').hidden=!ex.length;
+  var L=r.list.slice(0,k),tot=function(i){return money(Math.min(G,S+E*(i+1))/100)},mo=[],key='';
+  L.forEach(function(p,i){var q=P(p.t),c=q.y+'-'+q.m;if(c!==key){key=c;mo.push({y:q.y,m:q.m,a:[],x:false})}var c2=mo[mo.length-1];c2.a.push({p:p,i:i});c2.x=c2.x||p.extra});
+  $('months').innerHTML=mo.map(function(c,i){return'<section class="mc'+(c.x?' x':'')+(i>=CAP&&!open?' far':'')+'"><h3>'+MN[c.m]+' <small>'+c.y+'</small>'+(c.x?'<span class="tag">Extra</span>':'')+'</h3><ol>'+c.a.map(function(o){return'<li value="'+(o.i+1)+'"'+(o.p.extra?' class="e"':'')+'><b aria-hidden="true">'+(o.i+1)+'</b><span>'+sh(o.p.t)+(o.p.off?'<small>'+why(o.p.off)+'</small>':'')+'<em>'+tot(o.i)+' saved</em></span></li>'}).join('')+'</ol></section>'}).join('');
+  $('more').hidden=mo.length<=CAP||open;$('more').textContent='Show all '+mo.length+' months';
+  var x1=0;L.some(function(p,i){if(p.extra)x1=i+1;return p.extra});$('lgd').hidden=!x1;$('lgd').firstChild.firstChild.textContent=x1;$('xw').textContent=type==='w'?'A month with five paychecks, not the usual four':'A month with three paychecks, not the usual two';
+  $('lh').textContent='Your plan, payday by payday';$('tol').textContent=(k>1?'All '+k+' paydays are listed below, with your total after each.':'The payday is listed below.');$('flag').hidden=!L.some(function(p){return p.off});
+  $('seen').textContent=k>1?'See all '+k+' paydays':'See the payday';
+  var ex2=left();
+  $('ps').innerHTML='<h2>'+money(G/100)+', payday by payday</h2><p>'+(ex2?'Example. ':'')+(S?'Starting with '+money(S/100)+' saved. ':'')+money(E/100)+' from each paycheck. Check one off every payday.</p><ol class="'+(k>26?'c2':'')+(k>60?' c3':'')+'">'+L.map(function(p,i){return'<li><i></i><b>'+(i+1)+'</b><span>'+sh(p.t,1)+(p.extra?' <em>extra</em>':'')+(p.off?' <em>'+why(p.off)+'</em>':'')+'</span><u>'+tot(i)+'</u></li>'}).join('')+'</ol><p class="pf">The right-hand figure is the running total. No interest is counted. Dates marked weekend or with a holiday may be paid on another day. Your employer\'s own calendar governs. Made at commyield.com/savings-goal. Educational only, not financial advice.</p>';
+  told();mark();return true}
+(function(){
+  var o='',i;for(i=1;i<31;i++)o+='<option value="'+i+'">'+ord(i)+'</option>';
+  $('d1').innerHTML=o;$('d2').innerHTML=o+'<option value="31">Last day</option>';$('d1').value='5';$('d2').value='20';
+  $('start').min=$('target').min=today;$('start').max=$('target').max=MAX;$('start').value=firstStart('b');$('target').value=presets(I(U(today)+60*DAY)).summer.date})();
+f.addEventListener('input',function(e){var i=e.target.id;if(i==='goal'||i==='amt'||i==='target')typed[i]=1;fields();mark();keep()});
+f.addEventListener('change',function(e){var n=e.target.id;if(n==='start')touched=true;if(n==='days'||n==='d1'||n==='d2')picked=true;
+  if((n==='type'||n==='days'||n==='d1'||n==='d2')&&!touched)$('start').value=firstStart(val('type'))||$('start').value;
+  if(n==='type')open=false;fields();mark();keep()});
+$('more').addEventListener('click',function(){open=true;draw();var h=document.querySelectorAll('#months h3')[CAP];if(h){h.tabIndex=-1;h.focus({preventScroll:true})}});
+var was=read();if(was)put(was);
+wire();draw();
+})();
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+</body>
+</html>
