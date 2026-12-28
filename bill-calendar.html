@@ -190,6 +190,8 @@
 #ps.far td{height:36mm}#ps.far.six td{height:31mm}#ps.far .pl{padding-top:0}#ps.far .pl ol li{font-size:14pt;padding:1.9mm 0;line-height:1.2}#ps.far.y1 .pl ol li{font-size:13pt;padding:1.1mm 0}#ps.far.y2 .pl ol li{font-size:12pt;padding:.8mm 0;line-height:1.12}#ps.far.y3 .pl ol li{font-size:10.5pt;padding:.5mm 0;line-height:1.08}
 @page{size:letter;margin:8mm 11mm}
 @media print{html,body{background:#fff}header,main,footer{display:none !important}#ps{position:static;visibility:visible;width:auto}#ps.far .pl{break-before:page}}
+.crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
+@media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 </style>
 <noscript><style>.pick .at,.nv,.ca{display:none !important}@media print{main{display:block !important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}form .at,.pr,#side,.hero .in,.ch .nv,.ca,.lg,header,footer{display:none !important}.hero:before{display:none !important}.hero,.hero .wrap,.bx,.body.sec,.two{display:block !important;background:#fff !important;padding:0 !important;margin:0 !important}.cal,.due,.pick,.ans{box-shadow:none !important;position:static !important}section.body.sec,.pick{display:none !important}#list li{min-height:0 !important;padding:5px 0 !important}#grid th{background:#fff !important;color:#000 !important}#grid td{height:44px !important;padding:3px 5px !important}.cal,.due{padding:10px 18px !important}#grid .p .d{background:#fff !important;color:#000 !important;border:2px solid #000}}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -203,11 +205,14 @@ window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_sr
 var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
 document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://commyield.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://commyield.com/tools"},{"@type":"ListItem","position":3,"name":"Bill Payment Calendar 2027"}]}</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
 <main>
-<section class="hero pc"><div class="wrap bw">
+<section class="hero pc">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / <span aria-current="page">Bill Payment Calendar 2027</span></nav>
+<div class="wrap bw">
 <div class="in">
 <div class="eyebrow">Free to make and print</div>
 <h1>Bill Payment <em>Calendar 2027</em></h1>
@@ -881,7 +886,7 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
 <p class="consent" id="consent-line">One email every few days. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
 </aside>
 </div>
-<div class="wrap"><div class="rel"><h2>More about your paydays</h2><ul><li><a href="/paychecks-until">How many paychecks until...?<small>Count your paydays to Christmas or any date</small></a></li><li><a href="/payday-calendar">2027 biweekly pay calendar<small>Every payday on a year of months, to print</small></a></li><li><a href="/federal-payday-calendar">Federal civilian workers<small>2027 deposit dates by payroll center</small></a></li><li><a href="/postal-payday-calendar">Postal workers<small>What the Postal Service has published so far</small></a></li><li><a href="/military-payday-calendar">Active-duty military<small>Which 1sts and 15ths may move in 2027</small></a></li><li><a href="/teacher-summer-pay">Teachers paid over 10 months<small>How to stretch 10 months of pay over 12</small></a></li></ul></div><p class="unof">Unofficial. CommYield made this page and is not connected to any employer. Your employer's own calendar governs.</p></div></section>
+<div class="wrap"><div class="rel"><h2>More about your paydays</h2><ul><li><a href="/paychecks-until">How many paychecks until...?<small>Count your paydays to Christmas or any date</small></a></li><li><a href="/payday-calendar">2027 biweekly pay calendar<small>Every payday on a year of months, to print</small></a></li><li><a href="/federal-payday-calendar">Federal civilian workers<small>2027 deposit dates by payroll center</small></a></li><li><a href="/postal-payday-calendar">Postal workers<small>What the Postal Service has published so far</small></a></li><li><a href="/military-payday-calendar">Active-duty military<small>Which 1sts and 15ths may move in 2027</small></a></li><li><a href="/teacher-summer-pay">Teachers paid over 10 months<small>How to stretch 10 months of pay over 12</small></a></li><li><a href="/which-payday-pays">Which payday pays which bill?<small>See which check runs short</small></a></li></ul></div><p class="unof">Unofficial. CommYield made this page and is not connected to any employer. Your employer's own calendar governs.</p></div></section>
 </main>
 <div id="ps"></div>
 <footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>

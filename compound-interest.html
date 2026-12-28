@@ -226,6 +226,9 @@ label.s{display:block;font-size:14.5px;color:#374151;margin-bottom:4px}
 #tout{font-size:17px;color:var(--ink)}#tout:empty{display:none}
 @media(max-width:560px){.chart{padding:14px 12px 10px}.grow{padding:16px}.grow h3{font-size:20px}#rep,#tout{font-size:16px}#rep li[data-k=s]{font-size:18px}#rep li[data-k=t]{font-size:15.5px}.plot{margin:54px 0 0 62px}.plot .yt{left:-63px;width:14px}.xt{margin-left:62px}.plot .yt,.xt{font-size:13px}.gl2 b{font-size:12px;margin-right:6px}.xl{font-size:12px}.cols{height:200px}.grow .in1{font-size:16px;min-height:44px}.tip{font-size:13px;padding:9px 11px}}
 @media(max-width:380px){.outs .usd .in1{padding-left:27px;padding-right:6px}.outs .usd:before{left:13px}}
+.crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
+@media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
+.solo .crumb{margin:0 auto 8px}
 </style>
 <noscript><style>.lf,.pick .st,.res .to,.down,#det .two>div:first-child{display:none !important}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -239,11 +242,14 @@ window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_sr
 var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
 document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://commyield.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://commyield.com/tools"},{"@type":"ListItem","position":3,"name":"Compound interest calculator"}]}</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
 <main>
-<section class="hero pc solo tl"><div class="wrap">
+<section class="hero pc solo tl">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / <span aria-current="page">Compound interest calculator</span></nav>
+<div class="wrap">
 <div class="in">
 <h1>Compound interest <em>calculator</em></h1>
 <p class="sub">See what savings could grow to, with or without regular contributions.</p>

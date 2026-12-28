@@ -1,6 +1,9 @@
 @font-face{font-family:"CY Display";src:url(fonts/InterDisplay-Bold.otf);font-weight:700;font-display:swap}
 @font-face{font-family:"CY";src:url(fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
 @font-face{font-family:"CY";src:url(fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:"CY Display";src:url(fonts/InterDisplay-Bold-latin.woff) format("woff"),url(fonts/InterDisplay-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Regular-latin.woff) format("woff"),url(fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:"CY";src:url(fonts/Inter-Bold-latin.woff) format("woff"),url(fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
 :root{--bg:#06110D;--bg2:#17604A;--cream:#F6F1EA;--ink:#0B1411;--acc:#F2B8B5;--accink:#1a0f0f;--soft:#C9D3CD;--star:#cfe8dc;--accd:#B8605C;--muted:#4b5563}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}

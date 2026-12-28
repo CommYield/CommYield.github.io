@@ -107,6 +107,8 @@
 .jan{max-width:420px}.body .txt h2{font-size:clamp(26px,3vw,36px);margin:0 0 12px}.body .txt h2+p{margin-top:0}.body .txt p{font-size:17px;color:#374151;max-width:720px;margin:0 0 14px}.body .txt .mo{margin:4px 0 26px}.body .txt h2:not(:first-child){margin-top:30px}
 .qa a,.txt a{text-decoration:underline}
 @media(max-width:560px){.pick .c label span{font-size:15px;padding:10px 4px}.mo td.off{background:radial-gradient(circle,#fff 13px,var(--bg2) 13.5px,var(--bg2) 15.5px,transparent 16px)}.un{font-size:14px;margin-top:12px}.tb.w table{font-size:14px}.tb.w th,.tb.w td{padding:10px 5px;font-size:13.5px}.tb.w small{white-space:normal;font-size:12px}.big2 b{font-size:21px}.kd span{margin-right:10px}}
+.crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
+@media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 </style>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
 (function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
@@ -119,11 +121,14 @@ window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_sr
 var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
 document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://commyield.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://commyield.com/tools"},{"@type":"ListItem","position":3,"name":"Teacher summer pay"}]}</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
 <main>
-<section class="hero pc"><div class="wrap">
+<section class="hero pc">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / <span aria-current="page">Teacher summer pay</span></nav>
+<div class="wrap">
 <div>
 <div class="eyebrow">For teachers and school staff paid over 10 months, 2027</div>
 <h1>Paid for 10 months? Here is how it covers <em>12</em>.</h1>
@@ -770,6 +775,7 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
 <h3>What do people do to cover the gap?</h3><p>Some move the summer share to a separate account each payday. Some plan summer work. Some ask the district for 12-month pay. It can be more than one of these.</p></div>
 <div class="src"><h2>Where this came from</h2><ul><li><a href="https://www.neamb.com/finance/how-to-survive-the-summer-paycheck-gap.htm" rel="noopener" target="_blank">NEA Member Benefits, on the summer paycheck gap</a>, May 1, 2023, for the 10-month and 12-month choice.</li><li>The rest is arithmetic, and the working is shown. There is no single teacher pay calendar. Every district sets its own.</li></ul><p>Checked on December 23, 2026.</p></div>
 <p class="key" style="margin-top:30px">Paid another way? <a href="/payday-calendar">Any every-two-weeks payday</a> &middot; <a href="/postal-payday-calendar">Postal workers</a> &middot; <a href="/federal-payday-calendar">Federal civilian workers</a> &middot; <a href="/military-payday-calendar">Military</a></p>
+<p class="key">More free tools: <a href="/savings-goal">Savings goal calculator</a> &middot; <a href="/bill-calendar">Bill Payment Calendar 2027</a></p>
 </div></section>
 </main>
 <footer class="quiet-foot" style="background:none;padding:0;color:inherit"><div class="wrap"><div class="quiet"><p>A portion of proceeds is set aside for giving.</p><p>Educational only, not financial advice. <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; &copy; 2026 CommYield</p></div></div></footer>

@@ -155,6 +155,8 @@
 #ps.s2 .pg,#ps.s3 .pg{columns:2;column-gap:9mm}#ps.s2 h3{font-size:14pt}#ps.s2 li{font-size:13pt;padding:4pt 0;grid-template-columns:12pt 45pt minmax(0,1fr) auto;gap:5pt}#ps.s2 li i,#ps.s3 li i{width:10pt;height:10pt}#ps.s2 section{margin-bottom:9pt;padding:5pt 0 3pt}
 #ps.s3 h2{font-size:20pt}#ps.s3 h3{font-size:12pt}#ps.s3 li{font-size:10.5pt;padding:1.8pt 0;grid-template-columns:12pt 38pt minmax(0,1fr) auto;gap:5pt}#ps.s3 .sm{font-size:9.5pt}#ps.s3 section{margin-bottom:4pt;padding:3pt 0 1pt;break-inside:auto}}
 #ld[hidden]+.lt{display:none}
+.crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
+@media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 </style>
 <noscript><style>.pick .at,#print{display:none !important}@media print{main{display:block !important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}form .at,.pr,#side,.hero .in,.ch .nv,.ca,.lg,header,footer{display:none !important}.hero:before{display:none !important}.hero,.hero .wrap,.bx,.body.sec,.two{display:block !important;background:#fff !important;padding:0 !important;margin:0 !important}.cal,.due,.pick,.ans{box-shadow:none !important;position:static !important}.how,.qa,.rel,.low{display:none !important}.pick{padding:0 18px 10px !important}#months{gap:9px !important}.unof{margin-top:8px !important}.lh,.ch{margin:12px 0 10px !important}.mc{break-inside:avoid;padding:9px 12px 7px !important}.mc li{min-height:0 !important;padding:3px 0 !important}}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -168,11 +170,14 @@ window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_sr
 var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
 document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://commyield.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://commyield.com/tools"},{"@type":"ListItem","position":3,"name":"Which payday pays which bill"}]}</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
 <main>
-<section class="hero pc"><div class="wrap">
+<section class="hero pc">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / <span aria-current="page">Which payday pays which bill</span></nav>
+<div class="wrap">
 <div class="in">
 <div class="eyebrow">Free bill and paycheck planner</div>
 <h1>Which payday pays <em>which bill?</em></h1>
@@ -844,7 +849,7 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
 <h3>My pay changes. Will this still help?</h3><p>Type the lowest pay you usually see, and the page shows the plan at that number.</p>
 <h3>What if a month has no 31st?</h3><p>A bill due on the 29th, 30th or 31st moves to the last day of a shorter month.</p>
 <h3>Does anything I type leave this page?</h3><p>What you type into the planner stays on your device. It is not saved either, so print the sheet if you want to keep it. The optional email form is separate. It sends only the email address you choose to give, to our email service. We use Google Analytics to see that the page was visited, the planner was used and links were clicked, not what you typed.</p></div>
-<div class="rel"><h2>More about your paydays</h2><ul><li><a href="/paychecks-until">How many paychecks until...?<small>Count your paydays to Christmas or any date</small></a></li><li><a href="/payday-calendar">2027 biweekly pay calendar<small>Every payday on a year of months, to print</small></a></li><li><a href="/federal-payday-calendar">Federal civilian workers<small>2027 deposit dates by payroll center</small></a></li><li><a href="/postal-payday-calendar">Postal workers<small>What the Postal Service has published so far</small></a></li><li><a href="/military-payday-calendar">Active-duty military<small>Which 1sts and 15ths may move in 2027</small></a></li><li><a href="/teacher-summer-pay">Teachers paid over 10 months<small>How to stretch 10 months of pay over 12</small></a></li></ul></div>
+<div class="rel"><h2>More about your paydays</h2><ul><li><a href="/paychecks-until">How many paychecks until...?<small>Count your paydays to Christmas or any date</small></a></li><li><a href="/payday-calendar">2027 biweekly pay calendar<small>Every payday on a year of months, to print</small></a></li><li><a href="/federal-payday-calendar">Federal civilian workers<small>2027 deposit dates by payroll center</small></a></li><li><a href="/postal-payday-calendar">Postal workers<small>What the Postal Service has published so far</small></a></li><li><a href="/military-payday-calendar">Active-duty military<small>Which 1sts and 15ths may move in 2027</small></a></li><li><a href="/teacher-summer-pay">Teachers paid over 10 months<small>How to stretch 10 months of pay over 12</small></a></li><li><a href="/bill-calendar">Bill Payment Calendar 2027<small>Bills and paydays on one page, to print</small></a></li><li><a href="/third-paycheck">Third paycheck planner<small>What to do with the extra one</small></a></li><li><a href="/paycheck-budget">Paycheck budget calculator<small>What is left from one paycheck</small></a></li></ul></div>
 </div></section>
 </main>
 <div id="ps"></div>

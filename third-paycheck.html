@@ -149,6 +149,8 @@
 @media print{html,body{background:#fff}header,main,footer{display:none !important}#ps{display:block !important;color:#000}#ps h2{font-size:34pt;letter-spacing:-.02em;color:#000}#ps p{font-size:13pt;margin:5pt 0 12pt}#ps .big{font-size:18pt;font-weight:700;margin-bottom:4pt}
 #ps .dn{font-size:13pt;font-weight:700;border:1.6pt solid #000;padding:6pt 8pt;margin:6pt 0}#ps .row{display:flex;justify-content:space-between;align-items:center;font-size:18pt;font-weight:700;border-top:2pt solid #000;border-bottom:2pt solid #000;padding:9pt 0}#ps ul{list-style:none}#ps li{display:grid;grid-template-columns:16pt minmax(0,1fr) auto;gap:10pt;align-items:center;font-size:15pt;line-height:1.2;padding:9pt 0;border-bottom:.8pt solid #000;break-inside:avoid}#ps li i{width:14pt;height:14pt;border:1.6pt solid #000;border-radius:2pt}#ps li span{overflow-wrap:anywhere;min-height:18pt}#ps .fin{border-top-width:1.2pt}#ps.t1 li{font-size:14pt;padding:6pt 0}#ps.t2 li{font-size:12.5pt;padding:3.5pt 0}#ps.t2 li span{min-height:15pt}#ps.t2 .row{font-size:16pt;padding:6pt 0}#ps.t2 h2{font-size:28pt}
 #ps .wr{display:inline-block;width:110pt;height:17pt;border-bottom:1.2pt solid #000}#ps .pf{font-size:9.5pt;line-height:1.4;margin-top:12pt}}
+.crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
+@media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 </style>
 <noscript><style>.pick .at,#print{display:none !important}@media print{main{display:block !important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}form .at,.pr,#side,.hero .in,.ch .nv,.ca,.lg,header,footer{display:none !important}.hero:before{display:none !important}.hero,.hero .wrap,.bx,.body.sec,.two{display:block !important;background:#fff !important;padding:0 !important;margin:0 !important}.cal,.due,.pick,.ans{box-shadow:none !important;position:static !important}.how,.qa,.rel,.wrap.low>div:first-child{display:none !important}.low,.tb{margin-top:12px !important}.tb th,.tb td{padding:2px 12px !important;font-size:13.5px !important}.tb table{margin-top:8px !important}.tb small{display:inline !important;margin-left:6px}.tb .key,.unof{margin-top:8px !important;font-size:13px !important}.low>div{padding:0 !important}.tb th,.tb td{line-height:1.25 !important}.pick{padding:0 18px 10px !important}.lh,.ch{margin:12px 0 10px !important}.mc{break-inside:avoid;padding:9px 12px 7px !important}.mc li{min-height:0 !important;padding:3px 0 !important}}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -162,11 +164,14 @@ window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_sr
 var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
 document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://commyield.com/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://commyield.com/tools"},{"@type":"ListItem","position":3,"name":"Third paycheck planner"}]}</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
 <main>
-<section class="hero pc"><div class="wrap">
+<section class="hero pc">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/tools">Free tools</a> / <span aria-current="page">Third paycheck planner</span></nav>
+<div class="wrap">
 <div class="in">
 <div class="eyebrow">Free extra-paycheck planner, 2027</div>
 <h1>Plan your <em>third paycheck</em></h1>
