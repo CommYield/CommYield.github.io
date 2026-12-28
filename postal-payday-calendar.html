@@ -108,6 +108,17 @@
 .qa a,.txt a{text-decoration:underline}
 @media(max-width:560px){.pick .c label span{font-size:15px;padding:10px 4px}.mo td.off{background:radial-gradient(circle,#fff 13px,var(--bg2) 13.5px,var(--bg2) 15.5px,transparent 16px)}.un{font-size:14px;margin-top:12px}.tb.w table{font-size:14px}.tb.w th,.tb.w td{padding:10px 5px;font-size:13.5px}.tb.w small{white-space:normal;font-size:12px}.big2 b{font-size:21px}.kd span{margin-right:10px}}
 </style>
+<script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
+(function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
+k.forEach(function(x){var v=q.get(x);if(v){t[x.replace('utm_','')]=v.slice(0,40);h=1;}});
+if(q.get('fbclid')){t.click='meta';h=1;}if(q.get('epik')){t.click='pinterest';h=1;}if(q.get('gclid')){t.click='google';h=1;}
+if(h){t.land=location.pathname;localStorage.setItem('cy_src',JSON.stringify(t));}
+else if(!localStorage.getItem('cy_src')){var d='';try{d=document.referrer?new URL(document.referrer).hostname:'';}catch(e){}
+if(d.indexOf('commyield.com')<0)localStorage.setItem('cy_src',JSON.stringify({ref:d||'direct',land:location.pathname}));}}catch(e){}
+window.cySource=function(){var t={};try{t=JSON.parse(localStorage.getItem('cy_src')||'{}');}catch(e){}
+var p=['page='+location.pathname];['source','medium','campaign','content','term','click','ref','land'].forEach(function(x){if(t[x])p.push(x+'='+t[x]);});return p.join('|').slice(0,250);};
+document.addEventListener('submit',function(e){try{var i=e.target.querySelector('input[name="fields[signup_source]"]');if(i)i.value=cySource();}catch(x){}},true);})();
+</script>
 </head>
 <body>
 <header class="top lp"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a></div></header>
@@ -127,7 +138,7 @@
 <h2>Where the full list appears</h2><p>Last year it ran in the <a href="https://about.usps.com/postal-bulletin/2025/pb22692/html/info_002.htm" rel="noopener" target="_blank">Postal Bulletin of December 25, 2025</a>, under Finance. The Postal Service's news site then <a href="https://news.usps.com/2026/01/02/want-to-know-when-youll-get-paid-in-2026/" rel="noopener" target="_blank">posted a calendar to print</a> on January 2. New issues are listed on the <a href="https://about.usps.com/resources/postal-bulletin.htm" rel="noopener" target="_blank">Postal Bulletin page</a>.</p></div></div>
 <aside id="side">
 <div class="box"><h2>The full calendar comes next</h2><p>When the Postal Service publishes its 2027 list, we plan to put every payday here, mark the three-payday months, and add a one-page printable.</p></div>
-<div class="fcard" id="get-it"><h2>Which charges are waiting for that payday?</h2><p>The Day 1 Money Find is a free 20-minute check for subscriptions you forgot. We send it by email.</p>
+<div class="fcard" id="get-it"><div class="eyebrow">Free, by email</div><h2>The Bill Payment Calendar 2027</h2><p>Write every bill on its due date and mark every payday, for the whole year. One printable PDF. Then four short emails about your paydays.</p>
 
 
 <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1793197");</style>
@@ -684,8 +695,8 @@
         <div class="ml-form-embedWrapper embedForm">
           <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
             <div class="ml-form-embedContent" style=" ">
-                <h4>The Day 1 Money Find, free</h4>
-                <p>Find one forgotten subscription in 20 minutes</p>
+                <h4>The Bill Payment Calendar 2027</h4>
+                <p>Free, by email</p>
             </div>
             <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/subscribe" data-code="" method="post" target="_blank">
               <div class="ml-form-formContent">
@@ -709,9 +720,9 @@
               </div>
               <!-- Privacy policy -->
               <!-- /Privacy policy -->
-              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="fields[signup_source]" value="">
               <div class="ml-form-embedSubmit">
-                  <button type="submit" class="primary">Send me the free check</button>
+                  <button type="submit" class="primary">Send me the calendar</button>
                 <button disabled="disabled" style="display: none;" type="button" class="loading">
                   <div class="ml-form-embedSubmitLoad"></div>
                   <span class="sr-only">Loading...</span>
@@ -723,10 +734,8 @@
           <div class="ml-form-successBody row-success" style="display: none">
             <div class="ml-form-successContent">
                 <h4>One more tap and it's yours.</h4>
-<p>Your Day 1 Money Find is not sent yet. We just emailed you a button.</p>
-<p>Open the email titled "Confirm your email address" from CommYield and tap "Confirm your email." It mentions a newsletter. That is just the wording on this screen, not a mistake.</p>
-<p>You will then see a screen that says "Thank you! You've signed up for the newsletter!" That is also just the wording. Tap the link on that screen (or come back here) and your Day 1 Money Find opens right away.</p>
-<p>Not there in a minute? Check Spam and Promotions.</p>
+<p>Your Bill Payment Calendar 2027 is on its way. First, confirm your email: we just sent you a button.</p>
+<p>Your calendar comes in the next email.</p>
             </div>
           </div>
         </div>
@@ -743,10 +752,10 @@
         <script>
             fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
         </script>
-<p class="consent" id="consent-line">No app. No bank login. Confirm the email we send and the guide opens, then three short emails this week. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
+<p class="consent" id="consent-line">One email every few days. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
 <div class="box"><h2>Free printable planner</h2><p>Four sheets to print, with a bills due list and a week-by-week page. Sent by email.</p><a class="btn btn-o" href="/free-planner" data-evt="postal_payday_calendar_to_planner">See the free planner</a></div>
-<!-- ============ SPREADSHEET LINE. HIDDEN, same as on the payday calendar page. Show only after G has listed the spreadsheet: remove "hidden" and replace SPREADSHEET-LINK. ============ -->
-<div class="box" id="sheet-line" hidden><h2>Now add the bills</h2><p>The Paycheck Budget Spreadsheet puts each bill on the payday that has to cover it, for the whole year. $9.99.</p><a class="btn btn-o" href="SPREADSHEET-LINK" data-evt="postal_payday_calendar_to_sheet">See the spreadsheet</a></div>
+<!-- FULL-YEAR SPREADSHEET. ON since Dec 28 2026, links to the Etsy listing. Check the price here if it changes there. -->
+<div class="box" id="sheet-line"><h2>Now add the bills</h2><p>The Paycheck Budget Spreadsheet puts each bill on the payday that has to cover it, for the whole year. $9.99.</p><a class="btn btn-o" href="https://www.etsy.com/listing/4649924386/paycheck-budget-spreadsheet-2027" data-evt="postal_payday_calendar_to_sheet">See the spreadsheet</a></div>
 </aside>
 </div>
 <div class="wrap low">
