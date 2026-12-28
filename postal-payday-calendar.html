@@ -109,6 +109,9 @@
 @media(max-width:560px){.pick .c label span{font-size:15px;padding:10px 4px}.mo td.off{background:radial-gradient(circle,#fff 13px,var(--bg2) 13.5px,var(--bg2) 15.5px,transparent 16px)}.un{font-size:14px;margin-top:12px}.tb.w table{font-size:14px}.tb.w th,.tb.w td{padding:10px 5px;font-size:13.5px}.tb.w small{white-space:normal;font-size:12px}.big2 b{font-size:21px}.kd span{margin-right:10px}}
 .crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
 @media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
+/* Phone and tablet order, Dec 28 2026: under the tool come the calendar box, then the spreadsheet line, then the rest of the page. Order only; print and wide screens are unchanged. */
+.jump,.sheet2{display:none}
+@media screen and (max-width:980px){.two>#side{display:contents}#side>.fcard,#side>.box{max-width:520px}#side>#get-it{order:-3}#side>#sheet-line,#side>.sheet2{order:-2;margin-top:-8px}}
 </style>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
 (function(){try{var q=new URLSearchParams(location.search),k=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'],t={},h=0;
@@ -780,6 +783,10 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
   var ok=document.querySelector('#get-it .row-success'),line=document.getElementById('consent-line'),sent=false;
   if(ok&&window.MutationObserver)new MutationObserver(function(){if(getComputedStyle(ok).display==='none')return;if(line)line.style.display='none';if(!sent){sent=true;try{gtag('event','generate_lead',{method:'day1_form',page:location.pathname});gtag('event','sign_up_day1',{form_location:'postal_payday_calendar',page:location.pathname})}catch(e){}}}).observe(ok,{attributes:true,attributeFilter:['style']});
 })();
+</script>
+<script>
+/* Sign-up started: the first character typed in the calendar box. Sent once a visit to the page, never what was typed. */
+(function(){var b=document.getElementById('get-it');if(b)b.addEventListener('input',function(){try{gtag('event','sign_up_start',{form_location:'postal_payday_calendar',page:location.pathname})}catch(e){}},{once:true})})();
 </script>
 </body>
 </html>

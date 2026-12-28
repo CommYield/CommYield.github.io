@@ -208,6 +208,13 @@ label.s{display:block;font-size:14.5px;color:#374151;margin-bottom:4px}
 .crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
 @media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 .solo .crumb{margin:0 auto 8px}
+/* Phone and tablet order, Dec 28 2026: under the tool come the calendar box, then the spreadsheet line, then the rest of the page. Order only; print and wide screens are unchanged. */
+.jump,.sheet2{display:none}
+@media screen and (max-width:980px){.two>#side{display:contents}#side>.fcard,#side>.box{max-width:520px}#side>#get-it{order:-3}#side>#sheet-line,#side>.sheet2{order:-2;margin-top:-8px}.quietline#sheet-line{display:none}#side>.sheet2{display:block}#side>.sheet2 p{margin-top:0}}
+/* Phone fixes, Dec 28 2026: the two links under the calculator stack so they cannot overlap. */
+@media screen and (max-width:560px){.und{flex-direction:column;gap:0}.und details{flex:none;width:100%}}
+/* On the narrowest phones the bar gives way so the dollar column stays in view. */
+@media screen and (max-width:374px){#dt table td:nth-child(2),#dt table th:nth-child(2){display:none}}
 </style>
 <noscript><style>.lf,.pick .st,.res .to,.down,#det .two>div:first-child{display:none !important}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -872,6 +879,8 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
             fetch("https://assets.mailerlite.com/jsonp/2222999/forms/206256774600197589/takel")
         </script>
 <p class="consent" id="consent-line">One email every few days. Unsubscribe any time. <a href="/privacy.html">Privacy</a></p></div>
+<!-- The same spreadsheet line as under the calculator, for phones and tablets only, so it follows the calendar box. If the price changes, change both. -->
+<div class="box sheet2"><p>For every paycheck in the year, with each bill on its payday, there is the full-year Paycheck Budget Spreadsheet. $9.99, once.</p><a class="btn btn-o" href="https://www.etsy.com/listing/4649924386/paycheck-budget-spreadsheet-2027" data-evt="paycheck_budget_to_sheet">See the spreadsheet</a></div>
 <div class="box"><h2>Free printable planner</h2><p>Four sheets to print, with a bills due list and a week-by-week page. Sent by email.</p><a class="btn btn-o" href="/free-planner" data-evt="paycheck_budget_to_planner">See the free planner</a></div>
 </aside>
 </div>
@@ -895,7 +904,8 @@ var $=function(i){return document.getElementById(i)},f=$('pick'),used=false,pres
 function money(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{})}
 function two(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function num(v){var s=v.replace(/[$,\s]/g,'');return /^(\d+\.?\d*|\.\d+)$/.test(s)?+s:s===''?null:NaN}
+/* A comma only counts where a thousands comma goes, so 1500,50 is asked about and not read as 150050. */
+function num(v){var s=v.replace(/[$\s]/g,'');if(s.indexOf(',')>=0&&!/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d*)?$/.test(s))return NaN;s=s.replace(/,/g,'');return /^(\d+\.?\d*|\.\d+)$/.test(s)?+s:s===''?null:NaN}
 function cents(i){var n=num(typeof i==='string'?$(i).value:i.value);return n===null?null:Math.round(+(n*100).toFixed(4))}
 function R0(x){return Math.round(+x.toFixed(6))}
 function pc(r){return(r<0?'\u2212':'')+Math.abs(r)+'%'}
@@ -950,5 +960,9 @@ wire();draw();
 })();
 </script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+<script>
+/* Sign-up started: the first character typed in the calendar box. Sent once a visit to the page, never what was typed. */
+(function(){var b=document.getElementById('get-it');if(b)b.addEventListener('input',function(){try{gtag('event','sign_up_start',{form_location:'paycheck_budget',page:location.pathname})}catch(e){}},{once:true})})();
+</script>
 </body>
 </html>

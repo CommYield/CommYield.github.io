@@ -229,6 +229,8 @@ label.s{display:block;font-size:14.5px;color:#374151;margin-bottom:4px}
 .crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
 @media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
 .solo .crumb{margin:0 auto 8px}
+/* Phone fixes, Dec 28 2026: the two links under the calculator stack so they cannot overlap. */
+@media screen and (max-width:560px){.und{flex-direction:column;gap:0}.und details{flex:none;width:100%}}
 </style>
 <noscript><style>.lf,.pick .st,.res .to,.down,#det .two>div:first-child{display:none !important}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -933,7 +935,8 @@ var $=function(i){return document.getElementById(i)},f=$('pick'),used=false,pres
 function money(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',n%1?{minimumFractionDigits:2,maximumFractionDigits:2}:{})}
 function two(n){return(n<0?'\u2212$':'$')+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function num(v){var s=v.replace(/[$,\s]/g,'');return /^(\d+\.?\d*|\.\d+)$/.test(s)?+s:s===''?null:NaN}
+/* A comma only counts where a thousands comma goes, so 1500,50 is asked about and not read as 150050. */
+function num(v){var s=v.replace(/[$\s]/g,'');if(s.indexOf(',')>=0&&!/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d*)?$/.test(s))return NaN;s=s.replace(/,/g,'');return /^(\d+\.?\d*|\.\d+)$/.test(s)?+s:s===''?null:NaN}
 function cents(i){var n=num(typeof i==='string'?$(i).value:i.value);return n===null?null:Math.round(+(n*100).toFixed(4))}
 function R0(x){return Math.round(+x.toFixed(6))}
 function pc(r){return(r<0?'\u2212':'')+Math.abs(r)+'%'}

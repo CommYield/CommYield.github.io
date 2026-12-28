@@ -32,14 +32,53 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
+<style>
+.wl{padding:clamp(56px,6vw,76px) 0}
+.wl .pillars{margin-top:32px}
+.wl .pill2{padding:0;border-radius:0;background:none}
+.wl .pillars>div{display:flex;flex-direction:column;align-items:flex-start}
+.wl h3{font-size:24px;line-height:1.15;margin-bottom:8px}
+.wl .pillars span{margin-bottom:18px}
+.wl .pillars .btn{margin-top:auto}
+.wl-lk{margin-top:auto;font-weight:700;font-size:16px;text-decoration:none;border-bottom:2px solid var(--acc);padding:12px 0 4px}
+.wl .lead{font-size:20px;color:#374151;margin-top:18px;max-width:900px}
+.wl .wide{grid-column:1/-1}
+.wl+.wl{padding-top:0}
+.wl .wl-top li b{display:block}
+.wl .wl-top li{padding:16px 0}
+.wl .wl-top li .wl-lk{display:inline-block}
+@media(max-width:560px){
+ .phead{padding:104px 0 32px}
+ .phead .eyebrow{margin-bottom:10px}
+ .phead p{margin-top:14px;line-height:1.5}
+ .wl{padding:28px 0 56px}
+ .wl .eyebrow{margin-bottom:10px}
+ .wl h2{font-size:26px}
+ .wl .pillars{margin-top:18px;gap:16px}
+ .wl .pillars>div{padding:22px}
+}
+</style>
 </head>
 <body><header class="top"><div class="wrap"><a class="logo" href="/"><img src="img/logo.png" alt="CommYield tree logo" width="42" height="42"><span class="wm">Comm<em>Yield</em></span></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="var u=document.getElementById('nav');u.classList.toggle('open');this.setAttribute('aria-expanded',u.classList.contains('open'))">Menu</button>
 <ul id="nav"><li><a href="/">Home</a></li><li><a href="/free-planner">Free Planner</a></li><li><a href="/shop.html">Shop</a></li><li><a href="/tools">Tools</a></li><li><a href="/mission.html">Our Mission</a></li><li><a href="/wishlist.html">Wish List</a></li><li><a class="pill" href="/free-planner" data-evt="nav_free_planner">Free planner</a></li></ul></div></header>
 
-<section class="phead"><div class="wrap"><div class="eyebrow" style="color:var(--acc)">Wish list</div><h1>Help us build <em>CommYield.</em></h1><p>If you like where CommYield is headed, this is one way to help. It's entirely optional.</p></div></section>
-<section class="sec"><div class="wrap"><div class="wl-top"><div><div class="eyebrow">The one that matters most</div><h2>Mac Studio</h2><p style="font-size:20px;color:#374151;margin:18px 0 26px">The main workstation for CommYield. It runs the local AI tools, video editing and design work behind the products, and it's the foundation for everything we make.</p><a class="btn btn-p" href="https://throne.com/commyield" target="_blank" rel="noopener" data-evt="wishlist_throne">Open the wish list</a><p class="fine" style="text-align:left">Hosted on Throne. Gifts are sent through Throne and your details stay private on both sides.</p></div>
-<div><div class="eyebrow">If you'd like to help further</div><ul><li><b>Razer Blade 18 laptop.</b> Travel laptop for trading and working on the go.</li><li><b>Samsung T9 4TB portable SSD.</b> Storage for AI models, backups and video files.</li><li><b>E-ink vertical monitor.</b> Easy-on-the-eyes display for reading documents and research.</li><li><b>UPS power backup.</b> Protects the main workstation from power outages and surges.</li><li><b>Two YubiKey security keys.</b> Hardware security for CommYield accounts, one primary and one backup.</li><li><b>4K monitor.</b> Main display for design, video and everyday work.</li><li><b>MacBook Pro 16 inch.</b> Portable Apple laptop for working away from the desk.</li><li><b>Mac mini, top configuration.</b> Second Mac for file serving, backups and rendering.</li><li><b>iPhone 17 Pro Max.</b> Phone for content creation and communication.</li></ul></div></div></div></section>
+<section class="phead"><div class="wrap"><div class="eyebrow" style="color:var(--acc)">Wish list</div><h1>Help us build <em>CommYield.</em></h1><p>Hardware to power our free tools, videos and planners. Giving is entirely optional.</p></div></section>
+<section class="sec wl"><div class="wrap"><div class="eyebrow">Top priority</div><h2>Where help goes furthest.</h2>
+<div class="pillars"><div><div class="pill2">Number 1</div><h3>Mac Studio (M5 Ultra, 96GB)</h3><span>The starting workstation, for private in-house AI, video editing and design.</span><a class="btn btn-p" href="https://throne.com/commyield/item/a3d25a9b-8b7b-4f67-9c66-bec96e126a4d" target="_blank" rel="noopener" data-evt="wishlist_studio96">Give toward the Mac Studio</a></div>
+<div><div class="pill2">Number 2</div><h3>Mac mini (M5 Pro, 64GB), set of 2</h3><span>Two always-on computers for automation, file handling and smaller AI jobs.</span><a class="btn btn-o" href="https://throne.com/commyield/item/f9ef7a65-7ae9-4e7f-bc0c-d792a0da4c82" target="_blank" rel="noopener" data-evt="wishlist_mini">Give toward the Mac minis</a></div></div>
+<p class="lead">These two come first because the rest builds on them. The Mac Studio takes on the heavy work, and the pair of Mac minis keeps the daily jobs running around the clock.</p>
+<p class="fine" style="text-align:left">Each item's button opens it on Throne, where you will find its current estimate and progress. Cover an item outright or add to it alongside others. It is a gift, with nothing promised in return.</p></div></section>
+<section class="sec wl"><div class="wrap"><div class="eyebrow">Next priorities</div><h2>More memory, storage and servers.</h2><div class="pillars"><div class="wide"><h3>Mac Studio (M5 Ultra, 256GB)</h3><span>The upgrade. Its larger memory makes room for bigger AI models, still run privately in-house.</span><a class="wl-lk" href="https://throne.com/commyield/item/3c378fc4-c631-4eab-a7b3-8ecd14010719" target="_blank" rel="noopener" data-evt="wishlist_studio256" aria-label="Find it on Throne: Mac Studio (M5 Ultra, 256GB)">Find it on Throne</a></div>
+<div><h3>UniFi UNAS Pro 8 Storage Server</h3><span>One central home for our video, design files and AI models.</span><a class="wl-lk" href="https://throne.com/commyield/item/7c9c59ec-4701-42e8-895e-428a08fd8f39" target="_blank" rel="noopener" data-evt="wishlist_unas" aria-label="Find it on Throne: UniFi UNAS Pro 8 Storage Server">Find it on Throne</a></div>
+<div><h3>Seagate IronWolf Pro 16TB NAS Drives (set of 8)</h3><span>The drives that fill the storage server, made to run around the clock.</span><a class="wl-lk" href="https://throne.com/commyield/item/5871859b-509e-4acd-9cb4-167e4d923ab5" target="_blank" rel="noopener" data-evt="wishlist_drives" aria-label="Find it on Throne: Seagate IronWolf Pro 16TB NAS Drives (set of 8)">Find it on Throne</a></div>
+<div><h3>UniFi Pro XG 10 PoE Network Switch</h3><span>The fast link between our computers and the storage server.</span><a class="wl-lk" href="https://throne.com/commyield/item/0929c11f-864c-4d6a-80e9-10ab422a5c5c" target="_blank" rel="noopener" data-evt="wishlist_switch" aria-label="Find it on Throne: UniFi Pro XG 10 PoE Network Switch">Find it on Throne</a></div>
+<div><h3>StarTech 24U Server Rack Cabinet</h3><span>A lockable, ventilated cabinet that keeps the equipment secure, cool and tidy.</span><a class="wl-lk" href="https://throne.com/commyield/item/7720b004-dae1-42bc-be3a-425da469a1f8" target="_blank" rel="noopener" data-evt="wishlist_rack" aria-label="Find it on Throne: StarTech 24U Server Rack Cabinet">Find it on Throne</a></div></div></div></section>
+<section class="sec wl"><div class="wrap"><div class="eyebrow">Laptops</div><h2>For work away from the desk.</h2><div class="pillars"><div><h3>MacBook Pro 16&quot; (M5 Max)</h3><span>A remote workstation for video editing, design and AI work.</span><a class="wl-lk" href="https://throne.com/commyield/item/b06e1599-2a47-446b-b8be-84b21122e10f" target="_blank" rel="noopener" data-evt="wishlist_macbook" aria-label="Find it on Throne: MacBook Pro 16&quot; (M5 Max)">Find it on Throne</a></div>
+<div><h3>Razer Blade 18 (RTX 5090, 64GB, 2TB)</h3><span>A travel laptop for trading and working on the go.</span><a class="wl-lk" href="https://throne.com/commyield/item/ac9807e2-f522-42c6-aa1f-394e067471f2" target="_blank" rel="noopener" data-evt="wishlist_razer" aria-label="Find it on Throne: Razer Blade 18 (RTX 5090, 64GB, 2TB)">Find it on Throne</a></div></div></div></section>
+<section class="sec wl"><div class="wrap"><div class="wl-top"><div><div class="eyebrow">Smaller ways to help</div><h2>Small parts, daily use.</h2><p class="lead">The lower-cost items on the list, each with a job to do every day.</p></div>
+<div><ul><li><b>Samsung T9 4TB Portable SSD</b>Moves video projects and AI models between machines.<br><a class="wl-lk" href="https://throne.com/commyield/item/fedff666-d389-4e3a-a1ab-2b0fc13963f1" target="_blank" rel="noopener" data-evt="wishlist_t9" aria-label="Find it on Throne: Samsung T9 4TB Portable SSD">Find it on Throne</a></li><li><b>Apple Thunderbolt 5 Pro Cables, 1 m (set of 6)</b>Connect our Macs directly to one another at high speed.<br><a class="wl-lk" href="https://throne.com/commyield/item/171b9dad-77ca-43fc-a157-386424546954" target="_blank" rel="noopener" data-evt="wishlist_cables" aria-label="Find it on Throne: Apple Thunderbolt 5 Pro Cables, 1 m (set of 6)">Find it on Throne</a></li><li><b>APC Back-UPS Pro 1000VA Battery Backup</b>Protects equipment from power cuts and surges.<br><a class="wl-lk" href="https://throne.com/commyield/item/5c38a928-7067-425b-8f6f-3e97d64c82c0" target="_blank" rel="noopener" data-evt="wishlist_apc" aria-label="Find it on Throne: APC Back-UPS Pro 1000VA Battery Backup">Find it on Throne</a></li><li><b>YubiKey 5C NFC Security Keys (set of 2)</b>Physical keys that guard CommYield's accounts, one primary and one spare.<br><a class="wl-lk" href="https://throne.com/commyield/item/09a71bd3-1ffa-4c15-9685-e8d09117f261" target="_blank" rel="noopener" data-evt="wishlist_yubikey" aria-label="Find it on Throne: YubiKey 5C NFC Security Keys (set of 2)">Find it on Throne</a></li></ul></div></div></div></section>
+<section class="sec dark join"><div class="wrap"><div class="eyebrow">The full list</div><h2>See everything on Throne.</h2><p class="s" style="color:var(--soft)">The complete list also has two monitors and a phone for making content.</p><a class="btn btn-p" href="https://throne.com/commyield" target="_blank" rel="noopener" data-evt="wishlist_throne">Open the full wish list</a></div></section>
 <section class="sec join" id="join"><div class="wrap"><div class="eyebrow">Join</div><h2>Join the community.</h2><p class="s" style="">Free to join. Follow the journey, hear about new products and have your say as the community grows.</p>
 <form class="jf" onsubmit="handleJoinSubmit(event)"><input type="text" id="join-name" name="name" placeholder="Your name" required autocomplete="name" aria-label="Your name"><input type="email" id="join-email" name="email" placeholder="Your email" required autocomplete="email" aria-label="Your email"><button class="btn btn-p" type="submit" id="join-btn">Join CommYield</button></form>
 <p class="fine" id="join-status" role="status" aria-live="polite"></p><p class="fine">Free. No credit card required. You will be asked to confirm your email.</p></div></section>

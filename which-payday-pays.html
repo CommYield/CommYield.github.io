@@ -157,6 +157,9 @@
 #ld[hidden]+.lt{display:none}
 .crumb{position:relative;z-index:6;max-width:1280px;margin:-22px auto 16px;padding:0 24px;font-size:14.5px;line-height:20px;color:var(--soft)}.crumb a{color:var(--cream);display:inline-block;padding:12px 6px;margin:-12px -6px;text-underline-offset:3px}.crumb span{color:var(--soft)}
 @media(max-width:980px){.crumb{margin:-6px auto 14px}}@media(max-width:560px){.crumb{margin:0 auto 10px;padding:0 18px;font-size:14px}}@media print{.crumb{display:none !important}}
+/* Phone and tablet order, Dec 28 2026: under the tool come the calendar box, then the spreadsheet line, then the rest of the page. Order only; print and wide screens are unchanged. */
+.jump,.sheet2{display:none}
+@media screen and (max-width:980px){.two>#side{display:contents}#side>.fcard,#side>.box{max-width:520px}#side>#get-it{order:-3}#side>#sheet-line,#side>.sheet2{order:-2;margin-top:-8px}.jump{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0 -12px;color:var(--cream);font-size:15.5px;font-weight:700;text-decoration:underline;text-underline-offset:4px;justify-self:start}.jump:focus-visible{outline:3px solid var(--acc);outline-offset:3px}}
 </style>
 <noscript><style>.pick .at,#print{display:none !important}@media print{main{display:block !important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}form .at,.pr,#side,.hero .in,.ch .nv,.ca,.lg,header,footer{display:none !important}.hero:before{display:none !important}.hero,.hero .wrap,.bx,.body.sec,.two{display:block !important;background:#fff !important;padding:0 !important;margin:0 !important}.cal,.due,.pick,.ans{box-shadow:none !important;position:static !important}.how,.qa,.rel,.low{display:none !important}.pick{padding:0 18px 10px !important}#months{gap:9px !important}.unof{margin-top:8px !important}.lh,.ch{margin:12px 0 10px !important}.mc{break-inside:avoid;padding:9px 12px 7px !important}.mc li{min-height:0 !important;padding:3px 0 !important}}</style></noscript>
 <script>/* sign-up source v2: remembers ad tags or the referring site, sent with the sign-up */
@@ -205,6 +208,7 @@ document.addEventListener('submit',function(e){try{var i=e.target.querySelector(
 <p class="hint">What you type here stays on your device.</p>
 </div>
 </form>
+<a class="jump" href="#lh" data-evt="which_payday_down">Every paycheck, listed below</a>
 </div></section>
 <section class="body sec"><div class="wrap two">
 <div>
@@ -910,7 +914,8 @@ function isa(o){return why(o)==='Weekend'?'falls on a weekend':'is a bank holida
 function ord(n){var k=n%100;return n+(k>10&&k<14?'th':['th','st','nd','rd'][n%10]||'th')}
 function ok(s){return /^20\d\d-\d\d-\d\d$/.test(s)&&!isNaN(U(s))}
 /* text to cents: null when empty, NaN when it is not a plain amount up to ten million */
-function cents(s){s=s.replace(/[$,\s]/g,'');if(!s)return null;if(!/^(\d+\.?\d*|\.\d+)$/.test(s))return NaN;var p=s.split('.'),d=(p[1]||'')+'000',n=(+p[0])*100+(+d.slice(0,2))+(d[2]>'4'?1:0); /* read digit by digit, so half a cent always rounds up */return n>1e9?NaN:n}
+/* A comma only counts where a thousands comma goes, so 1500,50 is asked about and not read as 150050. */
+function cents(s){s=s.replace(/[$\s]/g,'');if(s.indexOf(',')>=0&&!/^\d{1,3}(,\d{2,3})*,\d{3}(\.\d*)?$/.test(s))return NaN;s=s.replace(/,/g,'');if(!s)return null;if(!/^(\d+\.?\d*|\.\d+)$/.test(s))return NaN;var p=s.split('.'),d=(p[1]||'')+'000',n=(+p[0])*100+(+d.slice(0,2))+(d[2]>'4'?1:0); /* read digit by digit, so half a cent always rounds up */return n>1e9?NaN:n}
 function days(){
   var t=val('type');
   if(t==='m'){var p=P(U($('start').value||today)),e=p.d===last(p.y,p.m);return[e&&$('lastday').checked?31:p.d]}
@@ -1017,6 +1022,10 @@ draw();
   var good=document.querySelector('#get-it .row-success'),cl=document.getElementById('consent-line'),sent=false;
   if(good&&window.MutationObserver)new MutationObserver(function(){if(getComputedStyle(good).display==='none')return;if(cl)cl.style.display='none';if(!sent){sent=true;try{gtag('event','generate_lead',{method:'day1_form',page:location.pathname});gtag('event','sign_up_day1',{form_location:'which_payday',page:location.pathname})}catch(e){}}}).observe(good,{attributes:true,attributeFilter:['style']});
 })();
+</script>
+<script>
+/* Sign-up started: the first character typed in the calendar box. Sent once a visit to the page, never what was typed. */
+(function(){var b=document.getElementById('get-it');if(b)b.addEventListener('input',function(){try{gtag('event','sign_up_start',{form_location:'which_payday',page:location.pathname})}catch(e){}},{once:true})})();
 </script>
 </body>
 </html>
