@@ -42,3 +42,9 @@ document.addEventListener('click',function(ev){
   if(!a)return;
   try{gtag('event','click_etsy',{link_url:a.href,link_text:(a.textContent||'').trim().slice(0,60),placement:a.getAttribute('data-evt')||'',page_path:location.pathname,transport_type:'beacon'});}catch(x){}
 });
+// Payhip click tracking (Dec 28 2026): same as the Etsy one above, for any link to payhip.com.
+document.addEventListener('click',function(ev){
+  var a=ev.target.closest&&ev.target.closest('a[href*="payhip.com"]');
+  if(!a)return;
+  try{gtag('event','click_payhip',{link_url:a.href,link_text:(a.textContent||'').trim().slice(0,60),placement:a.getAttribute('data-evt')||'',page_path:location.pathname,transport_type:'beacon'});}catch(x){}
+});
